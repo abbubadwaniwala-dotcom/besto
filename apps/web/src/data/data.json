@@ -1,0 +1,7802 @@
+[
+  {
+    "id": 1,
+    "name": "Shree Fresh Mart · Vijay Nagar #001",
+    "code": "IDR-001",
+    "latitude": "22.753822",
+    "longitude": "75.88713",
+    "phone": "+91 731-000-1000",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 78.4,
+    "currentFootfall": 6,
+    "lockerHealth": "87%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 9, Sapna Sangeeta Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      1
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 2,
+    "name": "Mahalaxmi Care Pharmacy · Rajwada #002",
+    "code": "IDR-002",
+    "latitude": "22.724577",
+    "longitude": "75.854351",
+    "phone": "+91 731-000-1001",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 72.8,
+    "currentFootfall": 38,
+    "lockerHealth": "82%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 27, Ring Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      2
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 3,
+    "name": "New Digital Hub · Palasia #003",
+    "code": "IDR-003",
+    "latitude": "22.7208",
+    "longitude": "75.88982",
+    "phone": "+91 731-000-1002",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 83.1,
+    "currentFootfall": 63,
+    "lockerHealth": "86%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 86, Annapurna Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      3
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 4,
+    "name": "Aarav Style Studio · Bhawarkua #004",
+    "code": "IDR-004",
+    "latitude": "22.697823",
+    "longitude": "75.864577",
+    "phone": "+91 731-000-1003",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 94.2,
+    "currentFootfall": 20,
+    "lockerHealth": "98%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 16, Scheme No. 54",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      4
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 5,
+    "name": "Vijay Cafe · Rau #005",
+    "code": "IDR-005",
+    "latitude": "22.638364",
+    "longitude": "75.810823",
+    "phone": "+91 731-000-1004",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 73.7,
+    "currentFootfall": 5,
+    "lockerHealth": "92%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 50, Sapna Sangeeta Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      5
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 6,
+    "name": "Shubh Opticals · Annapurna #006",
+    "code": "IDR-006",
+    "latitude": "22.695703",
+    "longitude": "75.833242",
+    "phone": "+91 731-000-1005",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Digital payments",
+      "Walk-in service",
+      "Customer support"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 84.2,
+    "currentFootfall": 16,
+    "lockerHealth": "84%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 54, MR 10 Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      6
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 7,
+    "name": "Indore Daily Needs · Sudama Nagar #007",
+    "code": "IDR-007",
+    "latitude": "22.683467",
+    "longitude": "75.822864",
+    "phone": "+91 731-000-1006",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Fresh produce",
+      "Daily essentials",
+      "Home delivery"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 85.6,
+    "currentFootfall": 27,
+    "lockerHealth": "87%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 92, Bhawarkua Main Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      7
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 8,
+    "name": "Om Medico · Scheme 78 #008",
+    "code": "IDR-008",
+    "latitude": "22.754877",
+    "longitude": "75.904643",
+    "phone": "+91 731-000-1007",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 83.4,
+    "currentFootfall": 51,
+    "lockerHealth": "93%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 87, Scheme No. 54",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      8
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 9,
+    "name": "Classic Mobile Gallery · Scheme 54 #009",
+    "code": "IDR-009",
+    "latitude": "22.739869",
+    "longitude": "75.902443",
+    "phone": "+91 731-000-1008",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Warranty support",
+      "Device repair",
+      "Accessories"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 98.4,
+    "currentFootfall": 78,
+    "lockerHealth": "98%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 30, AB Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      9
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 10,
+    "name": "City Fashion House · MR 10 #010",
+    "code": "IDR-010",
+    "latitude": "22.751481",
+    "longitude": "75.929826",
+    "phone": "+91 731-000-1009",
+    "openNow": false,
+    "rating": 8.8,
+    "features": [
+      "Alterations",
+      "New arrivals",
+      "In-store pickup"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 89.2,
+    "currentFootfall": 38,
+    "lockerHealth": "85%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 57, Bengali Square Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      10
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 11,
+    "name": "Narmada Sweets & Snacks · Bengali Square #011",
+    "code": "IDR-011",
+    "latitude": "22.700726",
+    "longitude": "75.893209",
+    "phone": "+91 731-000-1010",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Takeaway",
+      "Dine-in",
+      "Freshly prepared"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 88.9,
+    "currentFootfall": 44,
+    "lockerHealth": "90%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 80, Airport Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      11
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 12,
+    "name": "Rajasthan Book Depot · New Palasia #012",
+    "code": "IDR-012",
+    "latitude": "22.725774",
+    "longitude": "75.891325",
+    "phone": "+91 731-000-1011",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 81.5,
+    "currentFootfall": 74,
+    "lockerHealth": "84%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 23, Bhawarkua Main Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      12
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 13,
+    "name": "Anmol Supermarket · Sapna Sangeeta #013",
+    "code": "IDR-013",
+    "latitude": "22.701735",
+    "longitude": "75.867174",
+    "phone": "+91 731-000-1012",
+    "openNow": false,
+    "rating": 8.0,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 99.0,
+    "currentFootfall": 20,
+    "lockerHealth": "97%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 35, Kanadia Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      13
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 14,
+    "name": "Central Wellness Pharmacy · Khajrana #014",
+    "code": "IDR-014",
+    "latitude": "22.715014",
+    "longitude": "75.914189",
+    "phone": "+91 731-000-1013",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 84.3,
+    "currentFootfall": 19,
+    "lockerHealth": "88%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 29, Scheme No. 54",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      14
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 15,
+    "name": "Malwa Electro World · Airport Road #015",
+    "code": "IDR-015",
+    "latitude": "22.741684",
+    "longitude": "75.80795",
+    "phone": "+91 731-000-1014",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Accessories",
+      "Device repair",
+      "Warranty support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 88.7,
+    "currentFootfall": 43,
+    "lockerHealth": "87%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 72, Bhawarkua Main Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      15
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 16,
+    "name": "Sarthak Trends Boutique · Mhow Naka #016",
+    "code": "IDR-016",
+    "latitude": "22.70301",
+    "longitude": "75.846772",
+    "phone": "+91 731-000-1015",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 77.6,
+    "currentFootfall": 71,
+    "lockerHealth": "84%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 48, Annapurna Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      16
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 17,
+    "name": "Royal Food Corner · Geeta Bhawan #017",
+    "code": "IDR-017",
+    "latitude": "22.718646",
+    "longitude": "75.87296",
+    "phone": "+91 731-000-1016",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 82.3,
+    "currentFootfall": 39,
+    "lockerHealth": "82%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 77, Sapna Sangeeta Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      17
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 18,
+    "name": "Shree Home Needs · LIG Colony #018",
+    "code": "IDR-018",
+    "latitude": "22.732302",
+    "longitude": "75.889895",
+    "phone": "+91 731-000-1017",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 96.8,
+    "currentFootfall": 77,
+    "lockerHealth": "94%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 44, Rau-Pithampur Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      18
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 19,
+    "name": "Mahalaxmi Green Basket · Silicon City #019",
+    "code": "IDR-019",
+    "latitude": "22.65689",
+    "longitude": "75.852384",
+    "phone": "+91 731-000-1018",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Fresh produce",
+      "Daily essentials",
+      "Home delivery"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 99.2,
+    "currentFootfall": 52,
+    "lockerHealth": "89%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 65, Kanadia Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      19
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 20,
+    "name": "New Health Plus · Kanadia Road #020",
+    "code": "IDR-020",
+    "latitude": "22.702247",
+    "longitude": "75.922047",
+    "phone": "+91 731-000-1019",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 94.0,
+    "currentFootfall": 9,
+    "lockerHealth": "86%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 7, Ring Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      20
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 21,
+    "name": "Aarav Tech Corner · Vijay Nagar #021",
+    "code": "IDR-021",
+    "latitude": "22.756605",
+    "longitude": "75.898291",
+    "phone": "+91 731-000-1020",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 89.6,
+    "currentFootfall": 34,
+    "lockerHealth": "82%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 67, Airport Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      21
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 22,
+    "name": "Vijay Clothing Co. · Rajwada #022",
+    "code": "IDR-022",
+    "latitude": "22.715035",
+    "longitude": "75.864558",
+    "phone": "+91 731-000-1021",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 94.8,
+    "currentFootfall": 41,
+    "lockerHealth": "99%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 13, Ring Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      22
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 23,
+    "name": "Shubh Bakery · Palasia #023",
+    "code": "IDR-023",
+    "latitude": "22.728767",
+    "longitude": "75.877693",
+    "phone": "+91 731-000-1022",
+    "openNow": false,
+    "rating": 7.6,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 76.7,
+    "currentFootfall": 33,
+    "lockerHealth": "93%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 6, MR 10 Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      23
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 24,
+    "name": "Indore Repair Centre · Bhawarkua #024",
+    "code": "IDR-024",
+    "latitude": "22.688119",
+    "longitude": "75.863599",
+    "phone": "+91 731-000-1023",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Customer support",
+      "Walk-in service",
+      "Digital payments"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 87.7,
+    "currentFootfall": 68,
+    "lockerHealth": "92%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 55, Kanadia Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      24
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 25,
+    "name": "Om General Stores · Rau #025",
+    "code": "IDR-025",
+    "latitude": "22.633191",
+    "longitude": "75.80315",
+    "phone": "+91 731-000-1024",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Daily essentials",
+      "Home delivery",
+      "Fresh produce"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 87.5,
+    "currentFootfall": 4,
+    "lockerHealth": "83%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 40, Kanadia Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      25
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 26,
+    "name": "Classic Medical Store · Annapurna #026",
+    "code": "IDR-026",
+    "latitude": "22.704669",
+    "longitude": "75.828525",
+    "phone": "+91 731-000-1025",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 72.4,
+    "currentFootfall": 36,
+    "lockerHealth": "88%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 52, Airport Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      26
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 27,
+    "name": "City Smart Devices · Sudama Nagar #027",
+    "code": "IDR-027",
+    "latitude": "22.686493",
+    "longitude": "75.810934",
+    "phone": "+91 731-000-1026",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 95.0,
+    "currentFootfall": 45,
+    "lockerHealth": "97%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 3, MR 10 Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      27
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 28,
+    "name": "Narmada Footwear House · Scheme 78 #028",
+    "code": "IDR-028",
+    "latitude": "22.755372",
+    "longitude": "75.912676",
+    "phone": "+91 731-000-1027",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 87.9,
+    "currentFootfall": 75,
+    "lockerHealth": "95%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 8, Rau-Pithampur Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      28
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 29,
+    "name": "Rajasthan Kitchen · Scheme 54 #029",
+    "code": "IDR-029",
+    "latitude": "22.737251",
+    "longitude": "75.898528",
+    "phone": "+91 731-000-1028",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Takeaway",
+      "Dine-in",
+      "Freshly prepared"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 82.0,
+    "currentFootfall": 24,
+    "lockerHealth": "84%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 50, Bengali Square Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      29
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 30,
+    "name": "Anmol Gift Gallery · MR 10 #030",
+    "code": "IDR-030",
+    "latitude": "22.757675",
+    "longitude": "75.933792",
+    "phone": "+91 731-000-1029",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 93.8,
+    "currentFootfall": 52,
+    "lockerHealth": "96%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 59, MG Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      30
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 31,
+    "name": "Central Fresh Mart · Bengali Square #031",
+    "code": "IDR-031",
+    "latitude": "22.701539",
+    "longitude": "75.899034",
+    "phone": "+91 731-000-1030",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "Daily essentials",
+      "Home delivery",
+      "Fresh produce"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 89.6,
+    "currentFootfall": 54,
+    "lockerHealth": "84%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 80, Bengali Square Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      31
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 32,
+    "name": "Malwa Care Pharmacy · New Palasia #032",
+    "code": "IDR-032",
+    "latitude": "22.725112",
+    "longitude": "75.893911",
+    "phone": "+91 731-000-1031",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 86.1,
+    "currentFootfall": 69,
+    "lockerHealth": "92%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 52, Rau-Pithampur Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      32
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 33,
+    "name": "Sarthak Digital Hub · Sapna Sangeeta #033",
+    "code": "IDR-033",
+    "latitude": "22.698832",
+    "longitude": "75.878421",
+    "phone": "+91 731-000-1032",
+    "openNow": false,
+    "rating": 7.4,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 91.0,
+    "currentFootfall": 40,
+    "lockerHealth": "84%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 19, Bengali Square Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      33
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 34,
+    "name": "Royal Style Studio · Khajrana #034",
+    "code": "IDR-034",
+    "latitude": "22.721324",
+    "longitude": "75.919683",
+    "phone": "+91 731-000-1033",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "In-store pickup",
+      "Alterations",
+      "New arrivals"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 95.9,
+    "currentFootfall": 30,
+    "lockerHealth": "82%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 33, Scheme No. 54",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      34
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 35,
+    "name": "Shree Cafe · Airport Road #035",
+    "code": "IDR-035",
+    "latitude": "22.738935",
+    "longitude": "75.798051",
+    "phone": "+91 731-000-1034",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 85.8,
+    "currentFootfall": 49,
+    "lockerHealth": "86%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 94, MR 10 Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      35
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 36,
+    "name": "Mahalaxmi Opticals · Mhow Naka #036",
+    "code": "IDR-036",
+    "latitude": "22.707238",
+    "longitude": "75.834422",
+    "phone": "+91 731-000-1035",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 98.7,
+    "currentFootfall": 72,
+    "lockerHealth": "98%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 22, Bengali Square Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      36
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 37,
+    "name": "New Daily Needs · Geeta Bhawan #037",
+    "code": "IDR-037",
+    "latitude": "22.729667",
+    "longitude": "75.873377",
+    "phone": "+91 731-000-1036",
+    "openNow": false,
+    "rating": 8.8,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 71.2,
+    "currentFootfall": 77,
+    "lockerHealth": "99%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 72, Scheme No. 54",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      37
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 38,
+    "name": "Aarav Medico · LIG Colony #038",
+    "code": "IDR-038",
+    "latitude": "22.731759",
+    "longitude": "75.891732",
+    "phone": "+91 731-000-1037",
+    "openNow": true,
+    "rating": 6.8,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 82.3,
+    "currentFootfall": 12,
+    "lockerHealth": "83%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 27, Kanadia Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      38
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 39,
+    "name": "Vijay Mobile Gallery · Silicon City #039",
+    "code": "IDR-039",
+    "latitude": "22.648634",
+    "longitude": "75.851931",
+    "phone": "+91 731-000-1038",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Accessories",
+      "Warranty support",
+      "Device repair"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 83.7,
+    "currentFootfall": 62,
+    "lockerHealth": "85%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 40, Bhawarkua Main Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      39
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 40,
+    "name": "Shubh Fashion House · Kanadia Road #040",
+    "code": "IDR-040",
+    "latitude": "22.705556",
+    "longitude": "75.919467",
+    "phone": "+91 731-000-1039",
+    "openNow": false,
+    "rating": 8.2,
+    "features": [
+      "Alterations",
+      "In-store pickup",
+      "New arrivals"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 71.1,
+    "currentFootfall": 31,
+    "lockerHealth": "94%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 38, Ring Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      40
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 41,
+    "name": "Indore Sweets & Snacks · Vijay Nagar #041",
+    "code": "IDR-041",
+    "latitude": "22.758532",
+    "longitude": "75.900078",
+    "phone": "+91 731-000-1040",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 79.8,
+    "currentFootfall": 36,
+    "lockerHealth": "89%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 62, AB Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      41
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 42,
+    "name": "Om Book Depot · Rajwada #042",
+    "code": "IDR-042",
+    "latitude": "22.714546",
+    "longitude": "75.856146",
+    "phone": "+91 731-000-1041",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 88.2,
+    "currentFootfall": 60,
+    "lockerHealth": "89%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 26, MR 10 Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      42
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 43,
+    "name": "Classic Supermarket · Palasia #043",
+    "code": "IDR-043",
+    "latitude": "22.722774",
+    "longitude": "75.884834",
+    "phone": "+91 731-000-1042",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Home delivery",
+      "Daily essentials",
+      "Fresh produce"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 73.0,
+    "currentFootfall": 54,
+    "lockerHealth": "92%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 10, Kanadia Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      43
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 44,
+    "name": "City Wellness Pharmacy · Bhawarkua #044",
+    "code": "IDR-044",
+    "latitude": "22.697081",
+    "longitude": "75.86561",
+    "phone": "+91 731-000-1043",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 72.4,
+    "currentFootfall": 48,
+    "lockerHealth": "82%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 40, AB Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      44
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 45,
+    "name": "Narmada Electro World · Rau #045",
+    "code": "IDR-045",
+    "latitude": "22.641599",
+    "longitude": "75.803884",
+    "phone": "+91 731-000-1044",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Accessories",
+      "Device repair",
+      "Warranty support"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 78.7,
+    "currentFootfall": 68,
+    "lockerHealth": "97%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 8, Ring Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      45
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 46,
+    "name": "Rajasthan Trends Boutique · Annapurna #046",
+    "code": "IDR-046",
+    "latitude": "22.696681",
+    "longitude": "75.835246",
+    "phone": "+91 731-000-1045",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Alterations",
+      "In-store pickup",
+      "New arrivals"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 92.9,
+    "currentFootfall": 70,
+    "lockerHealth": "87%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 18, Airport Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      46
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 47,
+    "name": "Anmol Food Corner · Sudama Nagar #047",
+    "code": "IDR-047",
+    "latitude": "22.688362",
+    "longitude": "75.81789",
+    "phone": "+91 731-000-1046",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Takeaway",
+      "Freshly prepared",
+      "Dine-in"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 81.4,
+    "currentFootfall": 72,
+    "lockerHealth": "91%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 28, Bhawarkua Main Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      47
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 48,
+    "name": "Central Home Needs · Scheme 78 #048",
+    "code": "IDR-048",
+    "latitude": "22.754613",
+    "longitude": "75.907089",
+    "phone": "+91 731-000-1047",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 83.2,
+    "currentFootfall": 21,
+    "lockerHealth": "87%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 40, Bhawarkua Main Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      48
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 49,
+    "name": "Malwa Green Basket · Scheme 54 #049",
+    "code": "IDR-049",
+    "latitude": "22.737838",
+    "longitude": "75.901891",
+    "phone": "+91 731-000-1048",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Daily essentials",
+      "Home delivery",
+      "Fresh produce"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 98.7,
+    "currentFootfall": 4,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 21, Ring Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      49
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 50,
+    "name": "Sarthak Health Plus · MR 10 #050",
+    "code": "IDR-050",
+    "latitude": "22.758706",
+    "longitude": "75.934871",
+    "phone": "+91 731-000-1049",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 83.0,
+    "currentFootfall": 23,
+    "lockerHealth": "92%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 93, MG Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      50
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 51,
+    "name": "Royal Tech Corner · Bengali Square #051",
+    "code": "IDR-051",
+    "latitude": "22.699997",
+    "longitude": "75.905158",
+    "phone": "+91 731-000-1050",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Accessories",
+      "Warranty support",
+      "Device repair"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 72.1,
+    "currentFootfall": 37,
+    "lockerHealth": "96%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 85, Bhawarkua Main Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      51
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 52,
+    "name": "Shree Clothing Co. · New Palasia #052",
+    "code": "IDR-052",
+    "latitude": "22.73186",
+    "longitude": "75.887567",
+    "phone": "+91 731-000-1051",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 74.9,
+    "currentFootfall": 48,
+    "lockerHealth": "84%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 84, MR 10 Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      52
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 53,
+    "name": "Mahalaxmi Bakery · Sapna Sangeeta #053",
+    "code": "IDR-053",
+    "latitude": "22.697435",
+    "longitude": "75.871714",
+    "phone": "+91 731-000-1052",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Dine-in",
+      "Freshly prepared",
+      "Takeaway"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 94.2,
+    "currentFootfall": 27,
+    "lockerHealth": "99%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 52, Annapurna Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      53
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 54,
+    "name": "New Repair Centre · Khajrana #054",
+    "code": "IDR-054",
+    "latitude": "22.719678",
+    "longitude": "75.912055",
+    "phone": "+91 731-000-1053",
+    "openNow": false,
+    "rating": 7.6,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 77.0,
+    "currentFootfall": 45,
+    "lockerHealth": "90%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 83, Sapna Sangeeta Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      54
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 55,
+    "name": "Aarav General Stores · Airport Road #055",
+    "code": "IDR-055",
+    "latitude": "22.740272",
+    "longitude": "75.800734",
+    "phone": "+91 731-000-1054",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Home delivery",
+      "Daily essentials",
+      "Fresh produce"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 86.0,
+    "currentFootfall": 64,
+    "lockerHealth": "97%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 47, Annapurna Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      55
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 56,
+    "name": "Vijay Medical Store · Mhow Naka #056",
+    "code": "IDR-056",
+    "latitude": "22.708429",
+    "longitude": "75.847008",
+    "phone": "+91 731-000-1055",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 93.5,
+    "currentFootfall": 74,
+    "lockerHealth": "89%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 70, MR 10 Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      56
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 57,
+    "name": "Shubh Smart Devices · Geeta Bhawan #057",
+    "code": "IDR-057",
+    "latitude": "22.726693",
+    "longitude": "75.862268",
+    "phone": "+91 731-000-1056",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Accessories",
+      "Device repair",
+      "Warranty support"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 96.6,
+    "currentFootfall": 68,
+    "lockerHealth": "92%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 77, MR 10 Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      57
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 58,
+    "name": "Indore Footwear House · LIG Colony #058",
+    "code": "IDR-058",
+    "latitude": "22.737948",
+    "longitude": "75.886396",
+    "phone": "+91 731-000-1057",
+    "openNow": false,
+    "rating": 8.4,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 74.8,
+    "currentFootfall": 25,
+    "lockerHealth": "99%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 43, Bengali Square Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      58
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 59,
+    "name": "Om Kitchen · Silicon City #059",
+    "code": "IDR-059",
+    "latitude": "22.652905",
+    "longitude": "75.847159",
+    "phone": "+91 731-000-1058",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 86.3,
+    "currentFootfall": 39,
+    "lockerHealth": "83%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 5, Airport Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      59
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 60,
+    "name": "Classic Gift Gallery · Kanadia Road #060",
+    "code": "IDR-060",
+    "latitude": "22.702565",
+    "longitude": "75.926116",
+    "phone": "+91 731-000-1059",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 83.6,
+    "currentFootfall": 34,
+    "lockerHealth": "100%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 52, Bhawarkua Main Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      60
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 61,
+    "name": "City Fresh Mart · Vijay Nagar #061",
+    "code": "IDR-061",
+    "latitude": "22.751131",
+    "longitude": "75.900795",
+    "phone": "+91 731-000-1060",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Home delivery",
+      "Daily essentials",
+      "Fresh produce"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 99.8,
+    "currentFootfall": 43,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 89, MG Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      61
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 62,
+    "name": "Narmada Care Pharmacy · Rajwada #062",
+    "code": "IDR-062",
+    "latitude": "22.722392",
+    "longitude": "75.857361",
+    "phone": "+91 731-000-1061",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 93.1,
+    "currentFootfall": 46,
+    "lockerHealth": "89%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 95, MR 10 Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      62
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 63,
+    "name": "Rajasthan Digital Hub · Palasia #063",
+    "code": "IDR-063",
+    "latitude": "22.723607",
+    "longitude": "75.886631",
+    "phone": "+91 731-000-1062",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 85.8,
+    "currentFootfall": 40,
+    "lockerHealth": "97%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 49, Annapurna Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      63
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 64,
+    "name": "Anmol Style Studio · Bhawarkua #064",
+    "code": "IDR-064",
+    "latitude": "22.692065",
+    "longitude": "75.860627",
+    "phone": "+91 731-000-1063",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "In-store pickup",
+      "Alterations",
+      "New arrivals"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 87.4,
+    "currentFootfall": 61,
+    "lockerHealth": "90%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 3, MG Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      64
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 65,
+    "name": "Central Cafe · Rau #065",
+    "code": "IDR-065",
+    "latitude": "22.6374",
+    "longitude": "75.812776",
+    "phone": "+91 731-000-1064",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 76.1,
+    "currentFootfall": 38,
+    "lockerHealth": "87%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 23, Ring Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      65
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 66,
+    "name": "Malwa Opticals · Annapurna #066",
+    "code": "IDR-066",
+    "latitude": "22.702989",
+    "longitude": "75.839305",
+    "phone": "+91 731-000-1065",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 71.5,
+    "currentFootfall": 61,
+    "lockerHealth": "86%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 54, Bhawarkua Main Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      66
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 67,
+    "name": "Sarthak Daily Needs · Sudama Nagar #067",
+    "code": "IDR-067",
+    "latitude": "22.684153",
+    "longitude": "75.823429",
+    "phone": "+91 731-000-1066",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 92.8,
+    "currentFootfall": 40,
+    "lockerHealth": "97%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 92, Ring Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      67
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 68,
+    "name": "Royal Medico · Scheme 78 #068",
+    "code": "IDR-068",
+    "latitude": "22.747012",
+    "longitude": "75.908179",
+    "phone": "+91 731-000-1067",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 85.6,
+    "currentFootfall": 11,
+    "lockerHealth": "96%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 1, Kanadia Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      68
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 69,
+    "name": "Shree Mobile Gallery · Scheme 54 #069",
+    "code": "IDR-069",
+    "latitude": "22.736612",
+    "longitude": "75.906395",
+    "phone": "+91 731-000-1068",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 77.0,
+    "currentFootfall": 71,
+    "lockerHealth": "95%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 82, Ring Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      69
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 70,
+    "name": "Mahalaxmi Fashion House · MR 10 #070",
+    "code": "IDR-070",
+    "latitude": "22.757027",
+    "longitude": "75.936282",
+    "phone": "+91 731-000-1069",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Alterations",
+      "New arrivals",
+      "In-store pickup"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 82.4,
+    "currentFootfall": 52,
+    "lockerHealth": "97%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 54, Bengali Square Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      70
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 71,
+    "name": "New Sweets & Snacks · Bengali Square #071",
+    "code": "IDR-071",
+    "latitude": "22.696633",
+    "longitude": "75.902935",
+    "phone": "+91 731-000-1070",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 93.3,
+    "currentFootfall": 68,
+    "lockerHealth": "92%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 87, Scheme No. 54",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      71
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 72,
+    "name": "Aarav Book Depot · New Palasia #072",
+    "code": "IDR-072",
+    "latitude": "22.721153",
+    "longitude": "75.895023",
+    "phone": "+91 731-000-1071",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 98.4,
+    "currentFootfall": 65,
+    "lockerHealth": "90%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 27, MG Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      72
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 73,
+    "name": "Vijay Supermarket · Sapna Sangeeta #073",
+    "code": "IDR-073",
+    "latitude": "22.698857",
+    "longitude": "75.871798",
+    "phone": "+91 731-000-1072",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 86.6,
+    "currentFootfall": 36,
+    "lockerHealth": "87%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 65, MR 10 Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      73
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 74,
+    "name": "Shubh Wellness Pharmacy · Khajrana #074",
+    "code": "IDR-074",
+    "latitude": "22.71482",
+    "longitude": "75.917127",
+    "phone": "+91 731-000-1073",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 89.0,
+    "currentFootfall": 17,
+    "lockerHealth": "96%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 79, Kanadia Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      74
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 75,
+    "name": "Indore Electro World · Airport Road #075",
+    "code": "IDR-075",
+    "latitude": "22.738904",
+    "longitude": "75.804229",
+    "phone": "+91 731-000-1074",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 83.4,
+    "currentFootfall": 12,
+    "lockerHealth": "89%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 89, MR 10 Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      75
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 76,
+    "name": "Om Trends Boutique · Mhow Naka #076",
+    "code": "IDR-076",
+    "latitude": "22.707407",
+    "longitude": "75.835381",
+    "phone": "+91 731-000-1075",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 85.2,
+    "currentFootfall": 58,
+    "lockerHealth": "92%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 24, Kanadia Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      76
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 77,
+    "name": "Classic Food Corner · Geeta Bhawan #077",
+    "code": "IDR-077",
+    "latitude": "22.719153",
+    "longitude": "75.862279",
+    "phone": "+91 731-000-1076",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Dine-in",
+      "Freshly prepared",
+      "Takeaway"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 82.8,
+    "currentFootfall": 21,
+    "lockerHealth": "100%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 53, MR 10 Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      77
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 78,
+    "name": "City Home Needs · LIG Colony #078",
+    "code": "IDR-078",
+    "latitude": "22.730905",
+    "longitude": "75.88773",
+    "phone": "+91 731-000-1077",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 97.7,
+    "currentFootfall": 53,
+    "lockerHealth": "88%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 58, Airport Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      78
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 79,
+    "name": "Narmada Green Basket · Silicon City #079",
+    "code": "IDR-079",
+    "latitude": "22.652485",
+    "longitude": "75.845306",
+    "phone": "+91 731-000-1078",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Home delivery",
+      "Daily essentials",
+      "Fresh produce"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 77.7,
+    "currentFootfall": 11,
+    "lockerHealth": "85%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 5, Bhawarkua Main Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      79
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 80,
+    "name": "Rajasthan Health Plus · Kanadia Road #080",
+    "code": "IDR-080",
+    "latitude": "22.699447",
+    "longitude": "75.923603",
+    "phone": "+91 731-000-1079",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Prescription service",
+      "Wellness products",
+      "Home delivery"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 76.7,
+    "currentFootfall": 33,
+    "lockerHealth": "99%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 12, Scheme No. 54",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      80
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 81,
+    "name": "Anmol Tech Corner · Vijay Nagar #081",
+    "code": "IDR-081",
+    "latitude": "22.758252",
+    "longitude": "75.894997",
+    "phone": "+91 731-000-1080",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 94.0,
+    "currentFootfall": 5,
+    "lockerHealth": "84%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 95, MR 10 Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      81
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 82,
+    "name": "Central Clothing Co. · Rajwada #082",
+    "code": "IDR-082",
+    "latitude": "22.715925",
+    "longitude": "75.860756",
+    "phone": "+91 731-000-1081",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "In-store pickup",
+      "New arrivals",
+      "Alterations"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 83.0,
+    "currentFootfall": 26,
+    "lockerHealth": "85%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 78, MR 10 Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      82
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 83,
+    "name": "Malwa Bakery · Palasia #083",
+    "code": "IDR-083",
+    "latitude": "22.723934",
+    "longitude": "75.876859",
+    "phone": "+91 731-000-1082",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 91.7,
+    "currentFootfall": 70,
+    "lockerHealth": "85%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 77, MR 10 Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      83
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 84,
+    "name": "Sarthak Repair Centre · Bhawarkua #084",
+    "code": "IDR-084",
+    "latitude": "22.68793",
+    "longitude": "75.860008",
+    "phone": "+91 731-000-1083",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 79.1,
+    "currentFootfall": 52,
+    "lockerHealth": "87%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 68, Sapna Sangeeta Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      84
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 85,
+    "name": "Royal General Stores · Rau #085",
+    "code": "IDR-085",
+    "latitude": "22.634132",
+    "longitude": "75.81155",
+    "phone": "+91 731-000-1084",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Fresh produce",
+      "Daily essentials",
+      "Home delivery"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 82.6,
+    "currentFootfall": 57,
+    "lockerHealth": "88%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 30, Bengali Square Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      85
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 86,
+    "name": "Shree Medical Store · Annapurna #086",
+    "code": "IDR-086",
+    "latitude": "22.698619",
+    "longitude": "75.8425",
+    "phone": "+91 731-000-1085",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 79.2,
+    "currentFootfall": 68,
+    "lockerHealth": "98%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 79, Scheme No. 54",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      86
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 87,
+    "name": "Mahalaxmi Smart Devices · Sudama Nagar #087",
+    "code": "IDR-087",
+    "latitude": "22.687393",
+    "longitude": "75.823659",
+    "phone": "+91 731-000-1086",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 72.2,
+    "currentFootfall": 69,
+    "lockerHealth": "84%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 16, MG Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      87
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 88,
+    "name": "New Footwear House · Scheme 78 #088",
+    "code": "IDR-088",
+    "latitude": "22.747055",
+    "longitude": "75.913971",
+    "phone": "+91 731-000-1087",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "In-store pickup",
+      "Alterations",
+      "New arrivals"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 74.7,
+    "currentFootfall": 6,
+    "lockerHealth": "95%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 54, Annapurna Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      88
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 89,
+    "name": "Aarav Kitchen · Scheme 54 #089",
+    "code": "IDR-089",
+    "latitude": "22.745185",
+    "longitude": "75.902986",
+    "phone": "+91 731-000-1088",
+    "openNow": false,
+    "rating": 8.2,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 89.9,
+    "currentFootfall": 6,
+    "lockerHealth": "95%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 35, Scheme No. 54",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      89
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 90,
+    "name": "Vijay Gift Gallery · MR 10 #090",
+    "code": "IDR-090",
+    "latitude": "22.748423",
+    "longitude": "75.941052",
+    "phone": "+91 731-000-1089",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 89.4,
+    "currentFootfall": 58,
+    "lockerHealth": "85%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 9, MG Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      90
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 91,
+    "name": "Shubh Fresh Mart · Bengali Square #091",
+    "code": "IDR-091",
+    "latitude": "22.69793",
+    "longitude": "75.89318",
+    "phone": "+91 731-000-1090",
+    "openNow": true,
+    "rating": 6.8,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 87.6,
+    "currentFootfall": 54,
+    "lockerHealth": "89%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 37, MG Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      91
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 92,
+    "name": "Indore Care Pharmacy · New Palasia #092",
+    "code": "IDR-092",
+    "latitude": "22.723619",
+    "longitude": "75.893225",
+    "phone": "+91 731-000-1091",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Prescription service",
+      "Wellness products",
+      "Home delivery"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 71.9,
+    "currentFootfall": 13,
+    "lockerHealth": "82%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 51, Sapna Sangeeta Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      92
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 93,
+    "name": "Om Digital Hub · Sapna Sangeeta #093",
+    "code": "IDR-093",
+    "latitude": "22.704691",
+    "longitude": "75.867292",
+    "phone": "+91 731-000-1092",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Warranty support",
+      "Device repair",
+      "Accessories"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 80.0,
+    "currentFootfall": 45,
+    "lockerHealth": "94%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 87, MR 10 Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      93
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 94,
+    "name": "Classic Style Studio · Khajrana #094",
+    "code": "IDR-094",
+    "latitude": "22.719541",
+    "longitude": "75.913063",
+    "phone": "+91 731-000-1093",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 99.1,
+    "currentFootfall": 61,
+    "lockerHealth": "95%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 39, Airport Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      94
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 95,
+    "name": "City Cafe · Airport Road #095",
+    "code": "IDR-095",
+    "latitude": "22.732491",
+    "longitude": "75.80084",
+    "phone": "+91 731-000-1094",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Takeaway",
+      "Freshly prepared",
+      "Dine-in"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 94.4,
+    "currentFootfall": 59,
+    "lockerHealth": "82%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 60, Bengali Square Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      95
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 96,
+    "name": "Narmada Opticals · Mhow Naka #096",
+    "code": "IDR-096",
+    "latitude": "22.703202",
+    "longitude": "75.840663",
+    "phone": "+91 731-000-1095",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 80.6,
+    "currentFootfall": 77,
+    "lockerHealth": "82%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 63, Ring Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      96
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 97,
+    "name": "Rajasthan Daily Needs · Geeta Bhawan #097",
+    "code": "IDR-097",
+    "latitude": "22.731012",
+    "longitude": "75.873715",
+    "phone": "+91 731-000-1096",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Fresh produce",
+      "Home delivery",
+      "Daily essentials"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 86.5,
+    "currentFootfall": 16,
+    "lockerHealth": "92%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 55, MR 10 Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      97
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 98,
+    "name": "Anmol Medico · LIG Colony #098",
+    "code": "IDR-098",
+    "latitude": "22.742106",
+    "longitude": "75.888098",
+    "phone": "+91 731-000-1097",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 83.7,
+    "currentFootfall": 5,
+    "lockerHealth": "88%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 16, Airport Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      98
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 99,
+    "name": "Central Mobile Gallery · Silicon City #099",
+    "code": "IDR-099",
+    "latitude": "22.649447",
+    "longitude": "75.850595",
+    "phone": "+91 731-000-1098",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Warranty support",
+      "Device repair",
+      "Accessories"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 81.8,
+    "currentFootfall": 72,
+    "lockerHealth": "95%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 83, Ring Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      99
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 100,
+    "name": "Malwa Fashion House · Kanadia Road #100",
+    "code": "IDR-100",
+    "latitude": "22.695602",
+    "longitude": "75.920915",
+    "phone": "+91 731-000-1099",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 86.7,
+    "currentFootfall": 28,
+    "lockerHealth": "95%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 30, Annapurna Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      100
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 101,
+    "name": "Sarthak Sweets & Snacks · Vijay Nagar #101",
+    "code": "IDR-101",
+    "latitude": "22.751918",
+    "longitude": "75.891249",
+    "phone": "+91 731-000-1100",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 84.9,
+    "currentFootfall": 57,
+    "lockerHealth": "95%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 16, Rau-Pithampur Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      101
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 102,
+    "name": "Royal Book Depot · Rajwada #102",
+    "code": "IDR-102",
+    "latitude": "22.714406",
+    "longitude": "75.856739",
+    "phone": "+91 731-000-1101",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "Digital payments",
+      "Customer support",
+      "Walk-in service"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 85.0,
+    "currentFootfall": 58,
+    "lockerHealth": "91%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 44, Kanadia Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      102
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 103,
+    "name": "Shree Supermarket · Palasia #103",
+    "code": "IDR-103",
+    "latitude": "22.725295",
+    "longitude": "75.879849",
+    "phone": "+91 731-000-1102",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 92.8,
+    "currentFootfall": 60,
+    "lockerHealth": "98%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 83, Bengali Square Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      103
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 104,
+    "name": "Mahalaxmi Wellness Pharmacy · Bhawarkua #104",
+    "code": "IDR-104",
+    "latitude": "22.688944",
+    "longitude": "75.867401",
+    "phone": "+91 731-000-1103",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 84.0,
+    "currentFootfall": 63,
+    "lockerHealth": "83%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 47, Sapna Sangeeta Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      104
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 105,
+    "name": "New Electro World · Rau #105",
+    "code": "IDR-105",
+    "latitude": "22.640603",
+    "longitude": "75.810153",
+    "phone": "+91 731-000-1104",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 94.0,
+    "currentFootfall": 50,
+    "lockerHealth": "82%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 8, Scheme No. 54",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      105
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 106,
+    "name": "Aarav Trends Boutique · Annapurna #106",
+    "code": "IDR-106",
+    "latitude": "22.695429",
+    "longitude": "75.829981",
+    "phone": "+91 731-000-1105",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 93.8,
+    "currentFootfall": 20,
+    "lockerHealth": "91%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 78, Ring Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      106
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 107,
+    "name": "Vijay Food Corner · Sudama Nagar #107",
+    "code": "IDR-107",
+    "latitude": "22.68666",
+    "longitude": "75.818538",
+    "phone": "+91 731-000-1106",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 94.3,
+    "currentFootfall": 73,
+    "lockerHealth": "89%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 53, AB Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      107
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 108,
+    "name": "Shubh Home Needs · Scheme 78 #108",
+    "code": "IDR-108",
+    "latitude": "22.754526",
+    "longitude": "75.904197",
+    "phone": "+91 731-000-1107",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 82.3,
+    "currentFootfall": 53,
+    "lockerHealth": "88%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 79, Scheme No. 54",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      108
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 109,
+    "name": "Indore Green Basket · Scheme 54 #109",
+    "code": "IDR-109",
+    "latitude": "22.739771",
+    "longitude": "75.896521",
+    "phone": "+91 731-000-1108",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 87.3,
+    "currentFootfall": 49,
+    "lockerHealth": "100%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 19, Ring Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      109
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 110,
+    "name": "Om Health Plus · MR 10 #110",
+    "code": "IDR-110",
+    "latitude": "22.749378",
+    "longitude": "75.941377",
+    "phone": "+91 731-000-1109",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 83.6,
+    "currentFootfall": 49,
+    "lockerHealth": "100%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 45, Scheme No. 54",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      110
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 111,
+    "name": "Classic Tech Corner · Bengali Square #111",
+    "code": "IDR-111",
+    "latitude": "22.701045",
+    "longitude": "75.894094",
+    "phone": "+91 731-000-1110",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 98.7,
+    "currentFootfall": 8,
+    "lockerHealth": "89%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 14, Airport Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      111
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 112,
+    "name": "City Clothing Co. · New Palasia #112",
+    "code": "IDR-112",
+    "latitude": "22.728208",
+    "longitude": "75.892416",
+    "phone": "+91 731-000-1111",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 93.6,
+    "currentFootfall": 10,
+    "lockerHealth": "82%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 83, Scheme No. 54",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      112
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 113,
+    "name": "Narmada Bakery · Sapna Sangeeta #113",
+    "code": "IDR-113",
+    "latitude": "22.699984",
+    "longitude": "75.870895",
+    "phone": "+91 731-000-1112",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 82.7,
+    "currentFootfall": 39,
+    "lockerHealth": "99%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 31, AB Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      113
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 114,
+    "name": "Rajasthan Repair Centre · Khajrana #114",
+    "code": "IDR-114",
+    "latitude": "22.714098",
+    "longitude": "75.911969",
+    "phone": "+91 731-000-1113",
+    "openNow": false,
+    "rating": 7.4,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 77.3,
+    "currentFootfall": 72,
+    "lockerHealth": "82%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 16, AB Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      114
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 115,
+    "name": "Anmol General Stores · Airport Road #115",
+    "code": "IDR-115",
+    "latitude": "22.738569",
+    "longitude": "75.795907",
+    "phone": "+91 731-000-1114",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "Fresh produce",
+      "Home delivery",
+      "Daily essentials"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 91.9,
+    "currentFootfall": 52,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 47, AB Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      115
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 116,
+    "name": "Central Medical Store · Mhow Naka #116",
+    "code": "IDR-116",
+    "latitude": "22.705929",
+    "longitude": "75.843961",
+    "phone": "+91 731-000-1115",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 83.5,
+    "currentFootfall": 23,
+    "lockerHealth": "99%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 45, Ring Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      116
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 117,
+    "name": "Malwa Smart Devices · Geeta Bhawan #117",
+    "code": "IDR-117",
+    "latitude": "22.731142",
+    "longitude": "75.866167",
+    "phone": "+91 731-000-1116",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 92.5,
+    "currentFootfall": 6,
+    "lockerHealth": "100%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 71, AB Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      117
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 118,
+    "name": "Sarthak Footwear House · LIG Colony #118",
+    "code": "IDR-118",
+    "latitude": "22.738727",
+    "longitude": "75.888621",
+    "phone": "+91 731-000-1117",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 81.4,
+    "currentFootfall": 57,
+    "lockerHealth": "91%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 6, Bhawarkua Main Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      118
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 119,
+    "name": "Royal Kitchen · Silicon City #119",
+    "code": "IDR-119",
+    "latitude": "22.651829",
+    "longitude": "75.854649",
+    "phone": "+91 731-000-1118",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 76.9,
+    "currentFootfall": 46,
+    "lockerHealth": "83%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 43, Rau-Pithampur Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      119
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 120,
+    "name": "Shree Gift Gallery · Kanadia Road #120",
+    "code": "IDR-120",
+    "latitude": "22.696341",
+    "longitude": "75.926519",
+    "phone": "+91 731-000-1119",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Digital payments",
+      "Customer support",
+      "Walk-in service"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 78.1,
+    "currentFootfall": 29,
+    "lockerHealth": "94%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 19, MR 10 Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      120
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 121,
+    "name": "Mahalaxmi Fresh Mart · Vijay Nagar #121",
+    "code": "IDR-121",
+    "latitude": "22.759439",
+    "longitude": "75.892882",
+    "phone": "+91 731-000-1120",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 72.8,
+    "currentFootfall": 36,
+    "lockerHealth": "89%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 25, Airport Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      121
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 122,
+    "name": "New Care Pharmacy · Rajwada #122",
+    "code": "IDR-122",
+    "latitude": "22.722387",
+    "longitude": "75.861994",
+    "phone": "+91 731-000-1121",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 99.1,
+    "currentFootfall": 28,
+    "lockerHealth": "82%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 11, Bengali Square Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      122
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 123,
+    "name": "Aarav Digital Hub · Palasia #123",
+    "code": "IDR-123",
+    "latitude": "22.728068",
+    "longitude": "75.886233",
+    "phone": "+91 731-000-1122",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 75.7,
+    "currentFootfall": 15,
+    "lockerHealth": "87%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 73, Airport Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      123
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 124,
+    "name": "Vijay Style Studio · Bhawarkua #124",
+    "code": "IDR-124",
+    "latitude": "22.688185",
+    "longitude": "75.871945",
+    "phone": "+91 731-000-1123",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "In-store pickup",
+      "New arrivals",
+      "Alterations"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 80.9,
+    "currentFootfall": 3,
+    "lockerHealth": "84%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 71, Bengali Square Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      124
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 125,
+    "name": "Shubh Cafe · Rau #125",
+    "code": "IDR-125",
+    "latitude": "22.64088",
+    "longitude": "75.813346",
+    "phone": "+91 731-000-1124",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Takeaway",
+      "Dine-in",
+      "Freshly prepared"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 80.6,
+    "currentFootfall": 25,
+    "lockerHealth": "86%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 37, Bengali Square Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      125
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 126,
+    "name": "Indore Opticals · Annapurna #126",
+    "code": "IDR-126",
+    "latitude": "22.696345",
+    "longitude": "75.832192",
+    "phone": "+91 731-000-1125",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Digital payments",
+      "Customer support",
+      "Walk-in service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 86.1,
+    "currentFootfall": 27,
+    "lockerHealth": "82%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 5, Bengali Square Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      126
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 127,
+    "name": "Om Daily Needs · Sudama Nagar #127",
+    "code": "IDR-127",
+    "latitude": "22.689639",
+    "longitude": "75.823129",
+    "phone": "+91 731-000-1126",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 86.4,
+    "currentFootfall": 57,
+    "lockerHealth": "94%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 33, Bengali Square Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      127
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 128,
+    "name": "Classic Medico · Scheme 78 #128",
+    "code": "IDR-128",
+    "latitude": "22.75053",
+    "longitude": "75.915387",
+    "phone": "+91 731-000-1127",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Wellness products",
+      "Home delivery",
+      "Prescription service"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 74.6,
+    "currentFootfall": 68,
+    "lockerHealth": "82%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 48, Annapurna Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      128
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 129,
+    "name": "City Mobile Gallery · Scheme 54 #129",
+    "code": "IDR-129",
+    "latitude": "22.743401",
+    "longitude": "75.901269",
+    "phone": "+91 731-000-1128",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 76.5,
+    "currentFootfall": 57,
+    "lockerHealth": "86%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 50, MG Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      129
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 130,
+    "name": "Narmada Fashion House · MR 10 #130",
+    "code": "IDR-130",
+    "latitude": "22.761153",
+    "longitude": "75.9328",
+    "phone": "+91 731-000-1129",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 80.9,
+    "currentFootfall": 69,
+    "lockerHealth": "100%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 89, MG Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      130
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 131,
+    "name": "Rajasthan Sweets & Snacks · Bengali Square #131",
+    "code": "IDR-131",
+    "latitude": "22.694684",
+    "longitude": "75.898328",
+    "phone": "+91 731-000-1130",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Takeaway",
+      "Freshly prepared",
+      "Dine-in"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 98.4,
+    "currentFootfall": 10,
+    "lockerHealth": "98%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 21, Ring Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      131
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 132,
+    "name": "Anmol Book Depot · New Palasia #132",
+    "code": "IDR-132",
+    "latitude": "22.729345",
+    "longitude": "75.896044",
+    "phone": "+91 731-000-1131",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Digital payments",
+      "Walk-in service",
+      "Customer support"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 88.0,
+    "currentFootfall": 7,
+    "lockerHealth": "86%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 95, MG Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      132
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 133,
+    "name": "Central Supermarket · Sapna Sangeeta #133",
+    "code": "IDR-133",
+    "latitude": "22.702316",
+    "longitude": "75.869721",
+    "phone": "+91 731-000-1132",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 85.5,
+    "currentFootfall": 18,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 13, AB Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      133
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 134,
+    "name": "Malwa Wellness Pharmacy · Khajrana #134",
+    "code": "IDR-134",
+    "latitude": "22.714531",
+    "longitude": "75.910269",
+    "phone": "+91 731-000-1133",
+    "openNow": false,
+    "rating": 8.6,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 72.5,
+    "currentFootfall": 53,
+    "lockerHealth": "92%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 64, Ring Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      134
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 135,
+    "name": "Sarthak Electro World · Airport Road #135",
+    "code": "IDR-135",
+    "latitude": "22.732305",
+    "longitude": "75.796474",
+    "phone": "+91 731-000-1134",
+    "openNow": false,
+    "rating": 8.8,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 80.3,
+    "currentFootfall": 8,
+    "lockerHealth": "100%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 85, Bengali Square Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      135
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 136,
+    "name": "Royal Trends Boutique · Mhow Naka #136",
+    "code": "IDR-136",
+    "latitude": "22.701723",
+    "longitude": "75.843081",
+    "phone": "+91 731-000-1135",
+    "openNow": true,
+    "rating": 9.2,
+    "features": [
+      "New arrivals",
+      "In-store pickup",
+      "Alterations"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 72.9,
+    "currentFootfall": 14,
+    "lockerHealth": "82%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 78, Kanadia Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      136
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 137,
+    "name": "Shree Food Corner · Geeta Bhawan #137",
+    "code": "IDR-137",
+    "latitude": "22.720191",
+    "longitude": "75.864087",
+    "phone": "+91 731-000-1136",
+    "openNow": false,
+    "rating": 9.2,
+    "features": [
+      "Takeaway",
+      "Freshly prepared",
+      "Dine-in"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 77.5,
+    "currentFootfall": 53,
+    "lockerHealth": "87%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 32, Rau-Pithampur Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      137
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 138,
+    "name": "Mahalaxmi Home Needs · LIG Colony #138",
+    "code": "IDR-138",
+    "latitude": "22.737937",
+    "longitude": "75.884891",
+    "phone": "+91 731-000-1137",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 97.3,
+    "currentFootfall": 33,
+    "lockerHealth": "98%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 72, Bengali Square Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      138
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 139,
+    "name": "New Green Basket · Silicon City #139",
+    "code": "IDR-139",
+    "latitude": "22.655857",
+    "longitude": "75.854025",
+    "phone": "+91 731-000-1138",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 90.3,
+    "currentFootfall": 11,
+    "lockerHealth": "86%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 81, Kanadia Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      139
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 140,
+    "name": "Aarav Health Plus · Kanadia Road #140",
+    "code": "IDR-140",
+    "latitude": "22.696945",
+    "longitude": "75.921402",
+    "phone": "+91 731-000-1139",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Prescription service",
+      "Home delivery",
+      "Wellness products"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 81.7,
+    "currentFootfall": 24,
+    "lockerHealth": "83%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 72, Kanadia Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      140
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 141,
+    "name": "Vijay Tech Corner · Vijay Nagar #141",
+    "code": "IDR-141",
+    "latitude": "22.759272",
+    "longitude": "75.894772",
+    "phone": "+91 731-000-1140",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 86.3,
+    "currentFootfall": 56,
+    "lockerHealth": "87%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 42, Bengali Square Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      141
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 142,
+    "name": "Shubh Clothing Co. · Rajwada #142",
+    "code": "IDR-142",
+    "latitude": "22.71435",
+    "longitude": "75.858433",
+    "phone": "+91 731-000-1141",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Alterations",
+      "New arrivals",
+      "In-store pickup"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 81.2,
+    "currentFootfall": 54,
+    "lockerHealth": "94%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 33, Scheme No. 54",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      142
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 143,
+    "name": "Indore Bakery · Palasia #143",
+    "code": "IDR-143",
+    "latitude": "22.721743",
+    "longitude": "75.881896",
+    "phone": "+91 731-000-1142",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Takeaway",
+      "Freshly prepared",
+      "Dine-in"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 87.7,
+    "currentFootfall": 37,
+    "lockerHealth": "93%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 66, Kanadia Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      143
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 144,
+    "name": "Om Repair Centre · Bhawarkua #144",
+    "code": "IDR-144",
+    "latitude": "22.688523",
+    "longitude": "75.869969",
+    "phone": "+91 731-000-1143",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Digital payments",
+      "Walk-in service",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 72.8,
+    "currentFootfall": 34,
+    "lockerHealth": "93%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 41, Ring Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      144
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 145,
+    "name": "Classic General Stores · Rau #145",
+    "code": "IDR-145",
+    "latitude": "22.63751",
+    "longitude": "75.800779",
+    "phone": "+91 731-000-1144",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 83.4,
+    "currentFootfall": 33,
+    "lockerHealth": "82%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 86, Scheme No. 54",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      145
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 146,
+    "name": "City Medical Store · Annapurna #146",
+    "code": "IDR-146",
+    "latitude": "22.69581",
+    "longitude": "75.831678",
+    "phone": "+91 731-000-1145",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Prescription service",
+      "Wellness products",
+      "Home delivery"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 86.3,
+    "currentFootfall": 19,
+    "lockerHealth": "95%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 66, Kanadia Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      146
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 147,
+    "name": "Narmada Smart Devices · Sudama Nagar #147",
+    "code": "IDR-147",
+    "latitude": "22.69293",
+    "longitude": "75.824958",
+    "phone": "+91 731-000-1146",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 86.5,
+    "currentFootfall": 65,
+    "lockerHealth": "83%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 6, Airport Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      147
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 148,
+    "name": "Rajasthan Footwear House · Scheme 78 #148",
+    "code": "IDR-148",
+    "latitude": "22.754135",
+    "longitude": "75.90925",
+    "phone": "+91 731-000-1147",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 98.1,
+    "currentFootfall": 75,
+    "lockerHealth": "96%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 17, Sapna Sangeeta Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      148
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 149,
+    "name": "Anmol Kitchen · Scheme 54 #149",
+    "code": "IDR-149",
+    "latitude": "22.736131",
+    "longitude": "75.907578",
+    "phone": "+91 731-000-1148",
+    "openNow": false,
+    "rating": 7.2,
+    "features": [
+      "Freshly prepared",
+      "Dine-in",
+      "Takeaway"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 98.8,
+    "currentFootfall": 70,
+    "lockerHealth": "100%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 18, Rau-Pithampur Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      149
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 150,
+    "name": "Central Gift Gallery · MR 10 #150",
+    "code": "IDR-150",
+    "latitude": "22.753325",
+    "longitude": "75.933775",
+    "phone": "+91 731-000-1149",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 83.5,
+    "currentFootfall": 17,
+    "lockerHealth": "94%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 56, Sapna Sangeeta Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      150
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 151,
+    "name": "Malwa Fresh Mart · Bengali Square #151",
+    "code": "IDR-151",
+    "latitude": "22.695644",
+    "longitude": "75.907421",
+    "phone": "+91 731-000-1150",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Daily essentials",
+      "Fresh produce",
+      "Home delivery"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 75.0,
+    "currentFootfall": 14,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 84, Airport Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      151
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 152,
+    "name": "Sarthak Care Pharmacy · New Palasia #152",
+    "code": "IDR-152",
+    "latitude": "22.72972",
+    "longitude": "75.883463",
+    "phone": "+91 731-000-1151",
+    "openNow": true,
+    "rating": 10.0,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 78.2,
+    "currentFootfall": 43,
+    "lockerHealth": "85%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 50, Airport Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      152
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 153,
+    "name": "Royal Digital Hub · Sapna Sangeeta #153",
+    "code": "IDR-153",
+    "latitude": "22.70169",
+    "longitude": "75.877747",
+    "phone": "+91 731-000-1152",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Accessories",
+      "Warranty support",
+      "Device repair"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 79.7,
+    "currentFootfall": 73,
+    "lockerHealth": "87%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 51, Bengali Square Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      153
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 154,
+    "name": "Shree Style Studio · Khajrana #154",
+    "code": "IDR-154",
+    "latitude": "22.723632",
+    "longitude": "75.920931",
+    "phone": "+91 731-000-1153",
+    "openNow": true,
+    "rating": 6.8,
+    "features": [
+      "Alterations",
+      "In-store pickup",
+      "New arrivals"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 72.1,
+    "currentFootfall": 58,
+    "lockerHealth": "96%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 59, Kanadia Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      154
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 155,
+    "name": "Mahalaxmi Cafe · Airport Road #155",
+    "code": "IDR-155",
+    "latitude": "22.742714",
+    "longitude": "75.805078",
+    "phone": "+91 731-000-1154",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Dine-in",
+      "Freshly prepared",
+      "Takeaway"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 86.1,
+    "currentFootfall": 29,
+    "lockerHealth": "97%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 69, Scheme No. 54",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      155
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 156,
+    "name": "New Opticals · Mhow Naka #156",
+    "code": "IDR-156",
+    "latitude": "22.706424",
+    "longitude": "75.841715",
+    "phone": "+91 731-000-1155",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 86.8,
+    "currentFootfall": 28,
+    "lockerHealth": "96%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 82, Sapna Sangeeta Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      156
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 157,
+    "name": "Aarav Daily Needs · Geeta Bhawan #157",
+    "code": "IDR-157",
+    "latitude": "22.73104",
+    "longitude": "75.866942",
+    "phone": "+91 731-000-1156",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 79.0,
+    "currentFootfall": 31,
+    "lockerHealth": "94%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 18, Bengali Square Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      157
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 158,
+    "name": "Vijay Medico · LIG Colony #158",
+    "code": "IDR-158",
+    "latitude": "22.734119",
+    "longitude": "75.883023",
+    "phone": "+91 731-000-1157",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Prescription service",
+      "Home delivery",
+      "Wellness products"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 83.3,
+    "currentFootfall": 58,
+    "lockerHealth": "99%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 35, Airport Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      158
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 159,
+    "name": "Shubh Mobile Gallery · Silicon City #159",
+    "code": "IDR-159",
+    "latitude": "22.652775",
+    "longitude": "75.849388",
+    "phone": "+91 731-000-1158",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Accessories",
+      "Warranty support",
+      "Device repair"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 90.7,
+    "currentFootfall": 45,
+    "lockerHealth": "93%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 39, MR 10 Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      159
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 160,
+    "name": "Indore Fashion House · Kanadia Road #160",
+    "code": "IDR-160",
+    "latitude": "22.698752",
+    "longitude": "75.925966",
+    "phone": "+91 731-000-1159",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 75.2,
+    "currentFootfall": 67,
+    "lockerHealth": "85%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 87, Kanadia Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      160
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 161,
+    "name": "Om Sweets & Snacks · Vijay Nagar #161",
+    "code": "IDR-161",
+    "latitude": "22.748564",
+    "longitude": "75.899817",
+    "phone": "+91 731-000-1160",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 92.9,
+    "currentFootfall": 47,
+    "lockerHealth": "99%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 18, Scheme No. 54",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      161
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 162,
+    "name": "Classic Book Depot · Rajwada #162",
+    "code": "IDR-162",
+    "latitude": "22.716577",
+    "longitude": "75.853631",
+    "phone": "+91 731-000-1161",
+    "openNow": true,
+    "rating": 9.0,
+    "features": [
+      "Customer support",
+      "Digital payments",
+      "Walk-in service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 97.4,
+    "currentFootfall": 66,
+    "lockerHealth": "84%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 66, Rau-Pithampur Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      162
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 163,
+    "name": "City Supermarket · Palasia #163",
+    "code": "IDR-163",
+    "latitude": "22.725962",
+    "longitude": "75.879438",
+    "phone": "+91 731-000-1162",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Daily essentials",
+      "Home delivery",
+      "Fresh produce"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 73.5,
+    "currentFootfall": 61,
+    "lockerHealth": "96%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 55, Ring Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      163
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 164,
+    "name": "Narmada Wellness Pharmacy · Bhawarkua #164",
+    "code": "IDR-164",
+    "latitude": "22.690612",
+    "longitude": "75.867744",
+    "phone": "+91 731-000-1163",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 91.1,
+    "currentFootfall": 72,
+    "lockerHealth": "91%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 61, MG Road",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      164
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 165,
+    "name": "Rajasthan Electro World · Rau #165",
+    "code": "IDR-165",
+    "latitude": "22.635329",
+    "longitude": "75.806799",
+    "phone": "+91 731-000-1164",
+    "openNow": false,
+    "rating": 7.4,
+    "features": [
+      "Accessories",
+      "Device repair",
+      "Warranty support"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 86.5,
+    "currentFootfall": 33,
+    "lockerHealth": "88%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 93, MR 10 Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      165
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 166,
+    "name": "Anmol Trends Boutique · Annapurna #166",
+    "code": "IDR-166",
+    "latitude": "22.70493",
+    "longitude": "75.829067",
+    "phone": "+91 731-000-1165",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "New arrivals",
+      "Alterations",
+      "In-store pickup"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 96.8,
+    "currentFootfall": 35,
+    "lockerHealth": "82%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 10, Scheme No. 54",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      166
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 167,
+    "name": "Central Food Corner · Sudama Nagar #167",
+    "code": "IDR-167",
+    "latitude": "22.691785",
+    "longitude": "75.815599",
+    "phone": "+91 731-000-1166",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 88.1,
+    "currentFootfall": 33,
+    "lockerHealth": "82%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 89, MG Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      167
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 168,
+    "name": "Malwa Home Needs · Scheme 78 #168",
+    "code": "IDR-168",
+    "latitude": "22.748431",
+    "longitude": "75.905501",
+    "phone": "+91 731-000-1167",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Digital payments",
+      "Customer support",
+      "Walk-in service"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 86.8,
+    "currentFootfall": 44,
+    "lockerHealth": "100%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 34, Sapna Sangeeta Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      168
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 169,
+    "name": "Sarthak Green Basket · Scheme 54 #169",
+    "code": "IDR-169",
+    "latitude": "22.732861",
+    "longitude": "75.906042",
+    "phone": "+91 731-000-1168",
+    "openNow": false,
+    "rating": 7.6,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 74.2,
+    "currentFootfall": 57,
+    "lockerHealth": "82%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 33, MG Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      169
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 170,
+    "name": "Royal Health Plus · MR 10 #170",
+    "code": "IDR-170",
+    "latitude": "22.755721",
+    "longitude": "75.938195",
+    "phone": "+91 731-000-1169",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Prescription service",
+      "Home delivery",
+      "Wellness products"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 73.9,
+    "currentFootfall": 39,
+    "lockerHealth": "94%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 17, Ring Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      170
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 171,
+    "name": "Shree Tech Corner · Bengali Square #171",
+    "code": "IDR-171",
+    "latitude": "22.704765",
+    "longitude": "75.906451",
+    "phone": "+91 731-000-1170",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Accessories",
+      "Device repair",
+      "Warranty support"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 87.9,
+    "currentFootfall": 7,
+    "lockerHealth": "85%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 73, Ring Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      171
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 172,
+    "name": "Mahalaxmi Clothing Co. · New Palasia #172",
+    "code": "IDR-172",
+    "latitude": "22.732202",
+    "longitude": "75.887914",
+    "phone": "+91 731-000-1171",
+    "openNow": false,
+    "rating": 7.6,
+    "features": [
+      "Alterations",
+      "In-store pickup",
+      "New arrivals"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 87.7,
+    "currentFootfall": 28,
+    "lockerHealth": "85%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 80, MG Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      172
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 173,
+    "name": "New Bakery · Sapna Sangeeta #173",
+    "code": "IDR-173",
+    "latitude": "22.697897",
+    "longitude": "75.877275",
+    "phone": "+91 731-000-1172",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "Freshly prepared",
+      "Takeaway",
+      "Dine-in"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 94.7,
+    "currentFootfall": 46,
+    "lockerHealth": "95%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 80, Scheme No. 54",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      173
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 174,
+    "name": "Aarav Repair Centre · Khajrana #174",
+    "code": "IDR-174",
+    "latitude": "22.719412",
+    "longitude": "75.913557",
+    "phone": "+91 731-000-1173",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 95.2,
+    "currentFootfall": 13,
+    "lockerHealth": "98%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 94, Kanadia Road",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      174
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 175,
+    "name": "Vijay General Stores · Airport Road #175",
+    "code": "IDR-175",
+    "latitude": "22.735751",
+    "longitude": "75.795386",
+    "phone": "+91 731-000-1174",
+    "openNow": true,
+    "rating": 8.2,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 79.7,
+    "currentFootfall": 12,
+    "lockerHealth": "93%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 32, MG Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      175
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 176,
+    "name": "Shubh Medical Store · Mhow Naka #176",
+    "code": "IDR-176",
+    "latitude": "22.70201",
+    "longitude": "75.848951",
+    "phone": "+91 731-000-1175",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Home delivery",
+      "Prescription service",
+      "Wellness products"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 72.7,
+    "currentFootfall": 14,
+    "lockerHealth": "93%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 13, MR 10 Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      176
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 177,
+    "name": "Indore Smart Devices · Geeta Bhawan #177",
+    "code": "IDR-177",
+    "latitude": "22.727769",
+    "longitude": "75.86288",
+    "phone": "+91 731-000-1176",
+    "openNow": true,
+    "rating": 6.8,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 95.6,
+    "currentFootfall": 11,
+    "lockerHealth": "95%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 62, AB Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      177
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 178,
+    "name": "Om Footwear House · LIG Colony #178",
+    "code": "IDR-178",
+    "latitude": "22.730359",
+    "longitude": "75.891704",
+    "phone": "+91 731-000-1177",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "In-store pickup",
+      "New arrivals",
+      "Alterations"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 84.2,
+    "currentFootfall": 60,
+    "lockerHealth": "100%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 78, MG Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      178
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 179,
+    "name": "Classic Kitchen · Silicon City #179",
+    "code": "IDR-179",
+    "latitude": "22.65635",
+    "longitude": "75.853563",
+    "phone": "+91 731-000-1178",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "Takeaway",
+      "Dine-in",
+      "Freshly prepared"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 72.5,
+    "currentFootfall": 51,
+    "lockerHealth": "94%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 23, Bhawarkua Main Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      179
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 180,
+    "name": "City Gift Gallery · Kanadia Road #180",
+    "code": "IDR-180",
+    "latitude": "22.695435",
+    "longitude": "75.923347",
+    "phone": "+91 731-000-1179",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Digital payments",
+      "Customer support",
+      "Walk-in service"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 96.2,
+    "currentFootfall": 67,
+    "lockerHealth": "95%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 7, Bengali Square Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      180
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 181,
+    "name": "Narmada Fresh Mart · Vijay Nagar #181",
+    "code": "IDR-181",
+    "latitude": "22.758779",
+    "longitude": "75.889877",
+    "phone": "+91 731-000-1180",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Fresh produce",
+      "Home delivery",
+      "Daily essentials"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 86.4,
+    "currentFootfall": 30,
+    "lockerHealth": "88%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 57, Bengali Square Road",
+      "locality": "Vijay Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      181
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 182,
+    "name": "Rajasthan Care Pharmacy · Rajwada #182",
+    "code": "IDR-182",
+    "latitude": "22.716216",
+    "longitude": "75.85462",
+    "phone": "+91 731-000-1181",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Prescription service",
+      "Home delivery",
+      "Wellness products"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 88.4,
+    "currentFootfall": 27,
+    "lockerHealth": "100%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 34, Annapurna Road",
+      "locality": "Rajwada",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452002",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      182
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 183,
+    "name": "Anmol Digital Hub · Palasia #183",
+    "code": "IDR-183",
+    "latitude": "22.729858",
+    "longitude": "75.890856",
+    "phone": "+91 731-000-1182",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Warranty support",
+      "Accessories",
+      "Device repair"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 80.0,
+    "currentFootfall": 71,
+    "lockerHealth": "83%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 83, AB Road",
+      "locality": "Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      183
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 184,
+    "name": "Central Style Studio · Bhawarkua #184",
+    "code": "IDR-184",
+    "latitude": "22.698046",
+    "longitude": "75.865275",
+    "phone": "+91 731-000-1183",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "In-store pickup",
+      "New arrivals",
+      "Alterations"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 90.1,
+    "currentFootfall": 73,
+    "lockerHealth": "84%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 92, Scheme No. 54",
+      "locality": "Bhawarkua",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      184
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 185,
+    "name": "Malwa Cafe · Rau #185",
+    "code": "IDR-185",
+    "latitude": "22.635862",
+    "longitude": "75.812799",
+    "phone": "+91 731-000-1184",
+    "openNow": true,
+    "rating": 8.0,
+    "features": [
+      "Dine-in",
+      "Takeaway",
+      "Freshly prepared"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 85.4,
+    "currentFootfall": 4,
+    "lockerHealth": "94%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 36, Airport Road",
+      "locality": "Rau",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "453331",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      185
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 186,
+    "name": "Sarthak Opticals · Annapurna #186",
+    "code": "IDR-186",
+    "latitude": "22.693646",
+    "longitude": "75.837338",
+    "phone": "+91 731-000-1185",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Walk-in service",
+      "Digital payments",
+      "Customer support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 77.9,
+    "currentFootfall": 17,
+    "lockerHealth": "97%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 18, MG Road",
+      "locality": "Annapurna",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      186
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 187,
+    "name": "Royal Daily Needs · Sudama Nagar #187",
+    "code": "IDR-187",
+    "latitude": "22.686506",
+    "longitude": "75.81112",
+    "phone": "+91 731-000-1186",
+    "openNow": true,
+    "rating": 9.6,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 78.1,
+    "currentFootfall": 16,
+    "lockerHealth": "88%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 6, Bengali Square Road",
+      "locality": "Sudama Nagar",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452009",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      187
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 188,
+    "name": "Shree Medico · Scheme 78 #188",
+    "code": "IDR-188",
+    "latitude": "22.756701",
+    "longitude": "75.915105",
+    "phone": "+91 731-000-1187",
+    "openNow": true,
+    "rating": 9.8,
+    "features": [
+      "Wellness products",
+      "Prescription service",
+      "Home delivery"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 80.8,
+    "currentFootfall": 14,
+    "lockerHealth": "84%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 33, MR 10 Road",
+      "locality": "Scheme 78",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      188
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 189,
+    "name": "Mahalaxmi Mobile Gallery · Scheme 54 #189",
+    "code": "IDR-189",
+    "latitude": "22.735746",
+    "longitude": "75.9073",
+    "phone": "+91 731-000-1188",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Device repair",
+      "Accessories",
+      "Warranty support"
+    ],
+    "status": "Accepting online orders",
+    "inventoryReadiness": 72.6,
+    "currentFootfall": 7,
+    "lockerHealth": "98%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 62, AB Road",
+      "locality": "Scheme 54",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8:30 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      189
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 190,
+    "name": "New Fashion House · MR 10 #190",
+    "code": "IDR-190",
+    "latitude": "22.759125",
+    "longitude": "75.940306",
+    "phone": "+91 731-000-1189",
+    "openNow": true,
+    "rating": 7.8,
+    "features": [
+      "Alterations",
+      "New arrivals",
+      "In-store pickup"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 84.1,
+    "currentFootfall": 38,
+    "lockerHealth": "100%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 90, Sapna Sangeeta Road",
+      "locality": "MR 10",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452010",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8:30 PM"
+      }
+    ],
+    "reviews": [
+      190
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 191,
+    "name": "Aarav Sweets & Snacks · Bengali Square #191",
+    "code": "IDR-191",
+    "latitude": "22.699584",
+    "longitude": "75.895587",
+    "phone": "+91 731-000-1190",
+    "openNow": true,
+    "rating": 7.2,
+    "features": [
+      "Dine-in",
+      "Freshly prepared",
+      "Takeaway"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 93.2,
+    "currentFootfall": 14,
+    "lockerHealth": "90%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 1, Airport Road",
+      "locality": "Bengali Square",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      191
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 192,
+    "name": "Vijay Book Depot · New Palasia #192",
+    "code": "IDR-192",
+    "latitude": "22.722144",
+    "longitude": "75.89021",
+    "phone": "+91 731-000-1191",
+    "openNow": true,
+    "rating": 8.8,
+    "features": [
+      "Digital payments",
+      "Walk-in service",
+      "Customer support"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 86.0,
+    "currentFootfall": 66,
+    "lockerHealth": "99%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 91, MR 10 Road",
+      "locality": "New Palasia",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      192
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 193,
+    "name": "Shubh Supermarket · Sapna Sangeeta #193",
+    "code": "IDR-193",
+    "latitude": "22.696462",
+    "longitude": "75.872478",
+    "phone": "+91 731-000-1192",
+    "openNow": true,
+    "rating": 8.4,
+    "features": [
+      "Home delivery",
+      "Fresh produce",
+      "Daily essentials"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 71.2,
+    "currentFootfall": 54,
+    "lockerHealth": "95%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 59, Ring Road",
+      "locality": "Sapna Sangeeta",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      193
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 194,
+    "name": "Indore Wellness Pharmacy · Khajrana #194",
+    "code": "IDR-194",
+    "latitude": "22.7133",
+    "longitude": "75.919919",
+    "phone": "+91 731-000-1193",
+    "openNow": true,
+    "rating": 9.4,
+    "features": [
+      "Prescription service",
+      "Home delivery",
+      "Wellness products"
+    ],
+    "status": "Serving customers",
+    "inventoryReadiness": 93.8,
+    "currentFootfall": 8,
+    "lockerHealth": "99%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 32, Scheme No. 54",
+      "locality": "Khajrana",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      194
+    ],
+    "category_icon": "ICON-TOP016"
+  },
+  {
+    "id": 195,
+    "name": "Om Electro World · Airport Road #195",
+    "code": "IDR-195",
+    "latitude": "22.740649",
+    "longitude": "75.807709",
+    "phone": "+91 731-000-1194",
+    "openNow": false,
+    "rating": 9.0,
+    "features": [
+      "Device repair",
+      "Warranty support",
+      "Accessories"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 75.9,
+    "currentFootfall": 50,
+    "lockerHealth": "87%",
+    "category_code": "TOP020",
+    "address": {
+      "line1": "Shop No. 14, Bengali Square Road",
+      "locality": "Airport Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452005",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      195
+    ],
+    "category_icon": "ICON-TOP020"
+  },
+  {
+    "id": 196,
+    "name": "Classic Trends Boutique · Mhow Naka #196",
+    "code": "IDR-196",
+    "latitude": "22.706756",
+    "longitude": "75.838984",
+    "phone": "+91 731-000-1195",
+    "openNow": true,
+    "rating": 7.6,
+    "features": [
+      "In-store pickup",
+      "Alterations",
+      "New arrivals"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 88.8,
+    "currentFootfall": 10,
+    "lockerHealth": "92%",
+    "category_code": "TOP019",
+    "address": {
+      "line1": "Shop No. 36, Ring Road",
+      "locality": "Mhow Naka",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      196
+    ],
+    "category_icon": "ICON-TOP019"
+  },
+  {
+    "id": 197,
+    "name": "City Food Corner · Geeta Bhawan #197",
+    "code": "IDR-197",
+    "latitude": "22.729213",
+    "longitude": "75.861213",
+    "phone": "+91 731-000-1196",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Takeaway",
+      "Dine-in",
+      "Freshly prepared"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 99.2,
+    "currentFootfall": 51,
+    "lockerHealth": "87%",
+    "category_code": "TOP004",
+    "address": {
+      "line1": "Shop No. 84, Airport Road",
+      "locality": "Geeta Bhawan",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452001",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "8 AM",
+        "close": "10 PM"
+      }
+    ],
+    "reviews": [
+      197
+    ],
+    "category_icon": "ICON-TOP004"
+  },
+  {
+    "id": 198,
+    "name": "Narmada Home Needs · LIG Colony #198",
+    "code": "IDR-198",
+    "latitude": "22.738374",
+    "longitude": "75.883161",
+    "phone": "+91 731-000-1197",
+    "openNow": true,
+    "rating": 7.0,
+    "features": [
+      "Walk-in service",
+      "Customer support",
+      "Digital payments"
+    ],
+    "status": "Pickup available",
+    "inventoryReadiness": 95.6,
+    "currentFootfall": 51,
+    "lockerHealth": "85%",
+    "category_code": "TOP024",
+    "address": {
+      "line1": "Shop No. 89, Kanadia Road",
+      "locality": "LIG Colony",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452008",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9:30 AM",
+        "close": "9:30 PM"
+      }
+    ],
+    "reviews": [
+      198
+    ],
+    "category_icon": "ICON-TOP024"
+  },
+  {
+    "id": 199,
+    "name": "Rajasthan Green Basket · Silicon City #199",
+    "code": "IDR-199",
+    "latitude": "22.652009",
+    "longitude": "75.845465",
+    "phone": "+91 731-000-1198",
+    "openNow": true,
+    "rating": 7.4,
+    "features": [
+      "Home delivery",
+      "Daily essentials",
+      "Fresh produce"
+    ],
+    "status": "Open for walk-ins",
+    "inventoryReadiness": 77.8,
+    "currentFootfall": 8,
+    "lockerHealth": "83%",
+    "category_code": "TOP023",
+    "address": {
+      "line1": "Shop No. 25, Ring Road",
+      "locality": "Silicon City",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452012",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "10 AM",
+        "close": "8 PM"
+      }
+    ],
+    "reviews": [
+      199
+    ],
+    "category_icon": "ICON-TOP023"
+  },
+  {
+    "id": 200,
+    "name": "Anmol Health Plus · Kanadia Road #200",
+    "code": "IDR-200",
+    "latitude": "22.702638",
+    "longitude": "75.925458",
+    "phone": "+91 731-000-1199",
+    "openNow": true,
+    "rating": 8.6,
+    "features": [
+      "Home delivery",
+      "Wellness products",
+      "Prescription service"
+    ],
+    "status": "Delivery available",
+    "inventoryReadiness": 82.8,
+    "currentFootfall": 24,
+    "lockerHealth": "98%",
+    "category_code": "TOP016",
+    "address": {
+      "line1": "Shop No. 28, Kanadia Road",
+      "locality": "Kanadia Road",
+      "city": "Indore",
+      "state": "Madhya Pradesh",
+      "postal_code": "452016",
+      "country": "India"
+    },
+    "hours": [
+      {
+        "day": "Daily",
+        "open": "9 AM",
+        "close": "9 PM"
+      }
+    ],
+    "reviews": [
+      200
+    ],
+    "category_icon": "ICON-TOP016"
+  }
+]

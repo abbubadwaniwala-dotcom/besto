@@ -1,0 +1,53 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Material+Symbols+Outlined:wght@400&display=swap");
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+  color: #131b2e;
+  background: #faf8ff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --canvas: #faf8ff;
+  --surface: #fff;
+  --surface-subtle: #f2f3ff;
+  --surface-tint: #eaedff;
+  --surface-strong: #e2e7ff;
+  --text: #131b2e;
+  --muted: #464554;
+  --subtle: #777586;
+  --border: #e2e4f0;
+  --primary: #2a14b4;
+  --primary-strong: #4338ca;
+  --secondary: #006398;
+  --positive: #005c55;
+  --shadow-card:
+    0 1px 3px rgb(15 23 42 / 4%), 0 1px 2px -1px rgb(15 23 42 / 3%);
+}
+
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+button,
+input {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-flex;
+  white-space: nowrap;
+  direction: ltr;
+  font-feature-settings: "liga";
+  -webkit-font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}

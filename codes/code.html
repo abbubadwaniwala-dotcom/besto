@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-error":"#ffffff","on-secondary":"#ffffff","on-surface-variant":"#464554","on-background":"#131b2e","on-tertiary-fixed":"#00201d","error-container":"#ffdad6","surface-bright":"#faf8ff","on-tertiary-fixed-variant":"#00504a","tertiary-fixed-dim":"#80d5cb","surface-variant":"#dae2fd","on-secondary-fixed":"#001d31","on-error-container":"#93000a","secondary-fixed-dim":"#93ccff","inverse-primary":"#c3c0ff","tertiary-container":"#005c55","surface":"#faf8ff","outline-variant":"#c7c4d7","on-tertiary":"#ffffff","on-primary-container":"#c1beff","on-primary":"#ffffff","on-secondary-container":"#00476e","on-surface":"#131b2e","surface-dim":"#d2d9f4","surface-container-high":"#e2e7ff","inverse-on-surface":"#eef0ff","inverse-surface":"#283044","surface-container-lowest":"#ffffff","primary-fixed":"#e3dfff","tertiary-fixed":"#9cf2e8","surface-container":"#eaedff","primary":"#2a14b4","on-primary-fixed-variant":"#372abf","surface-container-low":"#f2f3ff","secondary-fixed":"#cce5ff","primary-container":"#4338ca","surface-container-highest":"#dae2fd","tertiary":"#00423d","outline":"#777586","secondary-container":"#5bb8fe","on-tertiary-container":"#7ed4ca","error":"#ba1a1a","surface-tint":"#5148d7","on-primary-fixed":"#100069","secondary":"#006398","background":"#faf8ff","on-secondary-fixed-variant":"#004b73","primary-fixed-dim":"#c3c0ff"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"space-xs":"0.25rem","margin-mobile":"1rem","margin":"2rem","space-md":"1rem","space-lg":"1.5rem","gutter-mobile":"1rem","gutter":"1.5rem","space-xl":"2.5rem","space-sm":"0.5rem"},"fontFamily":{"body-md":["Inter"],"title-md":["Inter"],"code-sm":["JetBrains Mono"],"headline-lg-mobile":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"label-sm":["Inter"],"headline-xl-mobile":["Inter"],"headline-xl":["Inter"],"label-md":["Inter"],"headline-lg":["Inter"]},"fontSize":{"body-md":["0.875rem",{"lineHeight":"1.375rem","letterSpacing":"0em","fontWeight":"400"}],"title-md":["1rem",{"lineHeight":"1.5rem","letterSpacing":"-0.01em","fontWeight":"500"}],"code-sm":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0em","fontWeight":"400"}],"headline-lg-mobile":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-md":["1.25rem",{"lineHeight":"1.75rem","letterSpacing":"-0.015em","fontWeight":"600"}],"body-lg":["1rem",{"lineHeight":"1.5rem","letterSpacing":"-0.005em","fontWeight":"400"}],"label-sm":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.01em","fontWeight":"500"}],"headline-xl-mobile":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-xl":["2.25rem",{"lineHeight":"2.75rem","letterSpacing":"-0.025em","fontWeight":"600"}],"label-md":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"-0.005em","fontWeight":"500"}],"headline-lg":["1.75rem",{"lineHeight":"2.25rem","letterSpacing":"-0.02em","fontWeight":"600"}]}}}};</script></head><body class="bg-background font-body-md text-body-md text-on-surface antialiased min-h-screen"><aside class="fixed left-0 top-0 h-full w-64 bg-surface-container-lowest shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-50 flex flex-col justify-between overflow-y-auto"><div class="p-space-lg flex flex-col gap-space-lg"><div class="flex items-center gap-space-sm"><img alt="Platform Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCpysk9T4Ocg_5j4VPlEBw_PmYBXI0k0k9c5fgR0Yi-YEO8jZAW6D6cTv-PwOTWmEe-0MBg4XQr3tQSozZ6RS2IOAu2OrbgIsq0Xs83kc96WxfenVzkDrwj4W5j3qe6DKvfchLkTgiugGgMAm5-XWkzBbJEUoPLiyufSkjAlsY9myuyPkgNOfzml2ZtjVOQZOzGtju_xUezmRCUo1oZ80tHdwmGRS0jEvDKek1JkMI"/><div class="flex flex-col"><span class="font-title-md text-title-md text-on-surface leading-tight">Workspace OS</span><span class="font-label-sm text-label-sm text-on-surface-variant">v2.4 Enterprise</span></div></div><nav class="flex flex-col gap-space-lg" data-active-classes="bg-surface-container-high text-primary font-medium rounded-xl"><div class="flex flex-col gap-space-xs"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Main</span><div class="flex flex-col gap-1"><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="home" href="#"><span class="font-label-md text-label-md">Home</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="analytics" href="#"><span class="font-label-md text-label-md">Analytics</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="projects" href="#"><span class="font-label-md text-label-md">Projects</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="tasks" href="#"><span class="font-label-md text-label-md">Tasks</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="team-members" href="#"><span class="font-label-md text-label-md">Team Members</span></a></div></div><div class="flex flex-col gap-space-xs"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Management</span><div class="flex flex-col gap-1"><a aria-current="page" class="flex items-center px-space-sm py-2 transition-colors bg-surface-container-high text-primary font-medium rounded-xl" data-path="store-locator" href="#"><span class="font-label-md text-label-md">Store Locator</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="billing-and-invoices" href="#"><span class="font-label-md text-label-md">Billing &amp; Invoices</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="integrations" href="#"><span class="font-label-md text-label-md">Integrations</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="documents" href="#"><span class="font-label-md text-label-md">Documents</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="reports" href="#"><span class="font-label-md text-label-md">Reports</span></a></div></div><div class="flex flex-col gap-space-xs"><span class="px-space-sm font-label-sm text-label-sm text-on-surface-variant uppercase tracking-wider">Preferences</span><div class="flex flex-col gap-1"><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="settings" href="#"><span class="font-label-md text-label-md">Settings</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="security-and-access" href="#"><span class="font-label-md text-label-md">Security &amp; Access</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="help-center" href="#"><span class="font-label-md text-label-md">Help Center</span></a><a class="flex items-center px-space-sm py-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" data-path="api-docs" href="#"><span class="font-label-md text-label-md">API Docs</span></a></div></div></nav></div><div class="p-space-md m-space-sm rounded-xl bg-surface-container-low flex items-center justify-between"><div class="flex items-center gap-space-sm"><span class="material-symbols-outlined text-primary text-[20px]">cloud_done</span><div class="flex flex-col"><span class="font-label-sm text-label-sm text-on-surface font-semibold">Cloud Sync</span><span class="font-code-sm text-code-sm text-on-surface-variant">All systems operational</span></div></div><span class="w-2 h-2 rounded-full bg-tertiary-container"></span></div></aside><div class="pl-64"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/80 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-space-lg"><div class="flex items-center gap-space-md"><img alt="Platform Brand Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrCpysk9T4Ocg_5j4VPlEBw_PmYBXI0k0k9c5fgR0Yi-YEO8jZAW6D6cTv-PwOTWmEe-0MBg4XQr3tQSozZ6RS2IOAu2OrbgIsq0Xs83kc96WxfenVzkDrwj4W5j3qe6DKvfchLkTgiugGgMAm5-XWkzBbJEUoPLiyufSkjAlsY9myuyPkgNOfzml2ZtjVOQZOzGtju_xUezmRCUo1oZ80tHdwmGRS0jEvDKek1JkMI"/><div class="flex items-center gap-space-xs text-on-surface-variant"><span class="font-title-md text-title-md text-on-surface font-medium">Workspace OS</span><span class="text-outline-variant font-label-md text-label-md">/</span><span class="font-body-md text-body-md text-on-surface-variant">Dashboard Home</span></div></div><div class="flex items-center gap-space-lg"><div class="relative flex items-center w-72 bg-surface-container-low rounded-xl px-space-sm py-1.5 focus-within:ring-2 focus-within:ring-primary/20"><span class="material-symbols-outlined text-on-surface-variant text-[20px] mr-space-xs">search</span><input class="w-full bg-transparent font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none" placeholder="Search commands, views..." type="text"/><kbd class="font-code-sm text-code-sm px-1.5 py-0.5 rounded bg-surface-container-high text-on-surface-variant shadow-sm border border-outline-variant/30">⌘K</kbd></div><div class="flex items-center gap-space-sm"><button class="relative p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-colors" type="button"><span class="material-symbols-outlined text-[22px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full ring-2 ring-surface"></span></button><div class="flex items-center gap-space-sm pl-space-xs pr-2 py-1 rounded-full hover:bg-surface-container-high transition-colors cursor-pointer"><img alt="Profile" class="w-8 h-8 rounded-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ1U9gvbvpC93QBFxddDt8bdaNbti66FCY9_nd7JcKuYoa0kV8yW88VHKLUbavEArAzRkW5N-zqehceaemtfriq9kTk5-bvO59NiJbUDosaOBvQqMWtos-AM7fQNajiL4wGZRzPwtBDHA4AlQClvM_waMjgppSojdUu-ngePek9leNqRgOHobrhQMzfmWqbncJqISbzBiEgMDPCwCLz446YbZbq_NFUMPQUht21GU"/><span class="font-label-md text-label-md text-on-surface font-medium">Sarah Connor</span><span class="material-symbols-outlined text-on-surface-variant text-[18px]">expand_more</span></div></div></div></header><main class="w-full pt-16 bg-background px-space-lg py-space-lg min-h-screen"><div class="flex flex-col w-full gap-space-lg">
+<!-- Top Command & Action Bar -->
+<section class="flex flex-col gap-space-md w-full">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-space-md">
+<div class="flex flex-col gap-space-xs">
+<div class="flex items-center gap-space-xs">
+<span class="font-code-sm text-code-sm text-primary tracking-wider uppercase font-semibold bg-primary-fixed/50 px-2 py-0.5 rounded-lg">Geographic Operations</span>
+<span class="text-outline-variant">•</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Live Topology</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-on-surface tracking-tight">Store Locator &amp; Retail Hub</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">Real-time telemetric status, fulfillment routing, and customer footfall across retail centers.</p>
+</div>
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center bg-surface-container-lowest shadow-sm rounded-xl p-1 gap-1">
+<button class="px-3 py-1.5 rounded-lg font-label-md text-label-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container transition-all flex items-center gap-1.5" id="viewListOnly">
+<span class="material-symbols-outlined text-[18px]">view_list</span>
+<span>List</span>
+</button>
+<button class="px-3 py-1.5 rounded-lg font-label-md text-label-md bg-surface-container-high text-primary font-semibold transition-all flex items-center gap-1.5" id="viewSplit">
+<span class="material-symbols-outlined text-[18px]">splitscreen_left</span>
+<span>Split View</span>
+</button>
+</div>
+<button class="bg-primary text-on-primary hover:bg-primary-container font-label-md text-label-md px-4 py-2 rounded-xl transition-colors shadow-sm flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">add_location_alt</span>
+<span>Add Hub Node</span>
+</button>
+</div>
+</div>
+<!-- Filter & Filter Bar Deck -->
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col gap-space-md">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md">
+<!-- Interactive Search Input -->
+<div class="relative flex-1 min-w-[280px]">
+<span class="material-symbols-outlined text-on-surface-variant absolute left-3.5 top-1/2 -translate-y-1/2 text-[20px]">search</span>
+<input class="w-full pl-10 pr-24 py-2 bg-surface-container-low rounded-xl font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all" id="storeSearchInput" placeholder="Search by city, ZIP code, hub tier, or landmark..." type="text"/>
+<div class="absolute right-2.5 top-1/2 -translate-y-1/2 flex items-center gap-1">
+<span class="font-code-sm text-code-sm bg-surface-container-high text-on-surface-variant px-1.5 py-0.5 rounded shadow-sm">/</span>
+</div>
+</div>
+<!-- Radius & Sorting Controls -->
+<div class="flex items-center gap-space-sm flex-wrap">
+<div class="flex items-center gap-1.5 bg-surface-container-low px-2 py-1 rounded-xl">
+<span class="font-label-sm text-label-sm text-on-surface-variant px-1.5">Radius:</span>
+<button class="radius-btn px-2.5 py-1 rounded-lg font-label-sm text-label-sm font-semibold bg-surface-container-lowest text-primary shadow-sm">5 mi</button>
+<button class="radius-btn px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">10 mi</button>
+<button class="radius-btn px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">25 mi</button>
+<button class="radius-btn px-2.5 py-1 rounded-lg font-label-sm text-label-sm text-on-surface-variant hover:text-on-surface transition-colors">All</button>
+</div>
+<div class="relative inline-block">
+<select class="appearance-none bg-surface-container-low font-label-md text-label-md text-on-surface pl-3 pr-8 py-2 rounded-xl focus:outline-none cursor-pointer">
+<option>Sort: Nearest Distance</option>
+<option>Sort: Highest Rated</option>
+<option>Sort: Footfall Capacity</option>
+<option>Sort: Most Active</option>
+</select>
+<span class="material-symbols-outlined pointer-events-none absolute right-2.5 top-1/2 -translate-y-1/2 text-on-surface-variant text-[18px]">unfold_more</span>
+</div>
+</div>
+</div>
+<!-- Category Filter Pills -->
+<div class="flex items-center justify-between flex-wrap gap-2 pt-1">
+<div class="flex items-center gap-2 overflow-x-auto pb-1 max-w-full">
+<button class="category-chip px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-primary text-on-primary font-medium flex items-center gap-1.5 shadow-sm">
+<span>All Hubs</span>
+<span class="bg-primary-container/80 text-on-primary text-[10px] px-1.5 py-0.2 rounded-full">24</span>
+</button>
+<button class="category-chip px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+<span>Flagship Hubs</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">6</span>
+</button>
+<button class="category-chip px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+<span>Retail Express</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">10</span>
+</button>
+<button class="category-chip px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-primary-fixed-variant"></span>
+<span>Service &amp; Lab</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">5</span>
+</button>
+<button class="category-chip px-3 py-1.5 rounded-full font-label-sm text-label-sm bg-surface-container-low text-on-surface hover:bg-surface-container-high transition-colors flex items-center gap-1.5">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+<span>Pop-up Pods</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">3</span>
+</button>
+</div>
+<div class="flex items-center gap-2">
+<label class="flex items-center gap-2 cursor-pointer select-none">
+<div class="relative">
+<input checked="" class="sr-only peer" id="toggleOpenNow" type="checkbox"/>
+<div class="w-8 h-4.5 bg-surface-container-highest rounded-full peer peer-checked:bg-tertiary-container transition-colors"></div>
+<div class="dot absolute left-0.5 top-0.5 bg-surface-container-lowest w-3.5 h-3.5 rounded-full transition-transform peer-checked:translate-x-3.5 shadow-sm"></div>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface font-medium">Open Now Only</span>
+</label>
+</div>
+</div>
+</div>
+</section>
+<!-- Metric Strip: Quick Hub Overview -->
+<section class="grid grid-cols-2 md:grid-cols-4 gap-space-md w-full">
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Active Regional Footprint</span>
+<span class="material-symbols-outlined text-[18px] text-secondary">storefront</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">18 / 24</span>
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">92% online</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full mt-2 overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 75%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Avg Store Wait</span>
+<span class="material-symbols-outlined text-[18px] text-primary">schedule</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">4.2 min</span>
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">-1.1 min</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 42%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Click &amp; Collect SLA</span>
+<span class="material-symbols-outlined text-[18px] text-tertiary-container">local_shipping</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">99.4%</span>
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">Optimal</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full mt-2 overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full" style="width: 94%"></div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-space-md rounded-xl shadow-sm flex flex-col justify-between">
+<div class="flex items-center justify-between text-on-surface-variant mb-1">
+<span class="font-label-sm text-label-sm uppercase tracking-wider">Regional CSAT</span>
+<span class="material-symbols-outlined text-[18px] text-primary-container">hotel_class</span>
+</div>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-lg text-headline-lg text-on-surface font-bold">4.88 ★</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant font-medium">1,354 reviews</span>
+</div>
+<div class="w-full bg-surface-container h-1 rounded-full mt-2 overflow-hidden">
+<div class="bg-primary-container h-full rounded-full" style="width: 88%"></div>
+</div>
+</div>
+</section>
+<!-- Main Split Architecture View -->
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg items-start w-full">
+<!-- Left Panel: Directory List (~40% desktop) -->
+<div class="lg:col-span-5 flex flex-col gap-space-md">
+<!-- Section subheader -->
+<div class="flex items-center justify-between px-1">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Seattle Metropolitan Basin</span>
+<span class="font-code-sm text-code-sm bg-surface-container-high px-2 py-0.5 rounded-full text-on-surface-variant font-medium">5 active</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Sorted by proximity</span>
+</div>
+<!-- Store Cards Container -->
+<div class="flex flex-col gap-space-sm max-h-[860px] overflow-y-auto pr-1">
+<!-- Store 1: Selected / Flagship Node -->
+<article class="store-item relative bg-surface-container-lowest rounded-xl p-space-md shadow-md ring-2 ring-primary/80 transition-all cursor-pointer" data-store-id="hub-1">
+<div class="flex items-start justify-between gap-space-sm mb-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-bold">Downtown Flagship Hub</span>
+<span class="font-code-sm text-code-sm bg-secondary-fixed text-on-secondary-fixed font-bold px-2 py-0.5 rounded">HQ #01</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">720 Pine St, Seattle, WA 98101</p>
+</div>
+<div class="flex flex-col items-end">
+<span class="font-label-sm text-label-sm bg-surface-container-high text-primary font-bold px-2 py-0.5 rounded-lg flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">near_me</span>
+                0.8 mi
+              </span>
+<span class="font-code-sm text-code-sm text-on-surface-variant mt-1">~3 min drive</span>
+</div>
+</div>
+<!-- Store Image Preview -->
+<div class="relative w-full h-36 rounded-lg overflow-hidden my-3 shadow-inner">
+<img class="w-full h-full object-cover" data-alt="Modern architectural flagship electronics and technology showroom interior, sleek minimal wooden tables, bright atmospheric ambient lighting, ceiling glass atrium, minimalist Seattle store design." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcGKIsti0zx2bpo7hhVyWFsvSHfJRFbUMfV95-yQo2dRzbzZ0Nncw0UDSwrLJgLWBfOme_Gscm7DaQFTyKxhGHzf_eB2z-rso2abR83y9yHB7pd39AC6tlUM7Re7OWYVzoH-P2QHEGDtM7r_j6ytjixUmwCapGpcVKxP3FZnTx1BOf0aE5eN9SQiZCMIpb-9B5erI0hXjHFZutXdx3H_LtTYL4kKqGE1aFJY4RIDc"/>
+<div class="absolute top-2 left-2 flex gap-1.5">
+<span class="font-code-sm text-code-sm bg-surface/90 backdrop-blur-sm text-tertiary font-semibold px-2 py-0.5 rounded-md flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-container animate-pulse"></span>
+                Open until 9:00 PM
+              </span>
+</div>
+<div class="absolute bottom-2 right-2 bg-inverse-surface/85 backdrop-blur-sm px-2 py-0.5 rounded text-inverse-on-surface font-code-sm text-code-sm flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-300 text-[14px]">star</span>
+<span class="font-semibold">4.9</span>
+<span class="text-inverse-on-surface/70">(342)</span>
+</div>
+</div>
+<!-- Feature Chips -->
+<div class="flex items-center gap-1.5 flex-wrap mb-3.5">
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-0.5 rounded">Express Pickup</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-0.5 rounded">Concierge Desk</span>
+<span class="font-label-sm text-label-sm bg-surface-container text-on-surface px-2 py-0.5 rounded">Hardware Diagnostics</span>
+<span class="font-label-sm text-label-sm bg-surface-container-high text-primary px-2 py-0.5 rounded font-medium">+2 more</span>
+</div>
+<!-- Actions -->
+<div class="flex items-center justify-between pt-2">
+<div class="flex items-center gap-3">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary flex items-center gap-1 transition-colors" href="tel:+12065550190">
+<span class="material-symbols-outlined text-[16px]">call</span>
+                (206) 555-0190
+              </a>
+<button class="font-label-sm text-label-sm text-on-surface-variant hover:text-primary flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">info</span>
+                Details
+              </button>
+</div>
+<button class="bg-primary hover:bg-primary-container text-on-primary font-label-sm text-label-sm px-3 py-1.5 rounded-lg flex items-center gap-1.5 shadow-sm transition-all">
+<span class="material-symbols-outlined text-[16px]">directions</span>
+<span>Directions</span>
+</button>
+</div>
+</article>
+<!-- Store 2 -->
+<article class="store-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer" data-store-id="hub-2">
+<div class="flex items-start justify-between gap-space-sm mb-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold">South Lake Union Tech Point</span>
+<span class="font-code-sm text-code-sm bg-surface-container text-on-surface-variant px-1.5 py-0.5 rounded">LAB #04</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">400 Fairview Ave N, Seattle, WA 98109</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant font-semibold px-2 py-0.5 rounded-lg">1.4 mi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-sm text-label-sm my-2">
+<span class="text-tertiary-container font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+              Open until 8:00 PM
+            </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-[14px]">star</span>
+<strong class="text-on-surface">4.8</strong> (218)
+            </span>
+<span>•</span>
+<span>Locker Access 24/7</span>
+</div>
+<div class="flex items-center gap-1.5 flex-wrap mb-3">
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Genius Bar</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Hardware Lab</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Same-Day Courier</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Queue: <strong class="text-on-surface font-medium">3 waiting</strong> (Fast)</span>
+<button class="text-primary hover:bg-surface-container-high px-2.5 py-1 rounded-lg font-label-sm text-label-sm font-medium flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>Navigate</span>
+</button>
+</div>
+</article>
+<!-- Store 3 -->
+<article class="store-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer" data-store-id="hub-3">
+<div class="flex items-start justify-between gap-space-sm mb-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Bellevue Square Center</span>
+<span class="font-code-sm text-code-sm bg-tertiary-fixed text-on-tertiary-fixed font-bold px-1.5 py-0.5 rounded">RETAIL</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">575 Bellevue Way NE, Bellevue, WA 98004</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant font-semibold px-2 py-0.5 rounded-lg">5.2 mi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-sm text-label-sm my-2">
+<span class="text-tertiary-container font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+              Open until 9:30 PM
+            </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-[14px]">star</span>
+<strong class="text-on-surface">4.7</strong> (512)
+            </span>
+</div>
+<div class="flex items-center gap-1.5 flex-wrap mb-3">
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Curbside Pickup</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Bulk Order Handling</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">VIP Lounge</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Inventory Sync: <strong class="text-secondary font-medium">98.2% Stocked</strong></span>
+<button class="text-primary hover:bg-surface-container-high px-2.5 py-1 rounded-lg font-label-sm text-label-sm font-medium flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>Navigate</span>
+</button>
+</div>
+</article>
+<!-- Store 4 -->
+<article class="store-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer" data-store-id="hub-4">
+<div class="flex items-start justify-between gap-space-sm mb-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Capitol Hill Express Store</span>
+<span class="font-code-sm text-code-sm bg-surface-container text-on-surface-variant px-1.5 py-0.5 rounded">EXP #09</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">1520 11th Ave, Seattle, WA 98122</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant font-semibold px-2 py-0.5 rounded-lg">2.1 mi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-sm text-label-sm my-2">
+<span class="text-tertiary-container font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span>
+              Open until 7:00 PM
+            </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-[14px]">star</span>
+<strong class="text-on-surface">4.6</strong> (189)
+            </span>
+</div>
+<div class="flex items-center gap-1.5 flex-wrap mb-3">
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Automated Lockers</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Battery Exchange</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Locker Availability: <strong class="text-tertiary-container font-medium">14 Empty</strong></span>
+<button class="text-primary hover:bg-surface-container-high px-2.5 py-1 rounded-lg font-label-sm text-label-sm font-medium flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>Navigate</span>
+</button>
+</div>
+</article>
+<!-- Store 5 -->
+<article class="store-item bg-surface-container-lowest rounded-xl p-space-md shadow-sm hover:shadow-md transition-all cursor-pointer" data-store-id="hub-5">
+<div class="flex items-start justify-between gap-space-sm mb-2">
+<div class="flex flex-col">
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface font-semibold">Pioneer Square Innovation Lab</span>
+<span class="font-code-sm text-code-sm bg-secondary-fixed text-on-secondary-fixed font-bold px-1.5 py-0.5 rounded">B2B ONLY</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-0.5">115 1st Ave S, Seattle, WA 98104</p>
+</div>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant font-semibold px-2 py-0.5 rounded-lg">3.0 mi</span>
+</div>
+<div class="flex items-center gap-3 text-on-surface-variant font-label-sm text-label-sm my-2">
+<span class="text-on-surface-variant font-medium flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+              Closes 6:00 PM
+            </span>
+<span>•</span>
+<span class="flex items-center gap-1">
+<span class="material-symbols-outlined text-amber-500 text-[14px]">star</span>
+<strong class="text-on-surface">4.9</strong> (95)
+            </span>
+<span>•</span>
+<span class="text-primary font-medium">Credentials Required</span>
+</div>
+<div class="flex items-center gap-1.5 flex-wrap mb-3">
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Enterprise Sandbox</span>
+<span class="font-label-sm text-label-sm bg-surface-container-low text-on-surface-variant px-2 py-0.5 rounded">Custom Firmware Bench</span>
+</div>
+<div class="flex items-center justify-between pt-1">
+<span class="font-code-sm text-code-sm text-on-surface-variant">Status: <strong class="text-tertiary-container font-medium">Clear for Visits</strong></span>
+<button class="text-primary hover:bg-surface-container-high px-2.5 py-1 rounded-lg font-label-sm text-label-sm font-medium flex items-center gap-1 transition-colors">
+<span class="material-symbols-outlined text-[16px]">navigation</span>
+<span>Navigate</span>
+</button>
+</div>
+</article>
+</div>
+</div>
+<!-- Right Panel: Interactive Styled Vector Map (~60% desktop) -->
+<div class="lg:col-span-7 flex flex-col gap-space-sm sticky top-20">
+<div class="relative w-full h-[780px] rounded-2xl overflow-hidden shadow-lg bg-surface-container-high">
+<!-- Styled Cartographic Surface Simulation -->
+<div class="absolute inset-0 w-full h-full bg-[#eef3fb] overflow-hidden select-none">
+<!-- Stylized Puget Sound Waterbody (SVG Vector) -->
+<svg class="absolute inset-0 w-full h-full" preserveaspectratio="none" viewbox="0 0 1000 800" xmlns="http://www.w3.org/2000/svg">
+<defs>
+<pattern height="40" id="grid" patternunits="userSpaceOnUse" width="40">
+<path d="M 40 0 L 0 0 0 40" fill="none" stroke="#d5e1f5" stroke-dasharray="2,3" stroke-width="0.8"></path>
+</pattern>
+<lineargradient id="waterGrad" x1="0%" x2="100%" y1="0%" y2="100%">
+<stop offset="0%" stop-color="#cfe2fe"></stop>
+<stop offset="100%" stop-color="#b8d5fb"></stop>
+</lineargradient>
+</defs>
+<!-- Grid backdrop -->
+<rect fill="url(#grid)" height="100%" width="100%"></rect>
+<!-- Elliott Bay / Puget Sound Water Coastline -->
+<path d="M 0 0 L 220 0 C 240 180, 200 320, 260 450 C 310 560, 280 680, 180 800 L 0 800 Z" fill="url(#waterGrad)" opacity="0.95"></path>
+<path d="M 220 0 C 240 180, 200 320, 260 450 C 310 560, 280 680, 180 800" fill="none" stroke="#9bc2f8" stroke-width="2"></path>
+<!-- Lake Union Simulation -->
+<ellipse cx="610" cy="190" fill="url(#waterGrad)" rx="90" ry="55" stroke="#9bc2f8" stroke-width="1.5"></ellipse>
+<!-- Green Lake / Arboretum Parkland Zones -->
+<path d="M 750 350 C 800 340, 890 390, 860 470 C 830 520, 770 510, 730 460 Z" fill="#d2ecd9" opacity="0.75"></path>
+<ellipse cx="580" cy="60" fill="#d2ecd9" opacity="0.7" rx="45" ry="25"></ellipse>
+<ellipse cx="340" cy="710" fill="#d2ecd9" opacity="0.6" rx="60" ry="40"></ellipse>
+<!-- Highway & Arterial Roads (I-5, WA-520, I-90) -->
+<!-- I-5 Artery -->
+<path d="M 450 0 C 470 200, 480 400, 470 600 C 460 700, 430 800, 430 800" fill="none" stroke="#ffffff" stroke-width="9"></path>
+<path d="M 450 0 C 470 200, 480 400, 470 600 C 460 700, 430 800, 430 800" fill="none" stroke="#fbcfe8" stroke-width="5"></path>
+<!-- I-90 Cross Bridge Artery -->
+<path d="M 280 570 C 420 570, 600 590, 1000 620" fill="none" stroke="#ffffff" stroke-width="8"></path>
+<path d="M 280 570 C 420 570, 600 590, 1000 620" fill="none" stroke="#fed7aa" stroke-width="4.5"></path>
+<!-- WA-520 Floating Bridge Artery -->
+<path d="M 500 240 C 650 250, 800 260, 1000 280" fill="none" stroke="#ffffff" stroke-width="7"></path>
+<path d="M 500 240 C 650 250, 800 260, 1000 280" fill="none" stroke="#fed7aa" stroke-width="4"></path>
+<!-- Urban Grid Secondary Blocks -->
+<path d="M 220 380 L 720 380 M 230 420 L 750 420 M 250 460 L 750 460 M 270 500 L 780 500" fill="none" stroke="#e2eaf7" stroke-width="2.5"></path>
+<path d="M 330 330 L 330 550 M 380 300 L 380 560 M 430 280 L 430 560 M 520 280 L 520 560 M 580 320 L 580 560" fill="none" stroke="#e2eaf7" stroke-width="2.5"></path>
+<!-- Waterway Labels -->
+<text fill="#3b82f6" font-family="Inter" font-size="12" font-weight="600" letter-spacing="2" opacity="0.6" transform="rotate(-70 70 420)" x="70" y="420">ELLIOTT BAY</text>
+<text fill="#3b82f6" font-family="Inter" font-size="10" font-weight="500" letter-spacing="1" opacity="0.6" x="570" y="195">LAKE UNION</text>
+<text fill="#15803d" font-family="Inter" font-size="10" font-weight="500" letter-spacing="1" opacity="0.6" x="820" y="440">WASHINGTON PARK</text>
+<!-- Highway Badges in SVG -->
+<g transform="translate(460, 140)">
+<rect fill="#1e3a8a" height="15" rx="3" width="22"></rect>
+<text fill="#fff" font-family="Inter" font-size="8" font-weight="bold" text-anchor="middle" x="11" y="11">I-5</text>
+</g>
+<g transform="translate(680, 240)">
+<rect fill="#047857" height="15" rx="3" width="28"></rect>
+<text fill="#fff" font-family="Inter" font-size="7" font-weight="bold" text-anchor="middle" x="14" y="11">520</text>
+</g>
+</svg>
+</div>
+<!-- Real World Location Meta-Trigger -->
+<div class="hidden" data-location="Seattle, WA" style=""></div>
+<!-- Floating Map Overlay Controls: Top Left Geosearch & Radius Ring Visualizer -->
+<div class="absolute top-4 left-4 z-20 flex items-center gap-2">
+<div class="bg-surface-container-lowest/90 backdrop-blur-md px-3 py-1.5 rounded-xl shadow-md flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary-container animate-pulse"></span>
+<span class="font-code-sm text-code-sm text-on-surface font-semibold">GPS Active: 47.6062° N, 122.3321° W</span>
+</div>
+<div class="bg-surface-container-lowest/90 backdrop-blur-md px-2.5 py-1.5 rounded-xl shadow-md text-on-surface-variant font-label-sm text-label-sm">
+<span>Mesh: 5G Ultra-Band</span>
+</div>
+</div>
+<!-- Floating Map Utility Dock: Top Right -->
+<div class="absolute top-4 right-4 z-20 flex flex-col gap-2">
+<div class="bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-md p-1 flex flex-col items-center">
+<button class="w-8 h-8 rounded-lg text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors" title="Zoom in">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+<div class="w-5 h-px bg-surface-container-high my-0.5"></div>
+<button class="w-8 h-8 rounded-lg text-on-surface hover:bg-surface-container flex items-center justify-center transition-colors" title="Zoom out">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+</div>
+<div class="bg-surface-container-lowest/95 backdrop-blur-md rounded-xl shadow-md p-1 flex flex-col items-center gap-1">
+<button class="w-8 h-8 rounded-lg text-primary hover:bg-surface-container-high flex items-center justify-center transition-colors" title="Recenter location">
+<span class="material-symbols-outlined text-[18px]">my_location</span>
+</button>
+<button class="w-8 h-8 rounded-lg text-on-surface-variant hover:bg-surface-container flex items-center justify-center transition-colors" title="Layer switcher">
+<span class="material-symbols-outlined text-[18px]">layers</span>
+</button>
+<button class="w-8 h-8 rounded-lg text-on-surface-variant hover:bg-surface-container flex items-center justify-center transition-colors" title="Expand view">
+<span class="material-symbols-outlined text-[18px]">fullscreen</span>
+</button>
+</div>
+</div>
+<!-- Floating Layer Pill at Bottom Left -->
+<div class="absolute bottom-4 left-4 z-20 bg-surface-container-lowest/95 backdrop-blur-md p-1.5 rounded-xl shadow-md flex items-center gap-1.5">
+<button class="px-2.5 py-1 rounded-lg bg-primary text-on-primary font-label-sm text-label-sm font-medium">Standard</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm transition-colors">Satellite</button>
+<button class="px-2.5 py-1 rounded-lg text-on-surface-variant hover:bg-surface-container font-label-sm text-label-sm transition-colors">Transit Mesh</button>
+</div>
+<!-- Radius Ring Visualizer (Centered on Flagship) -->
+<div class="absolute pointer-events-none rounded-full border border-primary/20 bg-primary/5 w-96 h-96 -translate-x-1/2 -translate-y-1/2 left-[390px] top-[410px]"></div>
+<!-- MAP MARKERS / PINS -->
+<!-- PIN 1: Downtown Flagship Hub (SELECTED) -->
+<div class="absolute left-[390px] top-[410px] -translate-x-1/2 -translate-y-full z-30 cursor-pointer group">
+<div class="flex flex-col items-center">
+<!-- Popover Card Directly Anchored Over Pin 1 -->
+<div class="mb-2 bg-surface-container-lowest text-on-surface rounded-xl shadow-xl p-3 w-64 transform transition-transform duration-200 ease-out group-hover:scale-105 pointer-events-auto">
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-code-sm text-code-sm bg-primary-fixed text-primary font-bold px-1.5 py-0.5 rounded">FLAGSHIP</span>
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-tertiary-container"></span> Open Now
+                </span>
+</div>
+<h4 class="font-title-md text-title-md font-bold text-on-surface leading-tight">Downtown Flagship</h4>
+<p class="font-body-md text-body-md text-on-surface-variant text-[12px] line-clamp-1">720 Pine St • 0.8 mi away</p>
+<div class="flex items-center gap-2 mt-2.5 pt-2">
+<button class="flex-1 bg-primary text-on-primary hover:bg-primary-container text-label-sm font-label-sm font-semibold py-1.5 rounded-lg flex items-center justify-center gap-1 shadow-sm transition-colors">
+<span class="material-symbols-outlined text-[14px]">directions</span>
+                  Directions
+                </button>
+<button class="px-2.5 py-1.5 bg-surface-container text-on-surface hover:bg-surface-container-high rounded-lg text-label-sm font-label-sm transition-colors">
+<span class="material-symbols-outlined text-[16px]">call</span>
+</button>
+</div>
+</div>
+<!-- The Pin Beacon -->
+<div class="relative flex items-center justify-center">
+<span class="absolute w-8 h-8 rounded-full bg-primary/25 animate-ping"></span>
+<div class="relative bg-primary text-on-primary px-2.5 py-1 rounded-full font-code-sm text-code-sm font-bold flex items-center gap-1 shadow-lg border-2 border-surface-container-lowest">
+<span class="material-symbols-outlined text-[14px] text-amber-300">star</span>
+<span>4.9</span>
+</div>
+</div>
+<!-- Pin Pointer Stem -->
+<div class="w-1.5 h-3 bg-primary -mt-0.5 shadow-sm"></div>
+<div class="w-2.5 h-1 bg-on-surface/30 rounded-full blur-[1px]"></div>
+</div>
+</div>
+<!-- PIN 2: South Lake Union Tech Point -->
+<div class="absolute left-[490px] top-[260px] -translate-x-1/2 -translate-y-full z-20 cursor-pointer group">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest text-on-surface px-2.5 py-1 rounded-full font-code-sm text-code-sm font-bold shadow-md hover:shadow-lg transition-transform group-hover:scale-110 flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>SLU • 4.8 ★</span>
+</div>
+<div class="w-1 h-2 bg-on-surface-variant/60 -mt-0.5"></div>
+<div class="w-2 h-1 bg-on-surface/20 rounded-full"></div>
+</div>
+</div>
+<!-- PIN 3: Bellevue Square Center -->
+<div class="absolute left-[780px] top-[390px] -translate-x-1/2 -translate-y-full z-20 cursor-pointer group">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest text-on-surface px-2.5 py-1 rounded-full font-code-sm text-code-sm font-bold shadow-md hover:shadow-lg transition-transform group-hover:scale-110 flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-tertiary-container"></span>
+<span>Bellevue • 4.7 ★</span>
+</div>
+<div class="w-1 h-2 bg-on-surface-variant/60 -mt-0.5"></div>
+<div class="w-2 h-1 bg-on-surface/20 rounded-full"></div>
+</div>
+</div>
+<!-- PIN 4: Capitol Hill Express -->
+<div class="absolute left-[540px] top-[390px] -translate-x-1/2 -translate-y-full z-20 cursor-pointer group">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest text-on-surface px-2.5 py-1 rounded-full font-code-sm text-code-sm font-bold shadow-md hover:shadow-lg transition-transform group-hover:scale-110 flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+<span>Cap Hill • 4.6 ★</span>
+</div>
+<div class="w-1 h-2 bg-on-surface-variant/60 -mt-0.5"></div>
+<div class="w-2 h-1 bg-on-surface/20 rounded-full"></div>
+</div>
+</div>
+<!-- PIN 5: Pioneer Square Innovation Lab -->
+<div class="absolute left-[360px] top-[540px] -translate-x-1/2 -translate-y-full z-20 cursor-pointer group">
+<div class="flex flex-col items-center">
+<div class="bg-surface-container-lowest text-on-surface px-2.5 py-1 rounded-full font-code-sm text-code-sm font-bold shadow-md hover:shadow-lg transition-transform group-hover:scale-110 flex items-center gap-1">
+<span class="w-2 h-2 rounded-full bg-primary-fixed-variant"></span>
+<span>Lab • 4.9 ★</span>
+</div>
+<div class="w-1 h-2 bg-on-surface-variant/60 -mt-0.5"></div>
+<div class="w-2 h-1 bg-on-surface/20 rounded-full"></div>
+</div>
+</div>
+<!-- Active Traffic / Footfall Live Ticker at Bottom Right -->
+<div class="absolute bottom-4 right-4 z-20 bg-surface-container-lowest/90 backdrop-blur-md px-3 py-2 rounded-xl shadow-md flex items-center gap-3">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-tertiary-container">speed</span>
+<span class="font-code-sm text-code-sm text-on-surface">Transit: Normal flow</span>
+</div>
+<span class="text-outline-variant">|</span>
+<div class="flex items-center gap-1.5 font-code-sm text-code-sm text-on-surface-variant">
+<span>Hub Sync:</span>
+<span class="text-primary font-semibold">12 sec ago</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Hub Performance & Fulfillment Operations Matrix -->
+<section class="bg-surface-container-lowest p-space-lg rounded-xl shadow-sm flex flex-col gap-space-md w-full">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-sm">
+<div class="flex flex-col">
+<h2 class="font-title-md text-title-md font-bold text-on-surface">Regional Operational Telemetry</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Live hardware stock level, order pickups fulfillment speed, and service queue volume.</p>
+</div>
+<div class="flex items-center gap-space-sm">
+<button class="font-label-sm text-label-sm text-primary hover:bg-surface-container-high px-3 py-1.5 rounded-lg transition-colors flex items-center gap-1 font-semibold">
+<span class="material-symbols-outlined text-[16px]">file_download</span>
+          Export Audit
+        </button>
+</div>
+</div>
+<!-- Data Table View -->
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left font-body-md text-body-md">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm uppercase tracking-wider">
+<th class="py-2.5 px-4 rounded-l-lg">Hub Designation</th>
+<th class="py-2.5 px-3">Operational Tier</th>
+<th class="py-2.5 px-3">Inventory Readiness</th>
+<th class="py-2.5 px-3">Current Footfall</th>
+<th class="py-2.5 px-3">Locker Health</th>
+<th class="py-2.5 px-4 text-right rounded-r-lg">Quick Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-4 font-title-md text-title-md font-medium text-on-surface">Downtown Flagship Hub</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-primary-fixed text-primary px-2 py-0.5 rounded font-semibold">Tier 1 Flagship</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">96.8%</span>
+<div class="w-20 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full" style="width: 96.8%"></div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-sm text-code-sm text-on-surface-variant">Moderate (42 active)</td>
+<td class="py-3 px-3">
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">100% Online</span>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm text-primary hover:underline font-medium">Manage Node</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-4 font-title-md text-title-md font-medium text-on-surface">South Lake Union Tech Point</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-secondary-fixed text-on-secondary-fixed px-2 py-0.5 rounded font-semibold">Tier 2 Service Lab</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">88.4%</span>
+<div class="w-20 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-secondary h-full rounded-full" style="width: 88.4%"></div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-sm text-code-sm text-on-surface-variant">Low (12 active)</td>
+<td class="py-3 px-3">
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">100% Online</span>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm text-primary hover:underline font-medium">Manage Node</button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-3 px-4 font-title-md text-title-md font-medium text-on-surface">Bellevue Square Center</td>
+<td class="py-3 px-3">
+<span class="font-label-sm text-label-sm bg-tertiary-fixed text-on-tertiary-fixed px-2 py-0.5 rounded font-semibold">Tier 2 Retail</span>
+</td>
+<td class="py-3 px-3">
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-code-sm font-semibold text-on-surface">94.1%</span>
+<div class="w-20 bg-surface-container-high h-1.5 rounded-full overflow-hidden">
+<div class="bg-tertiary-container h-full rounded-full" style="width: 94.1%"></div>
+</div>
+</div>
+</td>
+<td class="py-3 px-3 font-code-sm text-code-sm text-on-surface-variant">High (68 active)</td>
+<td class="py-3 px-3">
+<span class="font-code-sm text-code-sm text-tertiary-container font-semibold">100% Online</span>
+</td>
+<td class="py-3 px-4 text-right">
+<button class="font-label-sm text-label-sm text-primary hover:underline font-medium">Manage Node</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+<script>
+  // Simple micro-interactions for radius pills and selection states
+  document.querySelectorAll('.radius-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.radius-btn').forEach(b => {
+        b.classList.remove('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+        b.classList.add('text-on-surface-variant');
+      });
+      btn.classList.add('bg-surface-container-lowest', 'text-primary', 'shadow-sm', 'font-semibold');
+      btn.classList.remove('text-on-surface-variant');
+    });
+  });
+
+  // Category chip interaction
+  document.querySelectorAll('.category-chip').forEach(chip => {
+    chip.addEventListener('click', () => {
+      document.querySelectorAll('.category-chip').forEach(c => {
+        c.classList.remove('bg-primary', 'text-on-primary');
+        c.classList.add('bg-surface-container-low', 'text-on-surface');
+      });
+      chip.classList.add('bg-primary', 'text-on-primary');
+      chip.classList.remove('bg-surface-container-low', 'text-on-surface');
+    });
+  });
+
+  // Store Card Selection Highlights
+  document.querySelectorAll('.store-item').forEach(item => {
+    item.addEventListener('click', () => {
+      document.querySelectorAll('.store-item').forEach(i => {
+        i.classList.remove('ring-2', 'ring-primary/80');
+      });
+      item.classList.add('ring-2', 'ring-primary/80');
+    });
+  });
+</script></main></div></body></html>

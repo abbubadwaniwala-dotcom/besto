@@ -1,0 +1,1602 @@
+[
+  {
+    "id": 1,
+    "store_id": 1,
+    "author": "Local customer 001",
+    "rating": 7.4,
+    "comment": "Shree Fresh Mart is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 2,
+    "store_id": 2,
+    "author": "Local customer 002",
+    "rating": 9.0,
+    "comment": "Mahalaxmi Care Pharmacy is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 3,
+    "store_id": 3,
+    "author": "Local customer 003",
+    "rating": 7.0,
+    "comment": "New Digital Hub is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 4,
+    "store_id": 4,
+    "author": "Local customer 004",
+    "rating": 7.2,
+    "comment": "Aarav Style Studio is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 5,
+    "store_id": 5,
+    "author": "Local customer 005",
+    "rating": 7.8,
+    "comment": "Vijay Cafe is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 6,
+    "store_id": 6,
+    "author": "Local customer 006",
+    "rating": 9.0,
+    "comment": "Shubh Opticals is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 7,
+    "store_id": 7,
+    "author": "Local customer 007",
+    "rating": 7.4,
+    "comment": "Indore Daily Needs is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 8,
+    "store_id": 8,
+    "author": "Local customer 008",
+    "rating": 8.6,
+    "comment": "Om Medico is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 9,
+    "store_id": 9,
+    "author": "Local customer 009",
+    "rating": 8.4,
+    "comment": "Classic Mobile Gallery is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 10,
+    "store_id": 10,
+    "author": "Local customer 010",
+    "rating": 8.8,
+    "comment": "City Fashion House is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 11,
+    "store_id": 11,
+    "author": "Local customer 011",
+    "rating": 9.6,
+    "comment": "Narmada Sweets & Snacks is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 12,
+    "store_id": 12,
+    "author": "Local customer 012",
+    "rating": 10.0,
+    "comment": "Rajasthan Book Depot is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 13,
+    "store_id": 13,
+    "author": "Local customer 013",
+    "rating": 8.0,
+    "comment": "Anmol Supermarket is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 14,
+    "store_id": 14,
+    "author": "Local customer 014",
+    "rating": 10.0,
+    "comment": "Central Wellness Pharmacy is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 15,
+    "store_id": 15,
+    "author": "Local customer 015",
+    "rating": 8.6,
+    "comment": "Malwa Electro World is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 16,
+    "store_id": 16,
+    "author": "Local customer 016",
+    "rating": 8.4,
+    "comment": "Sarthak Trends Boutique is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 17,
+    "store_id": 17,
+    "author": "Local customer 017",
+    "rating": 9.0,
+    "comment": "Royal Food Corner is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 18,
+    "store_id": 18,
+    "author": "Local customer 018",
+    "rating": 9.2,
+    "comment": "Shree Home Needs is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 19,
+    "store_id": 19,
+    "author": "Local customer 019",
+    "rating": 7.4,
+    "comment": "Mahalaxmi Green Basket is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 20,
+    "store_id": 20,
+    "author": "Local customer 020",
+    "rating": 7.2,
+    "comment": "New Health Plus is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 21,
+    "store_id": 21,
+    "author": "Local customer 021",
+    "rating": 8.6,
+    "comment": "Aarav Tech Corner is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 22,
+    "store_id": 22,
+    "author": "Local customer 022",
+    "rating": 8.2,
+    "comment": "Vijay Clothing Co. is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 23,
+    "store_id": 23,
+    "author": "Local customer 023",
+    "rating": 7.6,
+    "comment": "Shubh Bakery is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 24,
+    "store_id": 24,
+    "author": "Local customer 024",
+    "rating": 9.4,
+    "comment": "Indore Repair Centre is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 25,
+    "store_id": 25,
+    "author": "Local customer 025",
+    "rating": 9.2,
+    "comment": "Om General Stores is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 26,
+    "store_id": 26,
+    "author": "Local customer 026",
+    "rating": 7.0,
+    "comment": "Classic Medical Store is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 27,
+    "store_id": 27,
+    "author": "Local customer 027",
+    "rating": 8.2,
+    "comment": "City Smart Devices is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 28,
+    "store_id": 28,
+    "author": "Local customer 028",
+    "rating": 7.8,
+    "comment": "Narmada Footwear House is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 29,
+    "store_id": 29,
+    "author": "Local customer 029",
+    "rating": 10.0,
+    "comment": "Rajasthan Kitchen is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 30,
+    "store_id": 30,
+    "author": "Local customer 030",
+    "rating": 8.0,
+    "comment": "Anmol Gift Gallery is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 31,
+    "store_id": 31,
+    "author": "Local customer 031",
+    "rating": 9.0,
+    "comment": "Central Fresh Mart is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 32,
+    "store_id": 32,
+    "author": "Local customer 032",
+    "rating": 8.4,
+    "comment": "Malwa Care Pharmacy is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 33,
+    "store_id": 33,
+    "author": "Local customer 033",
+    "rating": 7.4,
+    "comment": "Sarthak Digital Hub is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 34,
+    "store_id": 34,
+    "author": "Local customer 034",
+    "rating": 9.0,
+    "comment": "Royal Style Studio is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 35,
+    "store_id": 35,
+    "author": "Local customer 035",
+    "rating": 8.8,
+    "comment": "Shree Cafe is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 36,
+    "store_id": 36,
+    "author": "Local customer 036",
+    "rating": 8.2,
+    "comment": "Mahalaxmi Opticals is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 37,
+    "store_id": 37,
+    "author": "Local customer 037",
+    "rating": 8.8,
+    "comment": "New Daily Needs is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 38,
+    "store_id": 38,
+    "author": "Local customer 038",
+    "rating": 6.8,
+    "comment": "Aarav Medico is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 39,
+    "store_id": 39,
+    "author": "Local customer 039",
+    "rating": 8.4,
+    "comment": "Vijay Mobile Gallery is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 40,
+    "store_id": 40,
+    "author": "Local customer 040",
+    "rating": 8.2,
+    "comment": "Shubh Fashion House is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 41,
+    "store_id": 41,
+    "author": "Local customer 041",
+    "rating": 9.6,
+    "comment": "Indore Sweets & Snacks is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 42,
+    "store_id": 42,
+    "author": "Local customer 042",
+    "rating": 8.2,
+    "comment": "Om Book Depot is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 43,
+    "store_id": 43,
+    "author": "Local customer 043",
+    "rating": 8.6,
+    "comment": "Classic Supermarket is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 44,
+    "store_id": 44,
+    "author": "Local customer 044",
+    "rating": 7.2,
+    "comment": "City Wellness Pharmacy is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 45,
+    "store_id": 45,
+    "author": "Local customer 045",
+    "rating": 10.0,
+    "comment": "Narmada Electro World is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 46,
+    "store_id": 46,
+    "author": "Local customer 046",
+    "rating": 7.6,
+    "comment": "Rajasthan Trends Boutique is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 47,
+    "store_id": 47,
+    "author": "Local customer 047",
+    "rating": 7.4,
+    "comment": "Anmol Food Corner is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 48,
+    "store_id": 48,
+    "author": "Local customer 048",
+    "rating": 9.6,
+    "comment": "Central Home Needs is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 49,
+    "store_id": 49,
+    "author": "Local customer 049",
+    "rating": 8.4,
+    "comment": "Malwa Green Basket is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 50,
+    "store_id": 50,
+    "author": "Local customer 050",
+    "rating": 7.0,
+    "comment": "Sarthak Health Plus is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 51,
+    "store_id": 51,
+    "author": "Local customer 051",
+    "rating": 7.6,
+    "comment": "Royal Tech Corner is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 52,
+    "store_id": 52,
+    "author": "Local customer 052",
+    "rating": 7.0,
+    "comment": "Shree Clothing Co. is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 53,
+    "store_id": 53,
+    "author": "Local customer 053",
+    "rating": 7.8,
+    "comment": "Mahalaxmi Bakery is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 54,
+    "store_id": 54,
+    "author": "Local customer 054",
+    "rating": 7.6,
+    "comment": "New Repair Centre is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 55,
+    "store_id": 55,
+    "author": "Local customer 055",
+    "rating": 7.4,
+    "comment": "Aarav General Stores is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 56,
+    "store_id": 56,
+    "author": "Local customer 056",
+    "rating": 8.2,
+    "comment": "Vijay Medical Store is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 57,
+    "store_id": 57,
+    "author": "Local customer 057",
+    "rating": 9.8,
+    "comment": "Shubh Smart Devices is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 58,
+    "store_id": 58,
+    "author": "Local customer 058",
+    "rating": 8.4,
+    "comment": "Indore Footwear House is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 59,
+    "store_id": 59,
+    "author": "Local customer 059",
+    "rating": 8.2,
+    "comment": "Om Kitchen is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 60,
+    "store_id": 60,
+    "author": "Local customer 060",
+    "rating": 8.8,
+    "comment": "Classic Gift Gallery is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 61,
+    "store_id": 61,
+    "author": "Local customer 061",
+    "rating": 8.4,
+    "comment": "City Fresh Mart is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 62,
+    "store_id": 62,
+    "author": "Local customer 062",
+    "rating": 7.0,
+    "comment": "Narmada Care Pharmacy is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 63,
+    "store_id": 63,
+    "author": "Local customer 063",
+    "rating": 9.8,
+    "comment": "Rajasthan Digital Hub is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 64,
+    "store_id": 64,
+    "author": "Local customer 064",
+    "rating": 8.0,
+    "comment": "Anmol Style Studio is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 65,
+    "store_id": 65,
+    "author": "Local customer 065",
+    "rating": 7.4,
+    "comment": "Central Cafe is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 66,
+    "store_id": 66,
+    "author": "Local customer 066",
+    "rating": 8.4,
+    "comment": "Malwa Opticals is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 67,
+    "store_id": 67,
+    "author": "Local customer 067",
+    "rating": 9.6,
+    "comment": "Sarthak Daily Needs is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 68,
+    "store_id": 68,
+    "author": "Local customer 068",
+    "rating": 9.2,
+    "comment": "Royal Medico is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 69,
+    "store_id": 69,
+    "author": "Local customer 069",
+    "rating": 7.4,
+    "comment": "Shree Mobile Gallery is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 70,
+    "store_id": 70,
+    "author": "Local customer 070",
+    "rating": 9.4,
+    "comment": "Mahalaxmi Fashion House is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 71,
+    "store_id": 71,
+    "author": "Local customer 071",
+    "rating": 8.4,
+    "comment": "New Sweets & Snacks is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 72,
+    "store_id": 72,
+    "author": "Local customer 072",
+    "rating": 8.2,
+    "comment": "Aarav Book Depot is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 73,
+    "store_id": 73,
+    "author": "Local customer 073",
+    "rating": 7.8,
+    "comment": "Vijay Supermarket is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 74,
+    "store_id": 74,
+    "author": "Local customer 074",
+    "rating": 9.8,
+    "comment": "Shubh Wellness Pharmacy is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 75,
+    "store_id": 75,
+    "author": "Local customer 075",
+    "rating": 7.6,
+    "comment": "Indore Electro World is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 76,
+    "store_id": 76,
+    "author": "Local customer 076",
+    "rating": 7.2,
+    "comment": "Om Trends Boutique is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 77,
+    "store_id": 77,
+    "author": "Local customer 077",
+    "rating": 7.8,
+    "comment": "Classic Food Corner is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 78,
+    "store_id": 78,
+    "author": "Local customer 078",
+    "rating": 9.0,
+    "comment": "City Home Needs is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 79,
+    "store_id": 79,
+    "author": "Local customer 079",
+    "rating": 9.4,
+    "comment": "Narmada Green Basket is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 80,
+    "store_id": 80,
+    "author": "Local customer 080",
+    "rating": 9.2,
+    "comment": "Rajasthan Health Plus is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 81,
+    "store_id": 81,
+    "author": "Local customer 081",
+    "rating": 8.6,
+    "comment": "Anmol Tech Corner is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 82,
+    "store_id": 82,
+    "author": "Local customer 082",
+    "rating": 8.4,
+    "comment": "Central Clothing Co. is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 83,
+    "store_id": 83,
+    "author": "Local customer 083",
+    "rating": 7.8,
+    "comment": "Malwa Bakery is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 84,
+    "store_id": 84,
+    "author": "Local customer 084",
+    "rating": 8.2,
+    "comment": "Sarthak Repair Centre is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 85,
+    "store_id": 85,
+    "author": "Local customer 085",
+    "rating": 7.2,
+    "comment": "Royal General Stores is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 86,
+    "store_id": 86,
+    "author": "Local customer 086",
+    "rating": 9.2,
+    "comment": "Shree Medical Store is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 87,
+    "store_id": 87,
+    "author": "Local customer 087",
+    "rating": 8.6,
+    "comment": "Mahalaxmi Smart Devices is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 88,
+    "store_id": 88,
+    "author": "Local customer 088",
+    "rating": 9.4,
+    "comment": "New Footwear House is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 89,
+    "store_id": 89,
+    "author": "Local customer 089",
+    "rating": 8.2,
+    "comment": "Aarav Kitchen is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 90,
+    "store_id": 90,
+    "author": "Local customer 090",
+    "rating": 7.6,
+    "comment": "Vijay Gift Gallery is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 91,
+    "store_id": 91,
+    "author": "Local customer 091",
+    "rating": 6.8,
+    "comment": "Shubh Fresh Mart is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 92,
+    "store_id": 92,
+    "author": "Local customer 092",
+    "rating": 9.4,
+    "comment": "Indore Care Pharmacy is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 93,
+    "store_id": 93,
+    "author": "Local customer 093",
+    "rating": 7.0,
+    "comment": "Om Digital Hub is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 94,
+    "store_id": 94,
+    "author": "Local customer 094",
+    "rating": 9.0,
+    "comment": "Classic Style Studio is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 95,
+    "store_id": 95,
+    "author": "Local customer 095",
+    "rating": 7.0,
+    "comment": "City Cafe is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 96,
+    "store_id": 96,
+    "author": "Local customer 096",
+    "rating": 7.8,
+    "comment": "Narmada Opticals is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 97,
+    "store_id": 97,
+    "author": "Local customer 097",
+    "rating": 9.0,
+    "comment": "Rajasthan Daily Needs is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 98,
+    "store_id": 98,
+    "author": "Local customer 098",
+    "rating": 8.4,
+    "comment": "Anmol Medico is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 99,
+    "store_id": 99,
+    "author": "Local customer 099",
+    "rating": 10.0,
+    "comment": "Central Mobile Gallery is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 100,
+    "store_id": 100,
+    "author": "Local customer 100",
+    "rating": 8.0,
+    "comment": "Malwa Fashion House is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 101,
+    "store_id": 101,
+    "author": "Local customer 101",
+    "rating": 9.0,
+    "comment": "Sarthak Sweets & Snacks is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 102,
+    "store_id": 102,
+    "author": "Local customer 102",
+    "rating": 9.0,
+    "comment": "Royal Book Depot is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 103,
+    "store_id": 103,
+    "author": "Local customer 103",
+    "rating": 8.4,
+    "comment": "Shree Supermarket is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 104,
+    "store_id": 104,
+    "author": "Local customer 104",
+    "rating": 7.0,
+    "comment": "Mahalaxmi Wellness Pharmacy is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 105,
+    "store_id": 105,
+    "author": "Local customer 105",
+    "rating": 8.8,
+    "comment": "New Electro World is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 106,
+    "store_id": 106,
+    "author": "Local customer 106",
+    "rating": 8.8,
+    "comment": "Aarav Trends Boutique is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 107,
+    "store_id": 107,
+    "author": "Local customer 107",
+    "rating": 8.8,
+    "comment": "Vijay Food Corner is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 108,
+    "store_id": 108,
+    "author": "Local customer 108",
+    "rating": 9.6,
+    "comment": "Shubh Home Needs is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 109,
+    "store_id": 109,
+    "author": "Local customer 109",
+    "rating": 7.6,
+    "comment": "Indore Green Basket is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 110,
+    "store_id": 110,
+    "author": "Local customer 110",
+    "rating": 7.4,
+    "comment": "Om Health Plus is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 111,
+    "store_id": 111,
+    "author": "Local customer 111",
+    "rating": 9.6,
+    "comment": "Classic Tech Corner is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 112,
+    "store_id": 112,
+    "author": "Local customer 112",
+    "rating": 9.4,
+    "comment": "City Clothing Co. is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 113,
+    "store_id": 113,
+    "author": "Local customer 113",
+    "rating": 9.0,
+    "comment": "Narmada Bakery is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 114,
+    "store_id": 114,
+    "author": "Local customer 114",
+    "rating": 7.4,
+    "comment": "Rajasthan Repair Centre is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 115,
+    "store_id": 115,
+    "author": "Local customer 115",
+    "rating": 8.0,
+    "comment": "Anmol General Stores is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 116,
+    "store_id": 116,
+    "author": "Local customer 116",
+    "rating": 10.0,
+    "comment": "Central Medical Store is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 117,
+    "store_id": 117,
+    "author": "Local customer 117",
+    "rating": 7.8,
+    "comment": "Malwa Smart Devices is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 118,
+    "store_id": 118,
+    "author": "Local customer 118",
+    "rating": 9.0,
+    "comment": "Sarthak Footwear House is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 119,
+    "store_id": 119,
+    "author": "Local customer 119",
+    "rating": 9.8,
+    "comment": "Royal Kitchen is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 120,
+    "store_id": 120,
+    "author": "Local customer 120",
+    "rating": 8.6,
+    "comment": "Shree Gift Gallery is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 121,
+    "store_id": 121,
+    "author": "Local customer 121",
+    "rating": 7.2,
+    "comment": "Mahalaxmi Fresh Mart is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 122,
+    "store_id": 122,
+    "author": "Local customer 122",
+    "rating": 8.2,
+    "comment": "New Care Pharmacy is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 123,
+    "store_id": 123,
+    "author": "Local customer 123",
+    "rating": 7.2,
+    "comment": "Aarav Digital Hub is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 124,
+    "store_id": 124,
+    "author": "Local customer 124",
+    "rating": 8.8,
+    "comment": "Vijay Style Studio is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 125,
+    "store_id": 125,
+    "author": "Local customer 125",
+    "rating": 9.2,
+    "comment": "Shubh Cafe is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 126,
+    "store_id": 126,
+    "author": "Local customer 126",
+    "rating": 8.6,
+    "comment": "Indore Opticals is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 127,
+    "store_id": 127,
+    "author": "Local customer 127",
+    "rating": 9.6,
+    "comment": "Om Daily Needs is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 128,
+    "store_id": 128,
+    "author": "Local customer 128",
+    "rating": 8.4,
+    "comment": "Classic Medico is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 129,
+    "store_id": 129,
+    "author": "Local customer 129",
+    "rating": 7.2,
+    "comment": "City Mobile Gallery is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 130,
+    "store_id": 130,
+    "author": "Local customer 130",
+    "rating": 7.6,
+    "comment": "Narmada Fashion House is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 131,
+    "store_id": 131,
+    "author": "Local customer 131",
+    "rating": 8.8,
+    "comment": "Rajasthan Sweets & Snacks is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 132,
+    "store_id": 132,
+    "author": "Local customer 132",
+    "rating": 7.0,
+    "comment": "Anmol Book Depot is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 133,
+    "store_id": 133,
+    "author": "Local customer 133",
+    "rating": 9.2,
+    "comment": "Central Supermarket is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 134,
+    "store_id": 134,
+    "author": "Local customer 134",
+    "rating": 8.6,
+    "comment": "Malwa Wellness Pharmacy is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 135,
+    "store_id": 135,
+    "author": "Local customer 135",
+    "rating": 8.8,
+    "comment": "Sarthak Electro World is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 136,
+    "store_id": 136,
+    "author": "Local customer 136",
+    "rating": 9.2,
+    "comment": "Royal Trends Boutique is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 137,
+    "store_id": 137,
+    "author": "Local customer 137",
+    "rating": 9.2,
+    "comment": "Shree Food Corner is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 138,
+    "store_id": 138,
+    "author": "Local customer 138",
+    "rating": 7.8,
+    "comment": "Mahalaxmi Home Needs is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 139,
+    "store_id": 139,
+    "author": "Local customer 139",
+    "rating": 8.2,
+    "comment": "New Green Basket is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 140,
+    "store_id": 140,
+    "author": "Local customer 140",
+    "rating": 9.6,
+    "comment": "Aarav Health Plus is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 141,
+    "store_id": 141,
+    "author": "Local customer 141",
+    "rating": 8.4,
+    "comment": "Vijay Tech Corner is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 142,
+    "store_id": 142,
+    "author": "Local customer 142",
+    "rating": 7.4,
+    "comment": "Shubh Clothing Co. is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 143,
+    "store_id": 143,
+    "author": "Local customer 143",
+    "rating": 9.4,
+    "comment": "Indore Bakery is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 144,
+    "store_id": 144,
+    "author": "Local customer 144",
+    "rating": 9.6,
+    "comment": "Om Repair Centre is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 145,
+    "store_id": 145,
+    "author": "Local customer 145",
+    "rating": 8.6,
+    "comment": "Classic General Stores is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 146,
+    "store_id": 146,
+    "author": "Local customer 146",
+    "rating": 9.4,
+    "comment": "City Medical Store is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 147,
+    "store_id": 147,
+    "author": "Local customer 147",
+    "rating": 9.0,
+    "comment": "Narmada Smart Devices is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 148,
+    "store_id": 148,
+    "author": "Local customer 148",
+    "rating": 9.6,
+    "comment": "Rajasthan Footwear House is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 149,
+    "store_id": 149,
+    "author": "Local customer 149",
+    "rating": 7.2,
+    "comment": "Anmol Kitchen is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 150,
+    "store_id": 150,
+    "author": "Local customer 150",
+    "rating": 8.0,
+    "comment": "Central Gift Gallery is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 151,
+    "store_id": 151,
+    "author": "Local customer 151",
+    "rating": 8.4,
+    "comment": "Malwa Fresh Mart is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 152,
+    "store_id": 152,
+    "author": "Local customer 152",
+    "rating": 10.0,
+    "comment": "Sarthak Care Pharmacy is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 153,
+    "store_id": 153,
+    "author": "Local customer 153",
+    "rating": 8.6,
+    "comment": "Royal Digital Hub is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 154,
+    "store_id": 154,
+    "author": "Local customer 154",
+    "rating": 6.8,
+    "comment": "Shree Style Studio is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 155,
+    "store_id": 155,
+    "author": "Local customer 155",
+    "rating": 7.0,
+    "comment": "Mahalaxmi Cafe is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 156,
+    "store_id": 156,
+    "author": "Local customer 156",
+    "rating": 9.8,
+    "comment": "New Opticals is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 157,
+    "store_id": 157,
+    "author": "Local customer 157",
+    "rating": 7.0,
+    "comment": "Aarav Daily Needs is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 158,
+    "store_id": 158,
+    "author": "Local customer 158",
+    "rating": 9.6,
+    "comment": "Vijay Medico is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 159,
+    "store_id": 159,
+    "author": "Local customer 159",
+    "rating": 7.4,
+    "comment": "Shubh Mobile Gallery is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 160,
+    "store_id": 160,
+    "author": "Local customer 160",
+    "rating": 7.6,
+    "comment": "Indore Fashion House is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 161,
+    "store_id": 161,
+    "author": "Local customer 161",
+    "rating": 7.2,
+    "comment": "Om Sweets & Snacks is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 162,
+    "store_id": 162,
+    "author": "Local customer 162",
+    "rating": 9.0,
+    "comment": "Classic Book Depot is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 163,
+    "store_id": 163,
+    "author": "Local customer 163",
+    "rating": 7.0,
+    "comment": "City Supermarket is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 164,
+    "store_id": 164,
+    "author": "Local customer 164",
+    "rating": 9.4,
+    "comment": "Narmada Wellness Pharmacy is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 165,
+    "store_id": 165,
+    "author": "Local customer 165",
+    "rating": 7.4,
+    "comment": "Rajasthan Electro World is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 166,
+    "store_id": 166,
+    "author": "Local customer 166",
+    "rating": 7.0,
+    "comment": "Anmol Trends Boutique is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 167,
+    "store_id": 167,
+    "author": "Local customer 167",
+    "rating": 8.2,
+    "comment": "Central Food Corner is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 168,
+    "store_id": 168,
+    "author": "Local customer 168",
+    "rating": 7.8,
+    "comment": "Malwa Home Needs is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 169,
+    "store_id": 169,
+    "author": "Local customer 169",
+    "rating": 7.6,
+    "comment": "Sarthak Green Basket is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 170,
+    "store_id": 170,
+    "author": "Local customer 170",
+    "rating": 8.8,
+    "comment": "Royal Health Plus is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 171,
+    "store_id": 171,
+    "author": "Local customer 171",
+    "rating": 7.6,
+    "comment": "Shree Tech Corner is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 172,
+    "store_id": 172,
+    "author": "Local customer 172",
+    "rating": 7.6,
+    "comment": "Mahalaxmi Clothing Co. is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 173,
+    "store_id": 173,
+    "author": "Local customer 173",
+    "rating": 8.0,
+    "comment": "New Bakery is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 174,
+    "store_id": 174,
+    "author": "Local customer 174",
+    "rating": 8.8,
+    "comment": "Aarav Repair Centre is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 175,
+    "store_id": 175,
+    "author": "Local customer 175",
+    "rating": 8.2,
+    "comment": "Vijay General Stores is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 176,
+    "store_id": 176,
+    "author": "Local customer 176",
+    "rating": 9.6,
+    "comment": "Shubh Medical Store is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 177,
+    "store_id": 177,
+    "author": "Local customer 177",
+    "rating": 6.8,
+    "comment": "Indore Smart Devices is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 178,
+    "store_id": 178,
+    "author": "Local customer 178",
+    "rating": 9.4,
+    "comment": "Om Footwear House is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 179,
+    "store_id": 179,
+    "author": "Local customer 179",
+    "rating": 7.6,
+    "comment": "Classic Kitchen is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 180,
+    "store_id": 180,
+    "author": "Local customer 180",
+    "rating": 9.8,
+    "comment": "City Gift Gallery is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 181,
+    "store_id": 181,
+    "author": "Local customer 181",
+    "rating": 9.8,
+    "comment": "Narmada Fresh Mart is a convenient neighborhood store in Vijay Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 182,
+    "store_id": 182,
+    "author": "Local customer 182",
+    "rating": 9.4,
+    "comment": "Rajasthan Care Pharmacy is a convenient neighborhood store in Rajwada.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 183,
+    "store_id": 183,
+    "author": "Local customer 183",
+    "rating": 9.6,
+    "comment": "Anmol Digital Hub is a convenient neighborhood store in Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 184,
+    "store_id": 184,
+    "author": "Local customer 184",
+    "rating": 7.2,
+    "comment": "Central Style Studio is a convenient neighborhood store in Bhawarkua.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 185,
+    "store_id": 185,
+    "author": "Local customer 185",
+    "rating": 8.0,
+    "comment": "Malwa Cafe is a convenient neighborhood store in Rau.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 186,
+    "store_id": 186,
+    "author": "Local customer 186",
+    "rating": 7.2,
+    "comment": "Sarthak Opticals is a convenient neighborhood store in Annapurna.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 187,
+    "store_id": 187,
+    "author": "Local customer 187",
+    "rating": 9.6,
+    "comment": "Royal Daily Needs is a convenient neighborhood store in Sudama Nagar.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 188,
+    "store_id": 188,
+    "author": "Local customer 188",
+    "rating": 9.8,
+    "comment": "Shree Medico is a convenient neighborhood store in Scheme 78.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 189,
+    "store_id": 189,
+    "author": "Local customer 189",
+    "rating": 8.8,
+    "comment": "Mahalaxmi Mobile Gallery is a convenient neighborhood store in Scheme 54.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 190,
+    "store_id": 190,
+    "author": "Local customer 190",
+    "rating": 7.8,
+    "comment": "New Fashion House is a convenient neighborhood store in MR 10.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 191,
+    "store_id": 191,
+    "author": "Local customer 191",
+    "rating": 7.2,
+    "comment": "Aarav Sweets & Snacks is a convenient neighborhood store in Bengali Square.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 192,
+    "store_id": 192,
+    "author": "Local customer 192",
+    "rating": 8.8,
+    "comment": "Vijay Book Depot is a convenient neighborhood store in New Palasia.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 193,
+    "store_id": 193,
+    "author": "Local customer 193",
+    "rating": 8.4,
+    "comment": "Shubh Supermarket is a convenient neighborhood store in Sapna Sangeeta.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 194,
+    "store_id": 194,
+    "author": "Local customer 194",
+    "rating": 9.4,
+    "comment": "Indore Wellness Pharmacy is a convenient neighborhood store in Khajrana.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 195,
+    "store_id": 195,
+    "author": "Local customer 195",
+    "rating": 9.0,
+    "comment": "Om Electro World is a convenient neighborhood store in Airport Road.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 196,
+    "store_id": 196,
+    "author": "Local customer 196",
+    "rating": 7.6,
+    "comment": "Classic Trends Boutique is a convenient neighborhood store in Mhow Naka.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 197,
+    "store_id": 197,
+    "author": "Local customer 197",
+    "rating": 8.6,
+    "comment": "City Food Corner is a convenient neighborhood store in Geeta Bhawan.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 198,
+    "store_id": 198,
+    "author": "Local customer 198",
+    "rating": 7.0,
+    "comment": "Narmada Home Needs is a convenient neighborhood store in LIG Colony.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 199,
+    "store_id": 199,
+    "author": "Local customer 199",
+    "rating": 7.4,
+    "comment": "Rajasthan Green Basket is a convenient neighborhood store in Silicon City.",
+    "created_at": "2026-11-01"
+  },
+  {
+    "id": 200,
+    "store_id": 200,
+    "author": "Local customer 200",
+    "rating": 8.6,
+    "comment": "Anmol Health Plus is a convenient neighborhood store in Kanadia Road.",
+    "created_at": "2026-11-01"
+  }
+]

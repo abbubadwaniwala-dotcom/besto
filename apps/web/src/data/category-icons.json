@@ -1,0 +1,38 @@
+[
+  {
+    "id": "ICON-TOP023",
+    "category_code": "TOP023",
+    "name": "Grocery",
+    "svg_symbol": "icon-TOP023"
+  },
+  {
+    "id": "ICON-TOP016",
+    "category_code": "TOP016",
+    "name": "Pharmacy",
+    "svg_symbol": "icon-TOP016"
+  },
+  {
+    "id": "ICON-TOP020",
+    "category_code": "TOP020",
+    "name": "Electronics",
+    "svg_symbol": "icon-TOP020"
+  },
+  {
+    "id": "ICON-TOP019",
+    "category_code": "TOP019",
+    "name": "Fashion",
+    "svg_symbol": "icon-TOP019"
+  },
+  {
+    "id": "ICON-TOP004",
+    "category_code": "TOP004",
+    "name": "Food & Cafe",
+    "svg_symbol": "icon-TOP004"
+  },
+  {
+    "id": "ICON-TOP024",
+    "category_code": "TOP024",
+    "name": "Services",
+    "svg_symbol": "icon-TOP024"
+  }
+]

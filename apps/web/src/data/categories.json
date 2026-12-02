@@ -1,0 +1,8948 @@
+[
+  {
+    "id": "TOP001",
+    "name": "Photography",
+    "group": "top level",
+    "icon": "icon-TOP001",
+    "tags": []
+  },
+  {
+    "id": "TOP002",
+    "name": "Musical Instruments",
+    "group": "top level",
+    "icon": "icon-TOP002",
+    "tags": []
+  },
+  {
+    "id": "TOP003",
+    "name": "Crafts & Hobbies",
+    "group": "top level",
+    "icon": "icon-TOP003",
+    "tags": []
+  },
+  {
+    "id": "TOP004",
+    "name": "Food & Cafe",
+    "group": "top level",
+    "icon": "icon-TOP004",
+    "tags": []
+  },
+  {
+    "id": "TOP005",
+    "name": "Jewellery & Watches",
+    "group": "top level",
+    "icon": "icon-TOP005",
+    "tags": []
+  },
+  {
+    "id": "TOP006",
+    "name": "Office Supplies",
+    "group": "top level",
+    "icon": "icon-TOP006",
+    "tags": []
+  },
+  {
+    "id": "TOP007",
+    "name": "Cleaning Supplies",
+    "group": "top level",
+    "icon": "icon-TOP007",
+    "tags": []
+  },
+  {
+    "id": "TOP008",
+    "name": "Pet Supplies",
+    "group": "top level",
+    "icon": "icon-TOP008",
+    "tags": []
+  },
+  {
+    "id": "TOP009",
+    "name": "Baby Care",
+    "group": "top level",
+    "icon": "icon-TOP009",
+    "tags": []
+  },
+  {
+    "id": "TOP010",
+    "name": "Sports & Fitness",
+    "group": "top level",
+    "icon": "icon-TOP010",
+    "tags": []
+  },
+  {
+    "id": "TOP011",
+    "name": "Books",
+    "group": "top level",
+    "icon": "icon-TOP011",
+    "tags": []
+  },
+  {
+    "id": "TOP012",
+    "name": "Auto Parts",
+    "group": "top level",
+    "icon": "icon-TOP012",
+    "tags": []
+  },
+  {
+    "id": "TOP013",
+    "name": "Building Materials",
+    "group": "top level",
+    "icon": "icon-TOP013",
+    "tags": []
+  },
+  {
+    "id": "TOP014",
+    "name": "Home Furnishing",
+    "group": "top level",
+    "icon": "icon-TOP014",
+    "tags": []
+  },
+  {
+    "id": "TOP015",
+    "name": "Kitchenware",
+    "group": "top level",
+    "icon": "icon-TOP015",
+    "tags": []
+  },
+  {
+    "id": "TOP016",
+    "name": "Pharmacy",
+    "group": "top level",
+    "icon": "icon-TOP016",
+    "tags": []
+  },
+  {
+    "id": "TOP017",
+    "name": "Beauty & Personal Care",
+    "group": "top level",
+    "icon": "icon-TOP017",
+    "tags": []
+  },
+  {
+    "id": "TOP018",
+    "name": "Footwear",
+    "group": "top level",
+    "icon": "icon-TOP018",
+    "tags": []
+  },
+  {
+    "id": "TOP019",
+    "name": "Clothing",
+    "group": "top level",
+    "icon": "icon-TOP019",
+    "tags": []
+  },
+  {
+    "id": "TOP020",
+    "name": "Electronics",
+    "group": "top level",
+    "icon": "icon-TOP020",
+    "tags": []
+  },
+  {
+    "id": "TOP021",
+    "name": "Sanitary & Plumbing",
+    "group": "top level",
+    "icon": "icon-TOP021",
+    "tags": []
+  },
+  {
+    "id": "TOP022",
+    "name": "Hardware",
+    "group": "top level",
+    "icon": "icon-TOP022",
+    "tags": []
+  },
+  {
+    "id": "TOP023",
+    "name": "Groceries",
+    "group": "top level",
+    "icon": "icon-TOP023",
+    "tags": []
+  },
+  {
+    "id": "TOP024",
+    "name": "Printout & Printing",
+    "group": "top level",
+    "icon": "icon-TOP024",
+    "tags": []
+  },
+  {
+    "id": "TOP025",
+    "name": "Stationery Supplies",
+    "group": "top level",
+    "icon": "icon-TOP025",
+    "tags": []
+  },
+  {
+    "id": "TOP026",
+    "name": "Stationery",
+    "group": "top level",
+    "icon": "icon-TOP026",
+    "tags": []
+  },
+  {
+    "id": "STA001",
+    "name": "Notebooks",
+    "group": "stationery",
+    "icon": "icon-STA001",
+    "tags": []
+  },
+  {
+    "id": "STA002",
+    "name": "Writing Pads",
+    "group": "stationery",
+    "icon": "icon-STA002",
+    "tags": []
+  },
+  {
+    "id": "STA003",
+    "name": "Drawing Books",
+    "group": "stationery",
+    "icon": "icon-STA003",
+    "tags": []
+  },
+  {
+    "id": "STA004",
+    "name": "Sketchbooks",
+    "group": "stationery",
+    "icon": "icon-STA004",
+    "tags": []
+  },
+  {
+    "id": "STA005",
+    "name": "Printer Paper",
+    "group": "stationery",
+    "icon": "icon-STA005",
+    "tags": []
+  },
+  {
+    "id": "STA006",
+    "name": "Copy Paper",
+    "group": "stationery",
+    "icon": "icon-STA006",
+    "tags": []
+  },
+  {
+    "id": "STA007",
+    "name": "Sticky Notes",
+    "group": "stationery",
+    "icon": "icon-STA007",
+    "tags": []
+  },
+  {
+    "id": "STA008",
+    "name": "Index Cards",
+    "group": "stationery",
+    "icon": "icon-STA008",
+    "tags": []
+  },
+  {
+    "id": "STA009",
+    "name": "Envelopes",
+    "group": "stationery",
+    "icon": "icon-STA009",
+    "tags": []
+  },
+  {
+    "id": "STA010",
+    "name": "File Folders",
+    "group": "stationery",
+    "icon": "icon-STA010",
+    "tags": []
+  },
+  {
+    "id": "STA011",
+    "name": "Binders",
+    "group": "stationery",
+    "icon": "icon-STA011",
+    "tags": []
+  },
+  {
+    "id": "STA012",
+    "name": "Paper Clips",
+    "group": "stationery",
+    "icon": "icon-STA012",
+    "tags": []
+  },
+  {
+    "id": "STA013",
+    "name": "Staplers",
+    "group": "stationery",
+    "icon": "icon-STA013",
+    "tags": []
+  },
+  {
+    "id": "STA014",
+    "name": "Staple Pins",
+    "group": "stationery",
+    "icon": "icon-STA014",
+    "tags": []
+  },
+  {
+    "id": "STA015",
+    "name": "Scissors",
+    "group": "stationery",
+    "icon": "icon-STA015",
+    "tags": []
+  },
+  {
+    "id": "STA016",
+    "name": "Glue Sticks",
+    "group": "stationery",
+    "icon": "icon-STA016",
+    "tags": []
+  },
+  {
+    "id": "STA017",
+    "name": "Correction Pens",
+    "group": "stationery",
+    "icon": "icon-STA017",
+    "tags": []
+  },
+  {
+    "id": "STA018",
+    "name": "Highlighters",
+    "group": "stationery",
+    "icon": "icon-STA018",
+    "tags": []
+  },
+  {
+    "id": "STA019",
+    "name": "Ballpoint Pens",
+    "group": "stationery",
+    "icon": "icon-STA019",
+    "tags": []
+  },
+  {
+    "id": "STA020",
+    "name": "Gel Pens",
+    "group": "stationery",
+    "icon": "icon-STA020",
+    "tags": []
+  },
+  {
+    "id": "STA021",
+    "name": "Fountain Pens",
+    "group": "stationery",
+    "icon": "icon-STA021",
+    "tags": []
+  },
+  {
+    "id": "STA022",
+    "name": "Pencils",
+    "group": "stationery",
+    "icon": "icon-STA022",
+    "tags": []
+  },
+  {
+    "id": "STA023",
+    "name": "Mechanical Pencils",
+    "group": "stationery",
+    "icon": "icon-STA023",
+    "tags": []
+  },
+  {
+    "id": "STA024",
+    "name": "Erasers",
+    "group": "stationery",
+    "icon": "icon-STA024",
+    "tags": []
+  },
+  {
+    "id": "STA025",
+    "name": "Sharpeners",
+    "group": "stationery",
+    "icon": "icon-STA025",
+    "tags": []
+  },
+  {
+    "id": "STA026",
+    "name": "Rulers",
+    "group": "stationery",
+    "icon": "icon-STA026",
+    "tags": []
+  },
+  {
+    "id": "STA027",
+    "name": "Geometry Boxes",
+    "group": "stationery",
+    "icon": "icon-STA027",
+    "tags": []
+  },
+  {
+    "id": "STA028",
+    "name": "Markers",
+    "group": "stationery",
+    "icon": "icon-STA028",
+    "tags": []
+  },
+  {
+    "id": "STA029",
+    "name": "Crayons",
+    "group": "stationery",
+    "icon": "icon-STA029",
+    "tags": []
+  },
+  {
+    "id": "STA030",
+    "name": "Watercolor Sets",
+    "group": "stationery",
+    "icon": "icon-STA030",
+    "tags": []
+  },
+  {
+    "id": "STA031",
+    "name": "Paint Brushes",
+    "group": "stationery",
+    "icon": "icon-STA031",
+    "tags": []
+  },
+  {
+    "id": "STA032",
+    "name": "Art Canvas",
+    "group": "stationery",
+    "icon": "icon-STA032",
+    "tags": []
+  },
+  {
+    "id": "STA033",
+    "name": "Chart Paper",
+    "group": "stationery",
+    "icon": "icon-STA033",
+    "tags": []
+  },
+  {
+    "id": "STA034",
+    "name": "Poster Colors",
+    "group": "stationery",
+    "icon": "icon-STA034",
+    "tags": []
+  },
+  {
+    "id": "STA035",
+    "name": "Desk Organizers",
+    "group": "stationery",
+    "icon": "icon-STA035",
+    "tags": []
+  },
+  {
+    "id": "STA036",
+    "name": "Paper Punches",
+    "group": "stationery",
+    "icon": "icon-STA036",
+    "tags": []
+  },
+  {
+    "id": "STA037",
+    "name": "Whiteboard Markers",
+    "group": "stationery",
+    "icon": "icon-STA037",
+    "tags": []
+  },
+  {
+    "id": "STA038",
+    "name": "Chalk",
+    "group": "stationery",
+    "icon": "icon-STA038",
+    "tags": []
+  },
+  {
+    "id": "STA039",
+    "name": "Calculators",
+    "group": "stationery",
+    "icon": "icon-STA039",
+    "tags": []
+  },
+  {
+    "id": "STA040",
+    "name": "Diaries",
+    "group": "stationery",
+    "icon": "icon-STA040",
+    "tags": []
+  },
+  {
+    "id": "STA041",
+    "name": "Planners",
+    "group": "stationery",
+    "icon": "icon-STA041",
+    "tags": []
+  },
+  {
+    "id": "STA042",
+    "name": "Book Covers",
+    "group": "stationery",
+    "icon": "icon-STA042",
+    "tags": []
+  },
+  {
+    "id": "STA043",
+    "name": "Labels",
+    "group": "stationery",
+    "icon": "icon-STA043",
+    "tags": []
+  },
+  {
+    "id": "STA044",
+    "name": "Carbon Paper",
+    "group": "stationery",
+    "icon": "icon-STA044",
+    "tags": []
+  },
+  {
+    "id": "STA045",
+    "name": "Receipt Books",
+    "group": "stationery",
+    "icon": "icon-STA045",
+    "tags": []
+  },
+  {
+    "id": "STA046",
+    "name": "Drawing Pencils",
+    "group": "stationery",
+    "icon": "icon-STA046",
+    "tags": []
+  },
+  {
+    "id": "STA047",
+    "name": "Oil Pastels",
+    "group": "stationery",
+    "icon": "icon-STA047",
+    "tags": []
+  },
+  {
+    "id": "STA048",
+    "name": "Calligraphy Pens",
+    "group": "stationery",
+    "icon": "icon-STA048",
+    "tags": []
+  },
+  {
+    "id": "STA049",
+    "name": "Ink Bottles",
+    "group": "stationery",
+    "icon": "icon-STA049",
+    "tags": []
+  },
+  {
+    "id": "STA050",
+    "name": "Clipboard Boards",
+    "group": "stationery",
+    "icon": "icon-STA050",
+    "tags": []
+  },
+  {
+    "id": "PRT001",
+    "name": "Black and White Printing",
+    "group": "printout",
+    "icon": "icon-PRT001",
+    "tags": []
+  },
+  {
+    "id": "PRT002",
+    "name": "Color Printing",
+    "group": "printout",
+    "icon": "icon-PRT002",
+    "tags": []
+  },
+  {
+    "id": "PRT003",
+    "name": "Photo Printing",
+    "group": "printout",
+    "icon": "icon-PRT003",
+    "tags": []
+  },
+  {
+    "id": "PRT004",
+    "name": "Large Format Printing",
+    "group": "printout",
+    "icon": "icon-PRT004",
+    "tags": []
+  },
+  {
+    "id": "PRT005",
+    "name": "Poster Printing",
+    "group": "printout",
+    "icon": "icon-PRT005",
+    "tags": []
+  },
+  {
+    "id": "PRT006",
+    "name": "Banner Printing",
+    "group": "printout",
+    "icon": "icon-PRT006",
+    "tags": []
+  },
+  {
+    "id": "PRT007",
+    "name": "Visiting Card Printing",
+    "group": "printout",
+    "icon": "icon-PRT007",
+    "tags": []
+  },
+  {
+    "id": "PRT008",
+    "name": "Flyer Printing",
+    "group": "printout",
+    "icon": "icon-PRT008",
+    "tags": []
+  },
+  {
+    "id": "PRT009",
+    "name": "Brochure Printing",
+    "group": "printout",
+    "icon": "icon-PRT009",
+    "tags": []
+  },
+  {
+    "id": "PRT010",
+    "name": "Leaflet Printing",
+    "group": "printout",
+    "icon": "icon-PRT010",
+    "tags": []
+  },
+  {
+    "id": "PRT011",
+    "name": "Invitation Printing",
+    "group": "printout",
+    "icon": "icon-PRT011",
+    "tags": []
+  },
+  {
+    "id": "PRT012",
+    "name": "Wedding Card Printing",
+    "group": "printout",
+    "icon": "icon-PRT012",
+    "tags": []
+  },
+  {
+    "id": "PRT013",
+    "name": "Menu Printing",
+    "group": "printout",
+    "icon": "icon-PRT013",
+    "tags": []
+  },
+  {
+    "id": "PRT014",
+    "name": "Certificate Printing",
+    "group": "printout",
+    "icon": "icon-PRT014",
+    "tags": []
+  },
+  {
+    "id": "PRT015",
+    "name": "Label Printing",
+    "group": "printout",
+    "icon": "icon-PRT015",
+    "tags": []
+  },
+  {
+    "id": "PRT016",
+    "name": "Sticker Printing",
+    "group": "printout",
+    "icon": "icon-PRT016",
+    "tags": []
+  },
+  {
+    "id": "PRT017",
+    "name": "Booklet Printing",
+    "group": "printout",
+    "icon": "icon-PRT017",
+    "tags": []
+  },
+  {
+    "id": "PRT018",
+    "name": "Thesis Printing",
+    "group": "printout",
+    "icon": "icon-PRT018",
+    "tags": []
+  },
+  {
+    "id": "PRT019",
+    "name": "Binding Services",
+    "group": "printout",
+    "icon": "icon-PRT019",
+    "tags": []
+  },
+  {
+    "id": "PRT020",
+    "name": "Spiral Binding",
+    "group": "printout",
+    "icon": "icon-PRT020",
+    "tags": []
+  },
+  {
+    "id": "PRT021",
+    "name": "Hardcover Binding",
+    "group": "printout",
+    "icon": "icon-PRT021",
+    "tags": []
+  },
+  {
+    "id": "PRT022",
+    "name": "Lamination",
+    "group": "printout",
+    "icon": "icon-PRT022",
+    "tags": []
+  },
+  {
+    "id": "PRT023",
+    "name": "ID Card Printing",
+    "group": "printout",
+    "icon": "icon-PRT023",
+    "tags": []
+  },
+  {
+    "id": "PRT024",
+    "name": "Canvas Printing",
+    "group": "printout",
+    "icon": "icon-PRT024",
+    "tags": []
+  },
+  {
+    "id": "PRT025",
+    "name": "Architectural Plotting",
+    "group": "printout",
+    "icon": "icon-PRT025",
+    "tags": []
+  },
+  {
+    "id": "PRT026",
+    "name": "Blueprint Printing",
+    "group": "printout",
+    "icon": "icon-PRT026",
+    "tags": []
+  },
+  {
+    "id": "PRT027",
+    "name": "Scanning Services",
+    "group": "printout",
+    "icon": "icon-PRT027",
+    "tags": []
+  },
+  {
+    "id": "PRT028",
+    "name": "Photocopy Services",
+    "group": "printout",
+    "icon": "icon-PRT028",
+    "tags": []
+  },
+  {
+    "id": "PRT029",
+    "name": "Document Typing",
+    "group": "printout",
+    "icon": "icon-PRT029",
+    "tags": []
+  },
+  {
+    "id": "PRT030",
+    "name": "Resume Printing",
+    "group": "printout",
+    "icon": "icon-PRT030",
+    "tags": []
+  },
+  {
+    "id": "PRT031",
+    "name": "Receipt Printing",
+    "group": "printout",
+    "icon": "icon-PRT031",
+    "tags": []
+  },
+  {
+    "id": "PRT032",
+    "name": "Invoice Printing",
+    "group": "printout",
+    "icon": "icon-PRT032",
+    "tags": []
+  },
+  {
+    "id": "PRT033",
+    "name": "Stamp Making",
+    "group": "printout",
+    "icon": "icon-PRT033",
+    "tags": []
+  },
+  {
+    "id": "PRT034",
+    "name": "Rubber Stamp Printing",
+    "group": "printout",
+    "icon": "icon-PRT034",
+    "tags": []
+  },
+  {
+    "id": "PRT035",
+    "name": "Letterhead Printing",
+    "group": "printout",
+    "icon": "icon-PRT035",
+    "tags": []
+  },
+  {
+    "id": "PRT036",
+    "name": "Envelope Printing",
+    "group": "printout",
+    "icon": "icon-PRT036",
+    "tags": []
+  },
+  {
+    "id": "PRT037",
+    "name": "Calendar Printing",
+    "group": "printout",
+    "icon": "icon-PRT037",
+    "tags": []
+  },
+  {
+    "id": "PRT038",
+    "name": "Custom T Shirt Printing",
+    "group": "printout",
+    "icon": "icon-PRT038",
+    "tags": []
+  },
+  {
+    "id": "PRT039",
+    "name": "Packaging Printing",
+    "group": "printout",
+    "icon": "icon-PRT039",
+    "tags": []
+  },
+  {
+    "id": "PRT040",
+    "name": "Flex Printing",
+    "group": "printout",
+    "icon": "icon-PRT040",
+    "tags": []
+  },
+  {
+    "id": "PRT041",
+    "name": "Screen Printing",
+    "group": "printout",
+    "icon": "icon-PRT041",
+    "tags": []
+  },
+  {
+    "id": "PRT042",
+    "name": "Digital Printing",
+    "group": "printout",
+    "icon": "icon-PRT042",
+    "tags": []
+  },
+  {
+    "id": "PRT043",
+    "name": "Offset Printing",
+    "group": "printout",
+    "icon": "icon-PRT043",
+    "tags": []
+  },
+  {
+    "id": "PRT044",
+    "name": "DTF Printing",
+    "group": "printout",
+    "icon": "icon-PRT044",
+    "tags": []
+  },
+  {
+    "id": "PRT045",
+    "name": "UV Printing",
+    "group": "printout",
+    "icon": "icon-PRT045",
+    "tags": []
+  },
+  {
+    "id": "PRT046",
+    "name": "Stamp Pads",
+    "group": "printout",
+    "icon": "icon-PRT046",
+    "tags": []
+  },
+  {
+    "id": "PRT047",
+    "name": "Photo Frames",
+    "group": "printout",
+    "icon": "icon-PRT047",
+    "tags": []
+  },
+  {
+    "id": "PRT048",
+    "name": "Passport Photos",
+    "group": "printout",
+    "icon": "icon-PRT048",
+    "tags": []
+  },
+  {
+    "id": "PRT049",
+    "name": "Document Upload",
+    "group": "printout",
+    "icon": "icon-PRT049",
+    "tags": []
+  },
+  {
+    "id": "PRT050",
+    "name": "File Conversion",
+    "group": "printout",
+    "icon": "icon-PRT050",
+    "tags": []
+  },
+  {
+    "id": "PRT051",
+    "name": "Design Services",
+    "group": "printout",
+    "icon": "icon-PRT051",
+    "tags": []
+  },
+  {
+    "id": "GRC001",
+    "name": "kirana shop",
+    "group": "groceries",
+    "icon": "icon-GRC001",
+    "tags": []
+  },
+  {
+    "id": "GRC002",
+    "name": "Rice",
+    "group": "groceries",
+    "icon": "icon-GRC002",
+    "tags": []
+  },
+  {
+    "id": "GRC003",
+    "name": "Pulses",
+    "group": "groceries",
+    "icon": "icon-GRC003",
+    "tags": []
+  },
+  {
+    "id": "GRC004",
+    "name": "Wheat Flour",
+    "group": "groceries",
+    "icon": "icon-GRC004",
+    "tags": []
+  },
+  {
+    "id": "GRC005",
+    "name": "Millets",
+    "group": "groceries",
+    "icon": "icon-GRC005",
+    "tags": []
+  },
+  {
+    "id": "GRC006",
+    "name": "Cooking Oil",
+    "group": "groceries",
+    "icon": "icon-GRC006",
+    "tags": []
+  },
+  {
+    "id": "GRC007",
+    "name": "Ghee",
+    "group": "groceries",
+    "icon": "icon-GRC007",
+    "tags": []
+  },
+  {
+    "id": "GRC008",
+    "name": "Sugar",
+    "group": "groceries",
+    "icon": "icon-GRC008",
+    "tags": []
+  },
+  {
+    "id": "GRC009",
+    "name": "Jaggery",
+    "group": "groceries",
+    "icon": "icon-GRC009",
+    "tags": []
+  },
+  {
+    "id": "GRC010",
+    "name": "Salt",
+    "group": "groceries",
+    "icon": "icon-GRC010",
+    "tags": []
+  },
+  {
+    "id": "GRC011",
+    "name": "Spices",
+    "group": "groceries",
+    "icon": "icon-GRC011",
+    "tags": []
+  },
+  {
+    "id": "GRC012",
+    "name": "Tea",
+    "group": "groceries",
+    "icon": "icon-GRC012",
+    "tags": []
+  },
+  {
+    "id": "GRC013",
+    "name": "Coffee",
+    "group": "groceries",
+    "icon": "icon-GRC013",
+    "tags": []
+  },
+  {
+    "id": "GRC014",
+    "name": "Milk",
+    "group": "groceries",
+    "icon": "icon-GRC014",
+    "tags": []
+  },
+  {
+    "id": "GRC015",
+    "name": "Curd",
+    "group": "groceries",
+    "icon": "icon-GRC015",
+    "tags": []
+  },
+  {
+    "id": "GRC016",
+    "name": "Paneer",
+    "group": "groceries",
+    "icon": "icon-GRC016",
+    "tags": []
+  },
+  {
+    "id": "GRC017",
+    "name": "Butter",
+    "group": "groceries",
+    "icon": "icon-GRC017",
+    "tags": []
+  },
+  {
+    "id": "GRC018",
+    "name": "Cheese",
+    "group": "groceries",
+    "icon": "icon-GRC018",
+    "tags": []
+  },
+  {
+    "id": "GRC019",
+    "name": "Bread",
+    "group": "groceries",
+    "icon": "icon-GRC019",
+    "tags": []
+  },
+  {
+    "id": "GRC020",
+    "name": "Eggs",
+    "group": "groceries",
+    "icon": "icon-GRC020",
+    "tags": []
+  },
+  {
+    "id": "GRC021",
+    "name": "Fresh Vegetables",
+    "group": "groceries",
+    "icon": "icon-GRC021",
+    "tags": []
+  },
+  {
+    "id": "GRC022",
+    "name": "Fresh Fruits",
+    "group": "groceries",
+    "icon": "icon-GRC022",
+    "tags": []
+  },
+  {
+    "id": "GRC023",
+    "name": "Leafy Greens",
+    "group": "groceries",
+    "icon": "icon-GRC023",
+    "tags": []
+  },
+  {
+    "id": "GRC024",
+    "name": "Potatoes",
+    "group": "groceries",
+    "icon": "icon-GRC024",
+    "tags": []
+  },
+  {
+    "id": "GRC025",
+    "name": "Onions",
+    "group": "groceries",
+    "icon": "icon-GRC025",
+    "tags": []
+  },
+  {
+    "id": "GRC026",
+    "name": "Tomatoes",
+    "group": "groceries",
+    "icon": "icon-GRC026",
+    "tags": []
+  },
+  {
+    "id": "GRC027",
+    "name": "Garlic",
+    "group": "groceries",
+    "icon": "icon-GRC027",
+    "tags": []
+  },
+  {
+    "id": "GRC028",
+    "name": "Ginger",
+    "group": "groceries",
+    "icon": "icon-GRC028",
+    "tags": []
+  },
+  {
+    "id": "GRC029",
+    "name": "Chilies",
+    "group": "groceries",
+    "icon": "icon-GRC029",
+    "tags": []
+  },
+  {
+    "id": "GRC030",
+    "name": "Pickles",
+    "group": "groceries",
+    "icon": "icon-GRC030",
+    "tags": []
+  },
+  {
+    "id": "GRC031",
+    "name": "Papad",
+    "group": "groceries",
+    "icon": "icon-GRC031",
+    "tags": []
+  },
+  {
+    "id": "GRC032",
+    "name": "Noodles",
+    "group": "groceries",
+    "icon": "icon-GRC032",
+    "tags": []
+  },
+  {
+    "id": "GRC033",
+    "name": "Pasta",
+    "group": "groceries",
+    "icon": "icon-GRC033",
+    "tags": []
+  },
+  {
+    "id": "GRC034",
+    "name": "Biscuits",
+    "group": "groceries",
+    "icon": "icon-GRC034",
+    "tags": []
+  },
+  {
+    "id": "GRC035",
+    "name": "Chips",
+    "group": "groceries",
+    "icon": "icon-GRC035",
+    "tags": []
+  },
+  {
+    "id": "GRC036",
+    "name": "Chocolates",
+    "group": "groceries",
+    "icon": "icon-GRC036",
+    "tags": []
+  },
+  {
+    "id": "GRC037",
+    "name": "Cooking Sauces",
+    "group": "groceries",
+    "icon": "icon-GRC037",
+    "tags": []
+  },
+  {
+    "id": "GRC038",
+    "name": "Breakfast Cereal",
+    "group": "groceries",
+    "icon": "icon-GRC038",
+    "tags": []
+  },
+  {
+    "id": "GRC039",
+    "name": "Oats",
+    "group": "groceries",
+    "icon": "icon-GRC039",
+    "tags": []
+  },
+  {
+    "id": "GRC040",
+    "name": "Flour Mixes",
+    "group": "groceries",
+    "icon": "icon-GRC040",
+    "tags": []
+  },
+  {
+    "id": "GRC041",
+    "name": "Dry Fruits",
+    "group": "groceries",
+    "icon": "icon-GRC041",
+    "tags": []
+  },
+  {
+    "id": "GRC042",
+    "name": "Nuts",
+    "group": "groceries",
+    "icon": "icon-GRC042",
+    "tags": []
+  },
+  {
+    "id": "GRC043",
+    "name": "Seeds",
+    "group": "groceries",
+    "icon": "icon-GRC043",
+    "tags": []
+  },
+  {
+    "id": "GRC044",
+    "name": "Juices",
+    "group": "groceries",
+    "icon": "icon-GRC044",
+    "tags": []
+  },
+  {
+    "id": "GRC045",
+    "name": "Soft Drinks",
+    "group": "groceries",
+    "icon": "icon-GRC045",
+    "tags": []
+  },
+  {
+    "id": "GRC046",
+    "name": "Packaged Water",
+    "group": "groceries",
+    "icon": "icon-GRC046",
+    "tags": []
+  },
+  {
+    "id": "GRC047",
+    "name": "Ice Cream",
+    "group": "groceries",
+    "icon": "icon-GRC047",
+    "tags": []
+  },
+  {
+    "id": "GRC048",
+    "name": "Frozen Foods",
+    "group": "groceries",
+    "icon": "icon-GRC048",
+    "tags": []
+  },
+  {
+    "id": "GRC049",
+    "name": "Canned Foods",
+    "group": "groceries",
+    "icon": "icon-GRC049",
+    "tags": []
+  },
+  {
+    "id": "GRC050",
+    "name": "Baking Ingredients",
+    "group": "groceries",
+    "icon": "icon-GRC050",
+    "tags": []
+  },
+  {
+    "id": "GRC051",
+    "name": "Baby Food",
+    "group": "groceries",
+    "icon": "icon-GRC051",
+    "tags": []
+  },
+  {
+    "id": "HWD001",
+    "name": "Hammers",
+    "group": "hardware",
+    "icon": "icon-HWD001",
+    "tags": []
+  },
+  {
+    "id": "HWD002",
+    "name": "Screwdrivers",
+    "group": "hardware",
+    "icon": "icon-HWD002",
+    "tags": []
+  },
+  {
+    "id": "HWD003",
+    "name": "Spanners",
+    "group": "hardware",
+    "icon": "icon-HWD003",
+    "tags": []
+  },
+  {
+    "id": "HWD004",
+    "name": "Pliers",
+    "group": "hardware",
+    "icon": "icon-HWD004",
+    "tags": []
+  },
+  {
+    "id": "HWD005",
+    "name": "Drill Machines",
+    "group": "hardware",
+    "icon": "icon-HWD005",
+    "tags": []
+  },
+  {
+    "id": "HWD006",
+    "name": "Drill Bits",
+    "group": "hardware",
+    "icon": "icon-HWD006",
+    "tags": []
+  },
+  {
+    "id": "HWD007",
+    "name": "Saws",
+    "group": "hardware",
+    "icon": "icon-HWD007",
+    "tags": []
+  },
+  {
+    "id": "HWD008",
+    "name": "Hand Saws",
+    "group": "hardware",
+    "icon": "icon-HWD008",
+    "tags": []
+  },
+  {
+    "id": "HWD009",
+    "name": "Measuring Tapes",
+    "group": "hardware",
+    "icon": "icon-HWD009",
+    "tags": []
+  },
+  {
+    "id": "HWD010",
+    "name": "Spirit Levels",
+    "group": "hardware",
+    "icon": "icon-HWD010",
+    "tags": []
+  },
+  {
+    "id": "HWD011",
+    "name": "Tool Kits",
+    "group": "hardware",
+    "icon": "icon-HWD011",
+    "tags": []
+  },
+  {
+    "id": "HWD012",
+    "name": "Screws",
+    "group": "hardware",
+    "icon": "icon-HWD012",
+    "tags": []
+  },
+  {
+    "id": "HWD013",
+    "name": "Nails",
+    "group": "hardware",
+    "icon": "icon-HWD013",
+    "tags": []
+  },
+  {
+    "id": "HWD014",
+    "name": "Bolts",
+    "group": "hardware",
+    "icon": "icon-HWD014",
+    "tags": []
+  },
+  {
+    "id": "HWD015",
+    "name": "Nuts",
+    "group": "hardware",
+    "icon": "icon-HWD015",
+    "tags": []
+  },
+  {
+    "id": "HWD016",
+    "name": "Washers",
+    "group": "hardware",
+    "icon": "icon-HWD016",
+    "tags": []
+  },
+  {
+    "id": "HWD017",
+    "name": "Hinges",
+    "group": "hardware",
+    "icon": "icon-HWD017",
+    "tags": []
+  },
+  {
+    "id": "HWD018",
+    "name": "Door Handles",
+    "group": "hardware",
+    "icon": "icon-HWD018",
+    "tags": []
+  },
+  {
+    "id": "HWD019",
+    "name": "Locks",
+    "group": "hardware",
+    "icon": "icon-HWD019",
+    "tags": []
+  },
+  {
+    "id": "HWD020",
+    "name": "Padlocks",
+    "group": "hardware",
+    "icon": "icon-HWD020",
+    "tags": []
+  },
+  {
+    "id": "HWD021",
+    "name": "Chains",
+    "group": "hardware",
+    "icon": "icon-HWD021",
+    "tags": []
+  },
+  {
+    "id": "HWD022",
+    "name": "Wire Ropes",
+    "group": "hardware",
+    "icon": "icon-HWD022",
+    "tags": []
+  },
+  {
+    "id": "HWD023",
+    "name": "Electrical Wire",
+    "group": "hardware",
+    "icon": "icon-HWD023",
+    "tags": []
+  },
+  {
+    "id": "HWD024",
+    "name": "Extension Cords",
+    "group": "hardware",
+    "icon": "icon-HWD024",
+    "tags": []
+  },
+  {
+    "id": "HWD025",
+    "name": "Switches",
+    "group": "hardware",
+    "icon": "icon-HWD025",
+    "tags": []
+  },
+  {
+    "id": "HWD026",
+    "name": "Socket Outlets",
+    "group": "hardware",
+    "icon": "icon-HWD026",
+    "tags": []
+  },
+  {
+    "id": "HWD027",
+    "name": "LED Bulbs",
+    "group": "hardware",
+    "icon": "icon-HWD027",
+    "tags": []
+  },
+  {
+    "id": "HWD028",
+    "name": "Tube Lights",
+    "group": "hardware",
+    "icon": "icon-HWD028",
+    "tags": []
+  },
+  {
+    "id": "HWD029",
+    "name": "Circuit Breakers",
+    "group": "hardware",
+    "icon": "icon-HWD029",
+    "tags": []
+  },
+  {
+    "id": "HWD030",
+    "name": "Fuses",
+    "group": "hardware",
+    "icon": "icon-HWD030",
+    "tags": []
+  },
+  {
+    "id": "HWD031",
+    "name": "Conduits",
+    "group": "hardware",
+    "icon": "icon-HWD031",
+    "tags": []
+  },
+  {
+    "id": "HWD032",
+    "name": "PVC Pipes",
+    "group": "hardware",
+    "icon": "icon-HWD032",
+    "tags": []
+  },
+  {
+    "id": "HWD033",
+    "name": "Pipe Fittings",
+    "group": "hardware",
+    "icon": "icon-HWD033",
+    "tags": []
+  },
+  {
+    "id": "HWD034",
+    "name": "Taps",
+    "group": "hardware",
+    "icon": "icon-HWD034",
+    "tags": []
+  },
+  {
+    "id": "HWD035",
+    "name": "Valves",
+    "group": "hardware",
+    "icon": "icon-HWD035",
+    "tags": []
+  },
+  {
+    "id": "HWD036",
+    "name": "Water Pumps",
+    "group": "hardware",
+    "icon": "icon-HWD036",
+    "tags": []
+  },
+  {
+    "id": "HWD037",
+    "name": "Ladders",
+    "group": "hardware",
+    "icon": "icon-HWD037",
+    "tags": []
+  },
+  {
+    "id": "HWD038",
+    "name": "Lubricants",
+    "group": "hardware",
+    "icon": "icon-HWD038",
+    "tags": []
+  },
+  {
+    "id": "HWD039",
+    "name": "Adhesives",
+    "group": "hardware",
+    "icon": "icon-HWD039",
+    "tags": []
+  },
+  {
+    "id": "HWD040",
+    "name": "Sealants",
+    "group": "hardware",
+    "icon": "icon-HWD040",
+    "tags": []
+  },
+  {
+    "id": "HWD041",
+    "name": "Paint Brushes",
+    "group": "hardware",
+    "icon": "icon-HWD041",
+    "tags": []
+  },
+  {
+    "id": "HWD042",
+    "name": "Wall Paint",
+    "group": "hardware",
+    "icon": "icon-HWD042",
+    "tags": []
+  },
+  {
+    "id": "HWD043",
+    "name": "Primers",
+    "group": "hardware",
+    "icon": "icon-HWD043",
+    "tags": []
+  },
+  {
+    "id": "HWD044",
+    "name": "Sandpaper",
+    "group": "hardware",
+    "icon": "icon-HWD044",
+    "tags": []
+  },
+  {
+    "id": "HWD045",
+    "name": "Door Stoppers",
+    "group": "hardware",
+    "icon": "icon-HWD045",
+    "tags": []
+  },
+  {
+    "id": "HWD046",
+    "name": "Cabinet Hardware",
+    "group": "hardware",
+    "icon": "icon-HWD046",
+    "tags": []
+  },
+  {
+    "id": "HWD047",
+    "name": "Anchor Fasteners",
+    "group": "hardware",
+    "icon": "icon-HWD047",
+    "tags": []
+  },
+  {
+    "id": "HWD048",
+    "name": "Protective Gloves",
+    "group": "hardware",
+    "icon": "icon-HWD048",
+    "tags": []
+  },
+  {
+    "id": "HWD049",
+    "name": "Safety Goggles",
+    "group": "hardware",
+    "icon": "icon-HWD049",
+    "tags": []
+  },
+  {
+    "id": "HWD050",
+    "name": "Tool Boxes",
+    "group": "hardware",
+    "icon": "icon-HWD050",
+    "tags": []
+  },
+  {
+    "id": "SAN001",
+    "name": "Wash Basins",
+    "group": "sanitary",
+    "icon": "icon-SAN001",
+    "tags": []
+  },
+  {
+    "id": "SAN002",
+    "name": "Toilets",
+    "group": "sanitary",
+    "icon": "icon-SAN002",
+    "tags": []
+  },
+  {
+    "id": "SAN003",
+    "name": "Toilet Seats",
+    "group": "sanitary",
+    "icon": "icon-SAN003",
+    "tags": []
+  },
+  {
+    "id": "SAN004",
+    "name": "Urinals",
+    "group": "sanitary",
+    "icon": "icon-SAN004",
+    "tags": []
+  },
+  {
+    "id": "SAN005",
+    "name": "Shower Heads",
+    "group": "sanitary",
+    "icon": "icon-SAN005",
+    "tags": []
+  },
+  {
+    "id": "SAN006",
+    "name": "Shower Panels",
+    "group": "sanitary",
+    "icon": "icon-SAN006",
+    "tags": []
+  },
+  {
+    "id": "SAN007",
+    "name": "Bath Tubs",
+    "group": "sanitary",
+    "icon": "icon-SAN007",
+    "tags": []
+  },
+  {
+    "id": "SAN008",
+    "name": "Kitchen Sinks",
+    "group": "sanitary",
+    "icon": "icon-SAN008",
+    "tags": []
+  },
+  {
+    "id": "SAN009",
+    "name": "Utility Sinks",
+    "group": "sanitary",
+    "icon": "icon-SAN009",
+    "tags": []
+  },
+  {
+    "id": "SAN010",
+    "name": "Basin Mixers",
+    "group": "sanitary",
+    "icon": "icon-SAN010",
+    "tags": []
+  },
+  {
+    "id": "SAN011",
+    "name": "Kitchen Faucets",
+    "group": "sanitary",
+    "icon": "icon-SAN011",
+    "tags": []
+  },
+  {
+    "id": "SAN012",
+    "name": "Shower Faucets",
+    "group": "sanitary",
+    "icon": "icon-SAN012",
+    "tags": []
+  },
+  {
+    "id": "SAN013",
+    "name": "Health Faucets",
+    "group": "sanitary",
+    "icon": "icon-SAN013",
+    "tags": []
+  },
+  {
+    "id": "SAN014",
+    "name": "Flush Tanks",
+    "group": "sanitary",
+    "icon": "icon-SAN014",
+    "tags": []
+  },
+  {
+    "id": "SAN015",
+    "name": "Flush Valves",
+    "group": "sanitary",
+    "icon": "icon-SAN015",
+    "tags": []
+  },
+  {
+    "id": "SAN016",
+    "name": "Drain Covers",
+    "group": "sanitary",
+    "icon": "icon-SAN016",
+    "tags": []
+  },
+  {
+    "id": "SAN017",
+    "name": "Floor Drains",
+    "group": "sanitary",
+    "icon": "icon-SAN017",
+    "tags": []
+  },
+  {
+    "id": "SAN018",
+    "name": "Gratings",
+    "group": "sanitary",
+    "icon": "icon-SAN018",
+    "tags": []
+  },
+  {
+    "id": "SAN019",
+    "name": "Flexible Hoses",
+    "group": "sanitary",
+    "icon": "icon-SAN019",
+    "tags": []
+  },
+  {
+    "id": "SAN020",
+    "name": "Angle Valves",
+    "group": "sanitary",
+    "icon": "icon-SAN020",
+    "tags": []
+  },
+  {
+    "id": "SAN021",
+    "name": "Water Heaters",
+    "group": "sanitary",
+    "icon": "icon-SAN021",
+    "tags": []
+  },
+  {
+    "id": "SAN022",
+    "name": "Exhaust Fans",
+    "group": "sanitary",
+    "icon": "icon-SAN022",
+    "tags": []
+  },
+  {
+    "id": "SAN023",
+    "name": "Bathroom Mirrors",
+    "group": "sanitary",
+    "icon": "icon-SAN023",
+    "tags": []
+  },
+  {
+    "id": "SAN024",
+    "name": "Mirror Cabinets",
+    "group": "sanitary",
+    "icon": "icon-SAN024",
+    "tags": []
+  },
+  {
+    "id": "SAN025",
+    "name": "Towel Rails",
+    "group": "sanitary",
+    "icon": "icon-SAN025",
+    "tags": []
+  },
+  {
+    "id": "SAN026",
+    "name": "Soap Dispensers",
+    "group": "sanitary",
+    "icon": "icon-SAN026",
+    "tags": []
+  },
+  {
+    "id": "SAN027",
+    "name": "Toilet Paper Holders",
+    "group": "sanitary",
+    "icon": "icon-SAN027",
+    "tags": []
+  },
+  {
+    "id": "SAN028",
+    "name": "Shower Curtains",
+    "group": "sanitary",
+    "icon": "icon-SAN028",
+    "tags": []
+  },
+  {
+    "id": "SAN029",
+    "name": "Bathroom Shelves",
+    "group": "sanitary",
+    "icon": "icon-SAN029",
+    "tags": []
+  },
+  {
+    "id": "SAN030",
+    "name": "Toothbrush Holders",
+    "group": "sanitary",
+    "icon": "icon-SAN030",
+    "tags": []
+  },
+  {
+    "id": "SAN031",
+    "name": "Sanitary Napkins",
+    "group": "sanitary",
+    "icon": "icon-SAN031",
+    "tags": []
+  },
+  {
+    "id": "SAN032",
+    "name": "Diapers",
+    "group": "sanitary",
+    "icon": "icon-SAN032",
+    "tags": []
+  },
+  {
+    "id": "SAN033",
+    "name": "Adult Incontinence Products",
+    "group": "sanitary",
+    "icon": "icon-SAN033",
+    "tags": []
+  },
+  {
+    "id": "SAN034",
+    "name": "Sanitary Disposal Bins",
+    "group": "sanitary",
+    "icon": "icon-SAN034",
+    "tags": []
+  },
+  {
+    "id": "SAN035",
+    "name": "Tile Adhesives",
+    "group": "sanitary",
+    "icon": "icon-SAN035",
+    "tags": []
+  },
+  {
+    "id": "SAN036",
+    "name": "Grout",
+    "group": "sanitary",
+    "icon": "icon-SAN036",
+    "tags": []
+  },
+  {
+    "id": "SAN037",
+    "name": "Waterproofing Compounds",
+    "group": "sanitary",
+    "icon": "icon-SAN037",
+    "tags": []
+  },
+  {
+    "id": "SAN038",
+    "name": "CPVC Pipes",
+    "group": "sanitary",
+    "icon": "icon-SAN038",
+    "tags": []
+  },
+  {
+    "id": "SAN039",
+    "name": "UPVC Pipes",
+    "group": "sanitary",
+    "icon": "icon-SAN039",
+    "tags": []
+  },
+  {
+    "id": "SAN040",
+    "name": "Brass Fittings",
+    "group": "sanitary",
+    "icon": "icon-SAN040",
+    "tags": []
+  },
+  {
+    "id": "SAN041",
+    "name": "Pressure Pumps",
+    "group": "sanitary",
+    "icon": "icon-SAN041",
+    "tags": []
+  },
+  {
+    "id": "SAN042",
+    "name": "Water Filters",
+    "group": "sanitary",
+    "icon": "icon-SAN042",
+    "tags": []
+  },
+  {
+    "id": "SAN043",
+    "name": "Bathroom Accessories",
+    "group": "sanitary",
+    "icon": "icon-SAN043",
+    "tags": []
+  },
+  {
+    "id": "SAN044",
+    "name": "Shower Enclosures",
+    "group": "sanitary",
+    "icon": "icon-SAN044",
+    "tags": []
+  },
+  {
+    "id": "SAN045",
+    "name": "Hand Dryers",
+    "group": "sanitary",
+    "icon": "icon-SAN045",
+    "tags": []
+  },
+  {
+    "id": "SAN046",
+    "name": "Toilet Cleaners",
+    "group": "sanitary",
+    "icon": "icon-SAN046",
+    "tags": []
+  },
+  {
+    "id": "SAN047",
+    "name": "Drain Cleaners",
+    "group": "sanitary",
+    "icon": "icon-SAN047",
+    "tags": []
+  },
+  {
+    "id": "SAN048",
+    "name": "Plumbing Tools",
+    "group": "sanitary",
+    "icon": "icon-SAN048",
+    "tags": []
+  },
+  {
+    "id": "SAN049",
+    "name": "Pipe Clamps",
+    "group": "sanitary",
+    "icon": "icon-SAN049",
+    "tags": []
+  },
+  {
+    "id": "SAN050",
+    "name": "Seal Tapes",
+    "group": "sanitary",
+    "icon": "icon-SAN050",
+    "tags": []
+  },
+  {
+    "id": "ELC001",
+    "name": "Mobile Phones",
+    "group": "electronics",
+    "icon": "icon-ELC001",
+    "tags": []
+  },
+  {
+    "id": "ELC002",
+    "name": "Smartphones",
+    "group": "electronics",
+    "icon": "icon-ELC002",
+    "tags": []
+  },
+  {
+    "id": "ELC003",
+    "name": "Feature Phones",
+    "group": "electronics",
+    "icon": "icon-ELC003",
+    "tags": []
+  },
+  {
+    "id": "ELC004",
+    "name": "Tablets",
+    "group": "electronics",
+    "icon": "icon-ELC004",
+    "tags": []
+  },
+  {
+    "id": "ELC005",
+    "name": "Laptops",
+    "group": "electronics",
+    "icon": "icon-ELC005",
+    "tags": []
+  },
+  {
+    "id": "ELC006",
+    "name": "Desktop Computers",
+    "group": "electronics",
+    "icon": "icon-ELC006",
+    "tags": []
+  },
+  {
+    "id": "ELC007",
+    "name": "Monitors",
+    "group": "electronics",
+    "icon": "icon-ELC007",
+    "tags": []
+  },
+  {
+    "id": "ELC008",
+    "name": "Keyboards",
+    "group": "electronics",
+    "icon": "icon-ELC008",
+    "tags": []
+  },
+  {
+    "id": "ELC009",
+    "name": "Mice",
+    "group": "electronics",
+    "icon": "icon-ELC009",
+    "tags": []
+  },
+  {
+    "id": "ELC010",
+    "name": "Printers",
+    "group": "electronics",
+    "icon": "icon-ELC010",
+    "tags": []
+  },
+  {
+    "id": "ELC011",
+    "name": "Scanners",
+    "group": "electronics",
+    "icon": "icon-ELC011",
+    "tags": []
+  },
+  {
+    "id": "ELC012",
+    "name": "WiFi Routers",
+    "group": "electronics",
+    "icon": "icon-ELC012",
+    "tags": []
+  },
+  {
+    "id": "ELC013",
+    "name": "Network Switches",
+    "group": "electronics",
+    "icon": "icon-ELC013",
+    "tags": []
+  },
+  {
+    "id": "ELC014",
+    "name": "Power Banks",
+    "group": "electronics",
+    "icon": "icon-ELC014",
+    "tags": []
+  },
+  {
+    "id": "ELC015",
+    "name": "Chargers",
+    "group": "electronics",
+    "icon": "icon-ELC015",
+    "tags": []
+  },
+  {
+    "id": "ELC016",
+    "name": "USB Cables",
+    "group": "electronics",
+    "icon": "icon-ELC016",
+    "tags": []
+  },
+  {
+    "id": "ELC017",
+    "name": "Headphones",
+    "group": "electronics",
+    "icon": "icon-ELC017",
+    "tags": []
+  },
+  {
+    "id": "ELC018",
+    "name": "Earbuds",
+    "group": "electronics",
+    "icon": "icon-ELC018",
+    "tags": []
+  },
+  {
+    "id": "ELC019",
+    "name": "Speakers",
+    "group": "electronics",
+    "icon": "icon-ELC019",
+    "tags": []
+  },
+  {
+    "id": "ELC020",
+    "name": "Microphones",
+    "group": "electronics",
+    "icon": "icon-ELC020",
+    "tags": []
+  },
+  {
+    "id": "ELC021",
+    "name": "Webcams",
+    "group": "electronics",
+    "icon": "icon-ELC021",
+    "tags": []
+  },
+  {
+    "id": "ELC022",
+    "name": "Televisions",
+    "group": "electronics",
+    "icon": "icon-ELC022",
+    "tags": []
+  },
+  {
+    "id": "ELC023",
+    "name": "Streaming Devices",
+    "group": "electronics",
+    "icon": "icon-ELC023",
+    "tags": []
+  },
+  {
+    "id": "ELC024",
+    "name": "Remote Controls",
+    "group": "electronics",
+    "icon": "icon-ELC024",
+    "tags": []
+  },
+  {
+    "id": "ELC025",
+    "name": "Smart Watches",
+    "group": "electronics",
+    "icon": "icon-ELC025",
+    "tags": []
+  },
+  {
+    "id": "ELC026",
+    "name": "Digital Cameras",
+    "group": "electronics",
+    "icon": "icon-ELC026",
+    "tags": []
+  },
+  {
+    "id": "ELC027",
+    "name": "Camera Lenses",
+    "group": "electronics",
+    "icon": "icon-ELC027",
+    "tags": []
+  },
+  {
+    "id": "ELC028",
+    "name": "Memory Cards",
+    "group": "electronics",
+    "icon": "icon-ELC028",
+    "tags": []
+  },
+  {
+    "id": "ELC029",
+    "name": "USB Drives",
+    "group": "electronics",
+    "icon": "icon-ELC029",
+    "tags": []
+  },
+  {
+    "id": "ELC030",
+    "name": "External Hard Drives",
+    "group": "electronics",
+    "icon": "icon-ELC030",
+    "tags": []
+  },
+  {
+    "id": "ELC031",
+    "name": "Computer Components",
+    "group": "electronics",
+    "icon": "icon-ELC031",
+    "tags": []
+  },
+  {
+    "id": "ELC032",
+    "name": "Graphics Cards",
+    "group": "electronics",
+    "icon": "icon-ELC032",
+    "tags": []
+  },
+  {
+    "id": "ELC033",
+    "name": "Processors",
+    "group": "electronics",
+    "icon": "icon-ELC033",
+    "tags": []
+  },
+  {
+    "id": "ELC034",
+    "name": "RAM Modules",
+    "group": "electronics",
+    "icon": "icon-ELC034",
+    "tags": []
+  },
+  {
+    "id": "ELC035",
+    "name": "Power Supplies",
+    "group": "electronics",
+    "icon": "icon-ELC035",
+    "tags": []
+  },
+  {
+    "id": "ELC036",
+    "name": "UPS Systems",
+    "group": "electronics",
+    "icon": "icon-ELC036",
+    "tags": []
+  },
+  {
+    "id": "ELC037",
+    "name": "Surge Protectors",
+    "group": "electronics",
+    "icon": "icon-ELC037",
+    "tags": []
+  },
+  {
+    "id": "ELC038",
+    "name": "Projectors",
+    "group": "electronics",
+    "icon": "icon-ELC038",
+    "tags": []
+  },
+  {
+    "id": "ELC039",
+    "name": "Projector Screens",
+    "group": "electronics",
+    "icon": "icon-ELC039",
+    "tags": []
+  },
+  {
+    "id": "ELC040",
+    "name": "Smart Home Hubs",
+    "group": "electronics",
+    "icon": "icon-ELC040",
+    "tags": []
+  },
+  {
+    "id": "ELC041",
+    "name": "Security Cameras",
+    "group": "electronics",
+    "icon": "icon-ELC041",
+    "tags": []
+  },
+  {
+    "id": "ELC042",
+    "name": "Video Doorbells",
+    "group": "electronics",
+    "icon": "icon-ELC042",
+    "tags": []
+  },
+  {
+    "id": "ELC043",
+    "name": "Smart Plugs",
+    "group": "electronics",
+    "icon": "icon-ELC043",
+    "tags": []
+  },
+  {
+    "id": "ELC044",
+    "name": "LED Strips",
+    "group": "electronics",
+    "icon": "icon-ELC044",
+    "tags": []
+  },
+  {
+    "id": "ELC045",
+    "name": "Adapters",
+    "group": "electronics",
+    "icon": "icon-ELC045",
+    "tags": []
+  },
+  {
+    "id": "ELC046",
+    "name": "Audio Cables",
+    "group": "electronics",
+    "icon": "icon-ELC046",
+    "tags": []
+  },
+  {
+    "id": "ELC047",
+    "name": "Phone Cases",
+    "group": "electronics",
+    "icon": "icon-ELC047",
+    "tags": []
+  },
+  {
+    "id": "ELC048",
+    "name": "Screen Protectors",
+    "group": "electronics",
+    "icon": "icon-ELC048",
+    "tags": []
+  },
+  {
+    "id": "ELC049",
+    "name": "Game Controllers",
+    "group": "electronics",
+    "icon": "icon-ELC049",
+    "tags": []
+  },
+  {
+    "id": "ELC050",
+    "name": "Consoles",
+    "group": "electronics",
+    "icon": "icon-ELC050",
+    "tags": []
+  },
+  {
+    "id": "CLT001",
+    "name": "Mens Shirts",
+    "group": "clothing",
+    "icon": "icon-CLT001",
+    "tags": []
+  },
+  {
+    "id": "CLT002",
+    "name": "Mens Trousers",
+    "group": "clothing",
+    "icon": "icon-CLT002",
+    "tags": []
+  },
+  {
+    "id": "CLT003",
+    "name": "Mens Jeans",
+    "group": "clothing",
+    "icon": "icon-CLT003",
+    "tags": []
+  },
+  {
+    "id": "CLT004",
+    "name": "Mens T Shirts",
+    "group": "clothing",
+    "icon": "icon-CLT004",
+    "tags": []
+  },
+  {
+    "id": "CLT005",
+    "name": "Mens Jackets",
+    "group": "clothing",
+    "icon": "icon-CLT005",
+    "tags": []
+  },
+  {
+    "id": "CLT006",
+    "name": "Mens Sweaters",
+    "group": "clothing",
+    "icon": "icon-CLT006",
+    "tags": []
+  },
+  {
+    "id": "CLT007",
+    "name": "Mens Ethnic Wear",
+    "group": "clothing",
+    "icon": "icon-CLT007",
+    "tags": []
+  },
+  {
+    "id": "CLT008",
+    "name": "Womens Dresses",
+    "group": "clothing",
+    "icon": "icon-CLT008",
+    "tags": []
+  },
+  {
+    "id": "CLT009",
+    "name": "Womens Tops",
+    "group": "clothing",
+    "icon": "icon-CLT009",
+    "tags": []
+  },
+  {
+    "id": "CLT010",
+    "name": "Womens Trousers",
+    "group": "clothing",
+    "icon": "icon-CLT010",
+    "tags": []
+  },
+  {
+    "id": "CLT011",
+    "name": "Womens Jeans",
+    "group": "clothing",
+    "icon": "icon-CLT011",
+    "tags": []
+  },
+  {
+    "id": "CLT012",
+    "name": "Womens Sarees",
+    "group": "clothing",
+    "icon": "icon-CLT012",
+    "tags": []
+  },
+  {
+    "id": "CLT013",
+    "name": "Womens Kurtas",
+    "group": "clothing",
+    "icon": "icon-CLT013",
+    "tags": []
+  },
+  {
+    "id": "CLT014",
+    "name": "Womens Leggings",
+    "group": "clothing",
+    "icon": "icon-CLT014",
+    "tags": []
+  },
+  {
+    "id": "CLT015",
+    "name": "Womens Jackets",
+    "group": "clothing",
+    "icon": "icon-CLT015",
+    "tags": []
+  },
+  {
+    "id": "CLT016",
+    "name": "Womens Skirts",
+    "group": "clothing",
+    "icon": "icon-CLT016",
+    "tags": []
+  },
+  {
+    "id": "CLT017",
+    "name": "Kids Clothing",
+    "group": "clothing",
+    "icon": "icon-CLT017",
+    "tags": []
+  },
+  {
+    "id": "CLT018",
+    "name": "School Uniforms",
+    "group": "clothing",
+    "icon": "icon-CLT018",
+    "tags": []
+  },
+  {
+    "id": "CLT019",
+    "name": "Innerwear",
+    "group": "clothing",
+    "icon": "icon-CLT019",
+    "tags": []
+  },
+  {
+    "id": "CLT020",
+    "name": "Socks",
+    "group": "clothing",
+    "icon": "icon-CLT020",
+    "tags": []
+  },
+  {
+    "id": "CLT021",
+    "name": "Winter Wear",
+    "group": "clothing",
+    "icon": "icon-CLT021",
+    "tags": []
+  },
+  {
+    "id": "CLT022",
+    "name": "Rainwear",
+    "group": "clothing",
+    "icon": "icon-CLT022",
+    "tags": []
+  },
+  {
+    "id": "CLT023",
+    "name": "Activewear",
+    "group": "clothing",
+    "icon": "icon-CLT023",
+    "tags": []
+  },
+  {
+    "id": "CLT024",
+    "name": "Formal Wear",
+    "group": "clothing",
+    "icon": "icon-CLT024",
+    "tags": []
+  },
+  {
+    "id": "CLT025",
+    "name": "Wedding Wear",
+    "group": "clothing",
+    "icon": "icon-CLT025",
+    "tags": []
+  },
+  {
+    "id": "CLT026",
+    "name": "Maternity Wear",
+    "group": "clothing",
+    "icon": "icon-CLT026",
+    "tags": []
+  },
+  {
+    "id": "CLT027",
+    "name": "Plus Size Clothing",
+    "group": "clothing",
+    "icon": "icon-CLT027",
+    "tags": []
+  },
+  {
+    "id": "CLT028",
+    "name": "Traditional Wear",
+    "group": "clothing",
+    "icon": "icon-CLT028",
+    "tags": []
+  },
+  {
+    "id": "CLT029",
+    "name": "Scarves",
+    "group": "clothing",
+    "icon": "icon-CLT029",
+    "tags": []
+  },
+  {
+    "id": "CLT030",
+    "name": "Shawls",
+    "group": "clothing",
+    "icon": "icon-CLT030",
+    "tags": []
+  },
+  {
+    "id": "CLT031",
+    "name": "Belts",
+    "group": "clothing",
+    "icon": "icon-CLT031",
+    "tags": []
+  },
+  {
+    "id": "CLT032",
+    "name": "Ties",
+    "group": "clothing",
+    "icon": "icon-CLT032",
+    "tags": []
+  },
+  {
+    "id": "CLT033",
+    "name": "Caps",
+    "group": "clothing",
+    "icon": "icon-CLT033",
+    "tags": []
+  },
+  {
+    "id": "CLT034",
+    "name": "Gloves",
+    "group": "clothing",
+    "icon": "icon-CLT034",
+    "tags": []
+  },
+  {
+    "id": "CLT035",
+    "name": "Swimwear",
+    "group": "clothing",
+    "icon": "icon-CLT035",
+    "tags": []
+  },
+  {
+    "id": "CLT036",
+    "name": "Workwear",
+    "group": "clothing",
+    "icon": "icon-CLT036",
+    "tags": []
+  },
+  {
+    "id": "CLT037",
+    "name": "Safety Clothing",
+    "group": "clothing",
+    "icon": "icon-CLT037",
+    "tags": []
+  },
+  {
+    "id": "CLT038",
+    "name": "Baby Clothing",
+    "group": "clothing",
+    "icon": "icon-CLT038",
+    "tags": []
+  },
+  {
+    "id": "CLT039",
+    "name": "Nightwear",
+    "group": "clothing",
+    "icon": "icon-CLT039",
+    "tags": []
+  },
+  {
+    "id": "CLT040",
+    "name": "Shorts",
+    "group": "clothing",
+    "icon": "icon-CLT040",
+    "tags": []
+  },
+  {
+    "id": "CLT041",
+    "name": "Track Pants",
+    "group": "clothing",
+    "icon": "icon-CLT041",
+    "tags": []
+  },
+  {
+    "id": "CLT042",
+    "name": "Blazers",
+    "group": "clothing",
+    "icon": "icon-CLT042",
+    "tags": []
+  },
+  {
+    "id": "CLT043",
+    "name": "Coats",
+    "group": "clothing",
+    "icon": "icon-CLT043",
+    "tags": []
+  },
+  {
+    "id": "CLT044",
+    "name": "Dupattas",
+    "group": "clothing",
+    "icon": "icon-CLT044",
+    "tags": []
+  },
+  {
+    "id": "CLT045",
+    "name": "Lehengas",
+    "group": "clothing",
+    "icon": "icon-CLT045",
+    "tags": []
+  },
+  {
+    "id": "CLT046",
+    "name": "Salwar Suits",
+    "group": "clothing",
+    "icon": "icon-CLT046",
+    "tags": []
+  },
+  {
+    "id": "CLT047",
+    "name": "Blouses",
+    "group": "clothing",
+    "icon": "icon-CLT047",
+    "tags": []
+  },
+  {
+    "id": "CLT048",
+    "name": "Undergarments",
+    "group": "clothing",
+    "icon": "icon-CLT048",
+    "tags": []
+  },
+  {
+    "id": "CLT049",
+    "name": "Thermal Wear",
+    "group": "clothing",
+    "icon": "icon-CLT049",
+    "tags": []
+  },
+  {
+    "id": "FOT001",
+    "name": "Mens Formal Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT001",
+    "tags": []
+  },
+  {
+    "id": "FOT002",
+    "name": "Mens Casual Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT002",
+    "tags": []
+  },
+  {
+    "id": "FOT003",
+    "name": "Sneakers",
+    "group": "footwear",
+    "icon": "icon-FOT003",
+    "tags": []
+  },
+  {
+    "id": "FOT004",
+    "name": "Running Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT004",
+    "tags": []
+  },
+  {
+    "id": "FOT005",
+    "name": "Walking Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT005",
+    "tags": []
+  },
+  {
+    "id": "FOT006",
+    "name": "Sandals",
+    "group": "footwear",
+    "icon": "icon-FOT006",
+    "tags": []
+  },
+  {
+    "id": "FOT007",
+    "name": "Slippers",
+    "group": "footwear",
+    "icon": "icon-FOT007",
+    "tags": []
+  },
+  {
+    "id": "FOT008",
+    "name": "Flip Flops",
+    "group": "footwear",
+    "icon": "icon-FOT008",
+    "tags": []
+  },
+  {
+    "id": "FOT009",
+    "name": "School Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT009",
+    "tags": []
+  },
+  {
+    "id": "FOT010",
+    "name": "Kids Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT010",
+    "tags": []
+  },
+  {
+    "id": "FOT011",
+    "name": "Infant Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT011",
+    "tags": []
+  },
+  {
+    "id": "FOT012",
+    "name": "Womens Heels",
+    "group": "footwear",
+    "icon": "icon-FOT012",
+    "tags": []
+  },
+  {
+    "id": "FOT013",
+    "name": "Flats",
+    "group": "footwear",
+    "icon": "icon-FOT013",
+    "tags": []
+  },
+  {
+    "id": "FOT014",
+    "name": "Ballerinas",
+    "group": "footwear",
+    "icon": "icon-FOT014",
+    "tags": []
+  },
+  {
+    "id": "FOT015",
+    "name": "Loafers",
+    "group": "footwear",
+    "icon": "icon-FOT015",
+    "tags": []
+  },
+  {
+    "id": "FOT016",
+    "name": "Ankle Boots",
+    "group": "footwear",
+    "icon": "icon-FOT016",
+    "tags": []
+  },
+  {
+    "id": "FOT017",
+    "name": "Work Boots",
+    "group": "footwear",
+    "icon": "icon-FOT017",
+    "tags": []
+  },
+  {
+    "id": "FOT018",
+    "name": "Safety Boots",
+    "group": "footwear",
+    "icon": "icon-FOT018",
+    "tags": []
+  },
+  {
+    "id": "FOT019",
+    "name": "Sports Cleats",
+    "group": "footwear",
+    "icon": "icon-FOT019",
+    "tags": []
+  },
+  {
+    "id": "FOT020",
+    "name": "Cricket Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT020",
+    "tags": []
+  },
+  {
+    "id": "FOT021",
+    "name": "Football Boots",
+    "group": "footwear",
+    "icon": "icon-FOT021",
+    "tags": []
+  },
+  {
+    "id": "FOT022",
+    "name": "Trekking Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT022",
+    "tags": []
+  },
+  {
+    "id": "FOT023",
+    "name": "Water Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT023",
+    "tags": []
+  },
+  {
+    "id": "FOT024",
+    "name": "Clogs",
+    "group": "footwear",
+    "icon": "icon-FOT024",
+    "tags": []
+  },
+  {
+    "id": "FOT025",
+    "name": "Orthopedic Footwear",
+    "group": "footwear",
+    "icon": "icon-FOT025",
+    "tags": []
+  },
+  {
+    "id": "FOT026",
+    "name": "House Slippers",
+    "group": "footwear",
+    "icon": "icon-FOT026",
+    "tags": []
+  },
+  {
+    "id": "FOT027",
+    "name": "Shoe Insoles",
+    "group": "footwear",
+    "icon": "icon-FOT027",
+    "tags": []
+  },
+  {
+    "id": "FOT028",
+    "name": "Shoe Laces",
+    "group": "footwear",
+    "icon": "icon-FOT028",
+    "tags": []
+  },
+  {
+    "id": "FOT029",
+    "name": "Shoe Polish",
+    "group": "footwear",
+    "icon": "icon-FOT029",
+    "tags": []
+  },
+  {
+    "id": "FOT030",
+    "name": "Shoe Care Kits",
+    "group": "footwear",
+    "icon": "icon-FOT030",
+    "tags": []
+  },
+  {
+    "id": "FOT031",
+    "name": "Shoe Brushes",
+    "group": "footwear",
+    "icon": "icon-FOT031",
+    "tags": []
+  },
+  {
+    "id": "FOT032",
+    "name": "Shoe Racks",
+    "group": "footwear",
+    "icon": "icon-FOT032",
+    "tags": []
+  },
+  {
+    "id": "FOT033",
+    "name": "Leather Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT033",
+    "tags": []
+  },
+  {
+    "id": "FOT034",
+    "name": "Canvas Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT034",
+    "tags": []
+  },
+  {
+    "id": "FOT035",
+    "name": "Dance Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT035",
+    "tags": []
+  },
+  {
+    "id": "FOT036",
+    "name": "Cycling Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT036",
+    "tags": []
+  },
+  {
+    "id": "FOT037",
+    "name": "Skate Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT037",
+    "tags": []
+  },
+  {
+    "id": "FOT038",
+    "name": "Travel Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT038",
+    "tags": []
+  },
+  {
+    "id": "FOT039",
+    "name": "Monsoon Footwear",
+    "group": "footwear",
+    "icon": "icon-FOT039",
+    "tags": []
+  },
+  {
+    "id": "FOT040",
+    "name": "Wedding Footwear",
+    "group": "footwear",
+    "icon": "icon-FOT040",
+    "tags": []
+  },
+  {
+    "id": "FOT041",
+    "name": "Driving Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT041",
+    "tags": []
+  },
+  {
+    "id": "FOT042",
+    "name": "Platform Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT042",
+    "tags": []
+  },
+  {
+    "id": "FOT043",
+    "name": "Wedges",
+    "group": "footwear",
+    "icon": "icon-FOT043",
+    "tags": []
+  },
+  {
+    "id": "FOT044",
+    "name": "Espadrilles",
+    "group": "footwear",
+    "icon": "icon-FOT044",
+    "tags": []
+  },
+  {
+    "id": "FOT045",
+    "name": "Slip On Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT045",
+    "tags": []
+  },
+  {
+    "id": "FOT046",
+    "name": "Derby Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT046",
+    "tags": []
+  },
+  {
+    "id": "FOT047",
+    "name": "Oxford Shoes",
+    "group": "footwear",
+    "icon": "icon-FOT047",
+    "tags": []
+  },
+  {
+    "id": "FOT048",
+    "name": "Moccasins",
+    "group": "footwear",
+    "icon": "icon-FOT048",
+    "tags": []
+  },
+  {
+    "id": "FOT049",
+    "name": "Protective Overshoes",
+    "group": "footwear",
+    "icon": "icon-FOT049",
+    "tags": []
+  },
+  {
+    "id": "FOT050",
+    "name": "Footwear Accessories",
+    "group": "footwear",
+    "icon": "icon-FOT050",
+    "tags": []
+  },
+  {
+    "id": "BTY001",
+    "name": "Shampoo",
+    "group": "beauty",
+    "icon": "icon-BTY001",
+    "tags": []
+  },
+  {
+    "id": "BTY002",
+    "name": "Conditioner",
+    "group": "beauty",
+    "icon": "icon-BTY002",
+    "tags": []
+  },
+  {
+    "id": "BTY003",
+    "name": "Hair Oil",
+    "group": "beauty",
+    "icon": "icon-BTY003",
+    "tags": []
+  },
+  {
+    "id": "BTY004",
+    "name": "Hair Serum",
+    "group": "beauty",
+    "icon": "icon-BTY004",
+    "tags": []
+  },
+  {
+    "id": "BTY005",
+    "name": "Hair Color",
+    "group": "beauty",
+    "icon": "icon-BTY005",
+    "tags": []
+  },
+  {
+    "id": "BTY006",
+    "name": "Hair Styling Gel",
+    "group": "beauty",
+    "icon": "icon-BTY006",
+    "tags": []
+  },
+  {
+    "id": "BTY007",
+    "name": "Hair Spray",
+    "group": "beauty",
+    "icon": "icon-BTY007",
+    "tags": []
+  },
+  {
+    "id": "BTY008",
+    "name": "Face Wash",
+    "group": "beauty",
+    "icon": "icon-BTY008",
+    "tags": []
+  },
+  {
+    "id": "BTY009",
+    "name": "Face Moisturizer",
+    "group": "beauty",
+    "icon": "icon-BTY009",
+    "tags": []
+  },
+  {
+    "id": "BTY010",
+    "name": "Sunscreen",
+    "group": "beauty",
+    "icon": "icon-BTY010",
+    "tags": []
+  },
+  {
+    "id": "BTY011",
+    "name": "Face Serum",
+    "group": "beauty",
+    "icon": "icon-BTY011",
+    "tags": []
+  },
+  {
+    "id": "BTY012",
+    "name": "Face Masks",
+    "group": "beauty",
+    "icon": "icon-BTY012",
+    "tags": []
+  },
+  {
+    "id": "BTY013",
+    "name": "Body Lotion",
+    "group": "beauty",
+    "icon": "icon-BTY013",
+    "tags": []
+  },
+  {
+    "id": "BTY014",
+    "name": "Body Wash",
+    "group": "beauty",
+    "icon": "icon-BTY014",
+    "tags": []
+  },
+  {
+    "id": "BTY015",
+    "name": "Hand Cream",
+    "group": "beauty",
+    "icon": "icon-BTY015",
+    "tags": []
+  },
+  {
+    "id": "BTY016",
+    "name": "Face Powder",
+    "group": "beauty",
+    "icon": "icon-BTY016",
+    "tags": []
+  },
+  {
+    "id": "BTY017",
+    "name": "Foundation",
+    "group": "beauty",
+    "icon": "icon-BTY017",
+    "tags": []
+  },
+  {
+    "id": "BTY018",
+    "name": "Concealer",
+    "group": "beauty",
+    "icon": "icon-BTY018",
+    "tags": []
+  },
+  {
+    "id": "BTY019",
+    "name": "Lipstick",
+    "group": "beauty",
+    "icon": "icon-BTY019",
+    "tags": []
+  },
+  {
+    "id": "BTY020",
+    "name": "Lip Balm",
+    "group": "beauty",
+    "icon": "icon-BTY020",
+    "tags": []
+  },
+  {
+    "id": "BTY021",
+    "name": "Kajal",
+    "group": "beauty",
+    "icon": "icon-BTY021",
+    "tags": []
+  },
+  {
+    "id": "BTY022",
+    "name": "Eyeliner",
+    "group": "beauty",
+    "icon": "icon-BTY022",
+    "tags": []
+  },
+  {
+    "id": "BTY023",
+    "name": "Mascara",
+    "group": "beauty",
+    "icon": "icon-BTY023",
+    "tags": []
+  },
+  {
+    "id": "BTY024",
+    "name": "Eye Shadow",
+    "group": "beauty",
+    "icon": "icon-BTY024",
+    "tags": []
+  },
+  {
+    "id": "BTY025",
+    "name": "Makeup Brushes",
+    "group": "beauty",
+    "icon": "icon-BTY025",
+    "tags": []
+  },
+  {
+    "id": "BTY026",
+    "name": "Nail Polish",
+    "group": "beauty",
+    "icon": "icon-BTY026",
+    "tags": []
+  },
+  {
+    "id": "BTY027",
+    "name": "Nail Care",
+    "group": "beauty",
+    "icon": "icon-BTY027",
+    "tags": []
+  },
+  {
+    "id": "BTY028",
+    "name": "Perfume",
+    "group": "beauty",
+    "icon": "icon-BTY028",
+    "tags": []
+  },
+  {
+    "id": "BTY029",
+    "name": "Deodorant",
+    "group": "beauty",
+    "icon": "icon-BTY029",
+    "tags": []
+  },
+  {
+    "id": "BTY030",
+    "name": "Beard Oil",
+    "group": "beauty",
+    "icon": "icon-BTY030",
+    "tags": []
+  },
+  {
+    "id": "BTY031",
+    "name": "Shaving Cream",
+    "group": "beauty",
+    "icon": "icon-BTY031",
+    "tags": []
+  },
+  {
+    "id": "BTY032",
+    "name": "Razors",
+    "group": "beauty",
+    "icon": "icon-BTY032",
+    "tags": []
+  },
+  {
+    "id": "BTY033",
+    "name": "Aftershave",
+    "group": "beauty",
+    "icon": "icon-BTY033",
+    "tags": []
+  },
+  {
+    "id": "BTY034",
+    "name": "Hair Brushes",
+    "group": "beauty",
+    "icon": "icon-BTY034",
+    "tags": []
+  },
+  {
+    "id": "BTY035",
+    "name": "Combs",
+    "group": "beauty",
+    "icon": "icon-BTY035",
+    "tags": []
+  },
+  {
+    "id": "BTY036",
+    "name": "Hair Dryers",
+    "group": "beauty",
+    "icon": "icon-BTY036",
+    "tags": []
+  },
+  {
+    "id": "BTY037",
+    "name": "Straighteners",
+    "group": "beauty",
+    "icon": "icon-BTY037",
+    "tags": []
+  },
+  {
+    "id": "BTY038",
+    "name": "Trimmers",
+    "group": "beauty",
+    "icon": "icon-BTY038",
+    "tags": []
+  },
+  {
+    "id": "BTY039",
+    "name": "Manicure Kits",
+    "group": "beauty",
+    "icon": "icon-BTY039",
+    "tags": []
+  },
+  {
+    "id": "BTY040",
+    "name": "Makeup Remover",
+    "group": "beauty",
+    "icon": "icon-BTY040",
+    "tags": []
+  },
+  {
+    "id": "BTY041",
+    "name": "Essential Oils",
+    "group": "beauty",
+    "icon": "icon-BTY041",
+    "tags": []
+  },
+  {
+    "id": "BTY042",
+    "name": "Beauty Sponges",
+    "group": "beauty",
+    "icon": "icon-BTY042",
+    "tags": []
+  },
+  {
+    "id": "BTY043",
+    "name": "False Eyelashes",
+    "group": "beauty",
+    "icon": "icon-BTY043",
+    "tags": []
+  },
+  {
+    "id": "BTY044",
+    "name": "Henna",
+    "group": "beauty",
+    "icon": "icon-BTY044",
+    "tags": []
+  },
+  {
+    "id": "BTY045",
+    "name": "Face Scrubs",
+    "group": "beauty",
+    "icon": "icon-BTY045",
+    "tags": []
+  },
+  {
+    "id": "BTY046",
+    "name": "Foot Cream",
+    "group": "beauty",
+    "icon": "icon-BTY046",
+    "tags": []
+  },
+  {
+    "id": "BTY047",
+    "name": "Hand Sanitizer",
+    "group": "beauty",
+    "icon": "icon-BTY047",
+    "tags": []
+  },
+  {
+    "id": "BTY048",
+    "name": "Cotton Pads",
+    "group": "beauty",
+    "icon": "icon-BTY048",
+    "tags": []
+  },
+  {
+    "id": "BTY049",
+    "name": "Travel Toiletry Kits",
+    "group": "beauty",
+    "icon": "icon-BTY049",
+    "tags": []
+  },
+  {
+    "id": "BTY050",
+    "name": "Beauty Gift Sets",
+    "group": "beauty",
+    "icon": "icon-BTY050",
+    "tags": []
+  },
+  {
+    "id": "PHA001",
+    "name": "Prescription Medicines",
+    "group": "pharmacy",
+    "icon": "icon-PHA001",
+    "tags": []
+  },
+  {
+    "id": "PHA002",
+    "name": "Over The Counter Medicines",
+    "group": "pharmacy",
+    "icon": "icon-PHA002",
+    "tags": []
+  },
+  {
+    "id": "PHA003",
+    "name": "First Aid Kits",
+    "group": "pharmacy",
+    "icon": "icon-PHA003",
+    "tags": []
+  },
+  {
+    "id": "PHA004",
+    "name": "Bandages",
+    "group": "pharmacy",
+    "icon": "icon-PHA004",
+    "tags": []
+  },
+  {
+    "id": "PHA005",
+    "name": "Antiseptics",
+    "group": "pharmacy",
+    "icon": "icon-PHA005",
+    "tags": []
+  },
+  {
+    "id": "PHA006",
+    "name": "Pain Relief",
+    "group": "pharmacy",
+    "icon": "icon-PHA006",
+    "tags": []
+  },
+  {
+    "id": "PHA007",
+    "name": "Cold and Flu Remedies",
+    "group": "pharmacy",
+    "icon": "icon-PHA007",
+    "tags": []
+  },
+  {
+    "id": "PHA008",
+    "name": "Cough Syrups",
+    "group": "pharmacy",
+    "icon": "icon-PHA008",
+    "tags": []
+  },
+  {
+    "id": "PHA009",
+    "name": "Allergy Medicines",
+    "group": "pharmacy",
+    "icon": "icon-PHA009",
+    "tags": []
+  },
+  {
+    "id": "PHA010",
+    "name": "Diabetes Care",
+    "group": "pharmacy",
+    "icon": "icon-PHA010",
+    "tags": []
+  },
+  {
+    "id": "PHA011",
+    "name": "Glucose Monitors",
+    "group": "pharmacy",
+    "icon": "icon-PHA011",
+    "tags": []
+  },
+  {
+    "id": "PHA012",
+    "name": "Blood Pressure Monitors",
+    "group": "pharmacy",
+    "icon": "icon-PHA012",
+    "tags": []
+  },
+  {
+    "id": "PHA013",
+    "name": "Thermometers",
+    "group": "pharmacy",
+    "icon": "icon-PHA013",
+    "tags": []
+  },
+  {
+    "id": "PHA014",
+    "name": "Digital Weighing Scales",
+    "group": "pharmacy",
+    "icon": "icon-PHA014",
+    "tags": []
+  },
+  {
+    "id": "PHA015",
+    "name": "Vitamin Supplements",
+    "group": "pharmacy",
+    "icon": "icon-PHA015",
+    "tags": []
+  },
+  {
+    "id": "PHA016",
+    "name": "Calcium Supplements",
+    "group": "pharmacy",
+    "icon": "icon-PHA016",
+    "tags": []
+  },
+  {
+    "id": "PHA017",
+    "name": "Protein Supplements",
+    "group": "pharmacy",
+    "icon": "icon-PHA017",
+    "tags": []
+  },
+  {
+    "id": "PHA018",
+    "name": "Oral Rehydration Salts",
+    "group": "pharmacy",
+    "icon": "icon-PHA018",
+    "tags": []
+  },
+  {
+    "id": "PHA019",
+    "name": "Medical Masks",
+    "group": "pharmacy",
+    "icon": "icon-PHA019",
+    "tags": []
+  },
+  {
+    "id": "PHA020",
+    "name": "Disposable Gloves",
+    "group": "pharmacy",
+    "icon": "icon-PHA020",
+    "tags": []
+  },
+  {
+    "id": "PHA021",
+    "name": "Hand Sanitizers",
+    "group": "pharmacy",
+    "icon": "icon-PHA021",
+    "tags": []
+  },
+  {
+    "id": "PHA022",
+    "name": "Disinfectants",
+    "group": "pharmacy",
+    "icon": "icon-PHA022",
+    "tags": []
+  },
+  {
+    "id": "PHA023",
+    "name": "Medical Cotton",
+    "group": "pharmacy",
+    "icon": "icon-PHA023",
+    "tags": []
+  },
+  {
+    "id": "PHA024",
+    "name": "Gauze Dressings",
+    "group": "pharmacy",
+    "icon": "icon-PHA024",
+    "tags": []
+  },
+  {
+    "id": "PHA025",
+    "name": "Elastic Bandages",
+    "group": "pharmacy",
+    "icon": "icon-PHA025",
+    "tags": []
+  },
+  {
+    "id": "PHA026",
+    "name": "Hot Water Bottles",
+    "group": "pharmacy",
+    "icon": "icon-PHA026",
+    "tags": []
+  },
+  {
+    "id": "PHA027",
+    "name": "Heating Pads",
+    "group": "pharmacy",
+    "icon": "icon-PHA027",
+    "tags": []
+  },
+  {
+    "id": "PHA028",
+    "name": "Nebulizers",
+    "group": "pharmacy",
+    "icon": "icon-PHA028",
+    "tags": []
+  },
+  {
+    "id": "PHA029",
+    "name": "Inhalers",
+    "group": "pharmacy",
+    "icon": "icon-PHA029",
+    "tags": []
+  },
+  {
+    "id": "PHA030",
+    "name": "Walking Sticks",
+    "group": "pharmacy",
+    "icon": "icon-PHA030",
+    "tags": []
+  },
+  {
+    "id": "PHA031",
+    "name": "Wheelchairs",
+    "group": "pharmacy",
+    "icon": "icon-PHA031",
+    "tags": []
+  },
+  {
+    "id": "PHA032",
+    "name": "Crutches",
+    "group": "pharmacy",
+    "icon": "icon-PHA032",
+    "tags": []
+  },
+  {
+    "id": "PHA033",
+    "name": "Adult Care Products",
+    "group": "pharmacy",
+    "icon": "icon-PHA033",
+    "tags": []
+  },
+  {
+    "id": "PHA034",
+    "name": "Baby Care Products",
+    "group": "pharmacy",
+    "icon": "icon-PHA034",
+    "tags": []
+  },
+  {
+    "id": "PHA035",
+    "name": "Eye Drops",
+    "group": "pharmacy",
+    "icon": "icon-PHA035",
+    "tags": []
+  },
+  {
+    "id": "PHA036",
+    "name": "Contact Lens Solutions",
+    "group": "pharmacy",
+    "icon": "icon-PHA036",
+    "tags": []
+  },
+  {
+    "id": "PHA037",
+    "name": "Medicinal Ointments",
+    "group": "pharmacy",
+    "icon": "icon-PHA037",
+    "tags": []
+  },
+  {
+    "id": "PHA038",
+    "name": "Antacid Medicines",
+    "group": "pharmacy",
+    "icon": "icon-PHA038",
+    "tags": []
+  },
+  {
+    "id": "PHA039",
+    "name": "Medical Tape",
+    "group": "pharmacy",
+    "icon": "icon-PHA039",
+    "tags": []
+  },
+  {
+    "id": "PHA040",
+    "name": "Digital Pulse Oximeters",
+    "group": "pharmacy",
+    "icon": "icon-PHA040",
+    "tags": []
+  },
+  {
+    "id": "PHA041",
+    "name": "Medical Compressors",
+    "group": "pharmacy",
+    "icon": "icon-PHA041",
+    "tags": []
+  },
+  {
+    "id": "PHA042",
+    "name": "Incontinence Pads",
+    "group": "pharmacy",
+    "icon": "icon-PHA042",
+    "tags": []
+  },
+  {
+    "id": "PHA043",
+    "name": "Medicine Storage Boxes",
+    "group": "pharmacy",
+    "icon": "icon-PHA043",
+    "tags": []
+  },
+  {
+    "id": "PHA044",
+    "name": "Insect Repellents",
+    "group": "pharmacy",
+    "icon": "icon-PHA044",
+    "tags": []
+  },
+  {
+    "id": "PHA045",
+    "name": "Sun Protection",
+    "group": "pharmacy",
+    "icon": "icon-PHA045",
+    "tags": []
+  },
+  {
+    "id": "PHA046",
+    "name": "Clinical Equipment",
+    "group": "pharmacy",
+    "icon": "icon-PHA046",
+    "tags": []
+  },
+  {
+    "id": "PHA047",
+    "name": "Test Strips",
+    "group": "pharmacy",
+    "icon": "icon-PHA047",
+    "tags": []
+  },
+  {
+    "id": "PHA048",
+    "name": "Wound Care",
+    "group": "pharmacy",
+    "icon": "icon-PHA048",
+    "tags": []
+  },
+  {
+    "id": "PHA049",
+    "name": "Travel Health Kits",
+    "group": "pharmacy",
+    "icon": "icon-PHA049",
+    "tags": []
+  },
+  {
+    "id": "KIT001",
+    "name": "Cookware Sets",
+    "group": "kitchenware",
+    "icon": "icon-KIT001",
+    "tags": []
+  },
+  {
+    "id": "KIT002",
+    "name": "Frying Pans",
+    "group": "kitchenware",
+    "icon": "icon-KIT002",
+    "tags": []
+  },
+  {
+    "id": "KIT003",
+    "name": "Saucepans",
+    "group": "kitchenware",
+    "icon": "icon-KIT003",
+    "tags": []
+  },
+  {
+    "id": "KIT004",
+    "name": "Pressure Cookers",
+    "group": "kitchenware",
+    "icon": "icon-KIT004",
+    "tags": []
+  },
+  {
+    "id": "KIT005",
+    "name": "Stock Pots",
+    "group": "kitchenware",
+    "icon": "icon-KIT005",
+    "tags": []
+  },
+  {
+    "id": "KIT006",
+    "name": "Woks",
+    "group": "kitchenware",
+    "icon": "icon-KIT006",
+    "tags": []
+  },
+  {
+    "id": "KIT007",
+    "name": "Baking Trays",
+    "group": "kitchenware",
+    "icon": "icon-KIT007",
+    "tags": []
+  },
+  {
+    "id": "KIT008",
+    "name": "Cake Moulds",
+    "group": "kitchenware",
+    "icon": "icon-KIT008",
+    "tags": []
+  },
+  {
+    "id": "KIT009",
+    "name": "Kitchen Knives",
+    "group": "kitchenware",
+    "icon": "icon-KIT009",
+    "tags": []
+  },
+  {
+    "id": "KIT010",
+    "name": "Cutting Boards",
+    "group": "kitchenware",
+    "icon": "icon-KIT010",
+    "tags": []
+  },
+  {
+    "id": "KIT011",
+    "name": "Peelers",
+    "group": "kitchenware",
+    "icon": "icon-KIT011",
+    "tags": []
+  },
+  {
+    "id": "KIT012",
+    "name": "Graters",
+    "group": "kitchenware",
+    "icon": "icon-KIT012",
+    "tags": []
+  },
+  {
+    "id": "KIT013",
+    "name": "Can Openers",
+    "group": "kitchenware",
+    "icon": "icon-KIT013",
+    "tags": []
+  },
+  {
+    "id": "KIT014",
+    "name": "Measuring Cups",
+    "group": "kitchenware",
+    "icon": "icon-KIT014",
+    "tags": []
+  },
+  {
+    "id": "KIT015",
+    "name": "Mixing Bowls",
+    "group": "kitchenware",
+    "icon": "icon-KIT015",
+    "tags": []
+  },
+  {
+    "id": "KIT016",
+    "name": "Colanders",
+    "group": "kitchenware",
+    "icon": "icon-KIT016",
+    "tags": []
+  },
+  {
+    "id": "KIT017",
+    "name": "Strainers",
+    "group": "kitchenware",
+    "icon": "icon-KIT017",
+    "tags": []
+  },
+  {
+    "id": "KIT018",
+    "name": "Food Containers",
+    "group": "kitchenware",
+    "icon": "icon-KIT018",
+    "tags": []
+  },
+  {
+    "id": "KIT019",
+    "name": "Water Bottles",
+    "group": "kitchenware",
+    "icon": "icon-KIT019",
+    "tags": []
+  },
+  {
+    "id": "KIT020",
+    "name": "Lunch Boxes",
+    "group": "kitchenware",
+    "icon": "icon-KIT020",
+    "tags": []
+  },
+  {
+    "id": "KIT021",
+    "name": "Thermos Flasks",
+    "group": "kitchenware",
+    "icon": "icon-KIT021",
+    "tags": []
+  },
+  {
+    "id": "KIT022",
+    "name": "Plates",
+    "group": "kitchenware",
+    "icon": "icon-KIT022",
+    "tags": []
+  },
+  {
+    "id": "KIT023",
+    "name": "Bowls",
+    "group": "kitchenware",
+    "icon": "icon-KIT023",
+    "tags": []
+  },
+  {
+    "id": "KIT024",
+    "name": "Dinner Sets",
+    "group": "kitchenware",
+    "icon": "icon-KIT024",
+    "tags": []
+  },
+  {
+    "id": "KIT025",
+    "name": "Serving Trays",
+    "group": "kitchenware",
+    "icon": "icon-KIT025",
+    "tags": []
+  },
+  {
+    "id": "KIT026",
+    "name": "Cutlery Sets",
+    "group": "kitchenware",
+    "icon": "icon-KIT026",
+    "tags": []
+  },
+  {
+    "id": "KIT027",
+    "name": "Spoons",
+    "group": "kitchenware",
+    "icon": "icon-KIT027",
+    "tags": []
+  },
+  {
+    "id": "KIT028",
+    "name": "Forks",
+    "group": "kitchenware",
+    "icon": "icon-KIT028",
+    "tags": []
+  },
+  {
+    "id": "KIT029",
+    "name": "Kitchen Scissors",
+    "group": "kitchenware",
+    "icon": "icon-KIT029",
+    "tags": []
+  },
+  {
+    "id": "KIT030",
+    "name": "Spatulas",
+    "group": "kitchenware",
+    "icon": "icon-KIT030",
+    "tags": []
+  },
+  {
+    "id": "KIT031",
+    "name": "Whisks",
+    "group": "kitchenware",
+    "icon": "icon-KIT031",
+    "tags": []
+  },
+  {
+    "id": "KIT032",
+    "name": "Ladles",
+    "group": "kitchenware",
+    "icon": "icon-KIT032",
+    "tags": []
+  },
+  {
+    "id": "KIT033",
+    "name": "Rolling Pins",
+    "group": "kitchenware",
+    "icon": "icon-KIT033",
+    "tags": []
+  },
+  {
+    "id": "KIT034",
+    "name": "Mortar and Pestles",
+    "group": "kitchenware",
+    "icon": "icon-KIT034",
+    "tags": []
+  },
+  {
+    "id": "KIT035",
+    "name": "Aprons",
+    "group": "kitchenware",
+    "icon": "icon-KIT035",
+    "tags": []
+  },
+  {
+    "id": "KIT036",
+    "name": "Oven Mitts",
+    "group": "kitchenware",
+    "icon": "icon-KIT036",
+    "tags": []
+  },
+  {
+    "id": "KIT037",
+    "name": "Kitchen Towels",
+    "group": "kitchenware",
+    "icon": "icon-KIT037",
+    "tags": []
+  },
+  {
+    "id": "KIT038",
+    "name": "Dish Racks",
+    "group": "kitchenware",
+    "icon": "icon-KIT038",
+    "tags": []
+  },
+  {
+    "id": "KIT039",
+    "name": "Storage Jars",
+    "group": "kitchenware",
+    "icon": "icon-KIT039",
+    "tags": []
+  },
+  {
+    "id": "KIT040",
+    "name": "Spice Racks",
+    "group": "kitchenware",
+    "icon": "icon-KIT040",
+    "tags": []
+  },
+  {
+    "id": "KIT041",
+    "name": "Water Filters",
+    "group": "kitchenware",
+    "icon": "icon-KIT041",
+    "tags": []
+  },
+  {
+    "id": "KIT042",
+    "name": "Gas Lighters",
+    "group": "kitchenware",
+    "icon": "icon-KIT042",
+    "tags": []
+  },
+  {
+    "id": "KIT043",
+    "name": "Chopping Tools",
+    "group": "kitchenware",
+    "icon": "icon-KIT043",
+    "tags": []
+  },
+  {
+    "id": "KIT044",
+    "name": "Tea Sets",
+    "group": "kitchenware",
+    "icon": "icon-KIT044",
+    "tags": []
+  },
+  {
+    "id": "KIT045",
+    "name": "Coffee Mugs",
+    "group": "kitchenware",
+    "icon": "icon-KIT045",
+    "tags": []
+  },
+  {
+    "id": "KIT046",
+    "name": "Glassware",
+    "group": "kitchenware",
+    "icon": "icon-KIT046",
+    "tags": []
+  },
+  {
+    "id": "KIT047",
+    "name": "Ice Trays",
+    "group": "kitchenware",
+    "icon": "icon-KIT047",
+    "tags": []
+  },
+  {
+    "id": "KIT048",
+    "name": "Kitchen Scales",
+    "group": "kitchenware",
+    "icon": "icon-KIT048",
+    "tags": []
+  },
+  {
+    "id": "KIT049",
+    "name": "Food Storage Bags",
+    "group": "kitchenware",
+    "icon": "icon-KIT049",
+    "tags": []
+  },
+  {
+    "id": "KIT050",
+    "name": "Table Covers",
+    "group": "kitchenware",
+    "icon": "icon-KIT050",
+    "tags": []
+  },
+  {
+    "id": "HOM001",
+    "name": "Sofas",
+    "group": "home furnishing",
+    "icon": "icon-HOM001",
+    "tags": []
+  },
+  {
+    "id": "HOM002",
+    "name": "Armchairs",
+    "group": "home furnishing",
+    "icon": "icon-HOM002",
+    "tags": []
+  },
+  {
+    "id": "HOM003",
+    "name": "Recliners",
+    "group": "home furnishing",
+    "icon": "icon-HOM003",
+    "tags": []
+  },
+  {
+    "id": "HOM004",
+    "name": "Coffee Tables",
+    "group": "home furnishing",
+    "icon": "icon-HOM004",
+    "tags": []
+  },
+  {
+    "id": "HOM005",
+    "name": "Dining Tables",
+    "group": "home furnishing",
+    "icon": "icon-HOM005",
+    "tags": []
+  },
+  {
+    "id": "HOM006",
+    "name": "Dining Chairs",
+    "group": "home furnishing",
+    "icon": "icon-HOM006",
+    "tags": []
+  },
+  {
+    "id": "HOM007",
+    "name": "Beds",
+    "group": "home furnishing",
+    "icon": "icon-HOM007",
+    "tags": []
+  },
+  {
+    "id": "HOM008",
+    "name": "Matrasses",
+    "group": "home furnishing",
+    "icon": "icon-HOM008",
+    "tags": []
+  },
+  {
+    "id": "HOM009",
+    "name": "Bedside Tables",
+    "group": "home furnishing",
+    "icon": "icon-HOM009",
+    "tags": []
+  },
+  {
+    "id": "HOM010",
+    "name": "Wardrobes",
+    "group": "home furnishing",
+    "icon": "icon-HOM010",
+    "tags": []
+  },
+  {
+    "id": "HOM011",
+    "name": "Bookcases",
+    "group": "home furnishing",
+    "icon": "icon-HOM011",
+    "tags": []
+  },
+  {
+    "id": "HOM012",
+    "name": "Shelves",
+    "group": "home furnishing",
+    "icon": "icon-HOM012",
+    "tags": []
+  },
+  {
+    "id": "HOM013",
+    "name": "TV Units",
+    "group": "home furnishing",
+    "icon": "icon-HOM013",
+    "tags": []
+  },
+  {
+    "id": "HOM014",
+    "name": "Desks",
+    "group": "home furnishing",
+    "icon": "icon-HOM014",
+    "tags": []
+  },
+  {
+    "id": "HOM015",
+    "name": "Office Chairs",
+    "group": "home furnishing",
+    "icon": "icon-HOM015",
+    "tags": []
+  },
+  {
+    "id": "HOM016",
+    "name": "Study Tables",
+    "group": "home furnishing",
+    "icon": "icon-HOM016",
+    "tags": []
+  },
+  {
+    "id": "HOM017",
+    "name": "Shoe Cabinets",
+    "group": "home furnishing",
+    "icon": "icon-HOM017",
+    "tags": []
+  },
+  {
+    "id": "HOM018",
+    "name": "Storage Cabinets",
+    "group": "home furnishing",
+    "icon": "icon-HOM018",
+    "tags": []
+  },
+  {
+    "id": "HOM019",
+    "name": "Bean Bags",
+    "group": "home furnishing",
+    "icon": "icon-HOM019",
+    "tags": []
+  },
+  {
+    "id": "HOM020",
+    "name": "Ottomans",
+    "group": "home furnishing",
+    "icon": "icon-HOM020",
+    "tags": []
+  },
+  {
+    "id": "HOM021",
+    "name": "Bookshelves",
+    "group": "home furnishing",
+    "icon": "icon-HOM021",
+    "tags": []
+  },
+  {
+    "id": "HOM022",
+    "name": "Wall Clocks",
+    "group": "home furnishing",
+    "icon": "icon-HOM022",
+    "tags": []
+  },
+  {
+    "id": "HOM023",
+    "name": "Floor Lamps",
+    "group": "home furnishing",
+    "icon": "icon-HOM023",
+    "tags": []
+  },
+  {
+    "id": "HOM024",
+    "name": "Table Lamps",
+    "group": "home furnishing",
+    "icon": "icon-HOM024",
+    "tags": []
+  },
+  {
+    "id": "HOM025",
+    "name": "Ceiling Lights",
+    "group": "home furnishing",
+    "icon": "icon-HOM025",
+    "tags": []
+  },
+  {
+    "id": "HOM026",
+    "name": "Decorative Lights",
+    "group": "home furnishing",
+    "icon": "icon-HOM026",
+    "tags": []
+  },
+  {
+    "id": "HOM027",
+    "name": "Carpets",
+    "group": "home furnishing",
+    "icon": "icon-HOM027",
+    "tags": []
+  },
+  {
+    "id": "HOM028",
+    "name": "Rugs",
+    "group": "home furnishing",
+    "icon": "icon-HOM028",
+    "tags": []
+  },
+  {
+    "id": "HOM029",
+    "name": "Doormats",
+    "group": "home furnishing",
+    "icon": "icon-HOM029",
+    "tags": []
+  },
+  {
+    "id": "HOM030",
+    "name": "Curtains",
+    "group": "home furnishing",
+    "icon": "icon-HOM030",
+    "tags": []
+  },
+  {
+    "id": "HOM031",
+    "name": "Blinds",
+    "group": "home furnishing",
+    "icon": "icon-HOM031",
+    "tags": []
+  },
+  {
+    "id": "HOM032",
+    "name": "Cushions",
+    "group": "home furnishing",
+    "icon": "icon-HOM032",
+    "tags": []
+  },
+  {
+    "id": "HOM033",
+    "name": "Cushion Covers",
+    "group": "home furnishing",
+    "icon": "icon-HOM033",
+    "tags": []
+  },
+  {
+    "id": "HOM034",
+    "name": "Bed Sheets",
+    "group": "home furnishing",
+    "icon": "icon-HOM034",
+    "tags": []
+  },
+  {
+    "id": "HOM035",
+    "name": "Duvet Covers",
+    "group": "home furnishing",
+    "icon": "icon-HOM035",
+    "tags": []
+  },
+  {
+    "id": "HOM036",
+    "name": "Blankets",
+    "group": "home furnishing",
+    "icon": "icon-HOM036",
+    "tags": []
+  },
+  {
+    "id": "HOM037",
+    "name": "Comforters",
+    "group": "home furnishing",
+    "icon": "icon-HOM037",
+    "tags": []
+  },
+  {
+    "id": "HOM038",
+    "name": "Pillows",
+    "group": "home furnishing",
+    "icon": "icon-HOM038",
+    "tags": []
+  },
+  {
+    "id": "HOM039",
+    "name": "Pillow Covers",
+    "group": "home furnishing",
+    "icon": "icon-HOM039",
+    "tags": []
+  },
+  {
+    "id": "HOM040",
+    "name": "Bath Towels",
+    "group": "home furnishing",
+    "icon": "icon-HOM040",
+    "tags": []
+  },
+  {
+    "id": "HOM041",
+    "name": "Bath Mats",
+    "group": "home furnishing",
+    "icon": "icon-HOM041",
+    "tags": []
+  },
+  {
+    "id": "HOM042",
+    "name": "Wall Art",
+    "group": "home furnishing",
+    "icon": "icon-HOM042",
+    "tags": []
+  },
+  {
+    "id": "HOM043",
+    "name": "Photo Frames",
+    "group": "home furnishing",
+    "icon": "icon-HOM043",
+    "tags": []
+  },
+  {
+    "id": "HOM044",
+    "name": "Mirrors",
+    "group": "home furnishing",
+    "icon": "icon-HOM044",
+    "tags": []
+  },
+  {
+    "id": "HOM045",
+    "name": "Vases",
+    "group": "home furnishing",
+    "icon": "icon-HOM045",
+    "tags": []
+  },
+  {
+    "id": "HOM046",
+    "name": "Artificial Plants",
+    "group": "home furnishing",
+    "icon": "icon-HOM046",
+    "tags": []
+  },
+  {
+    "id": "HOM047",
+    "name": "Laundry Baskets",
+    "group": "home furnishing",
+    "icon": "icon-HOM047",
+    "tags": []
+  },
+  {
+    "id": "HOM048",
+    "name": "Storage Boxes",
+    "group": "home furnishing",
+    "icon": "icon-HOM048",
+    "tags": []
+  },
+  {
+    "id": "HOM049",
+    "name": "Room Dividers",
+    "group": "home furnishing",
+    "icon": "icon-HOM049",
+    "tags": []
+  },
+  {
+    "id": "HOM050",
+    "name": "Mattress Protectors",
+    "group": "home furnishing",
+    "icon": "icon-HOM050",
+    "tags": []
+  },
+  {
+    "id": "BLD001",
+    "name": "Cement",
+    "group": "building materials",
+    "icon": "icon-BLD001",
+    "tags": []
+  },
+  {
+    "id": "BLD002",
+    "name": "Ready Mix Concrete",
+    "group": "building materials",
+    "icon": "icon-BLD002",
+    "tags": []
+  },
+  {
+    "id": "BLD003",
+    "name": "Bricks",
+    "group": "building materials",
+    "icon": "icon-BLD003",
+    "tags": []
+  },
+  {
+    "id": "BLD004",
+    "name": "Concrete Blocks",
+    "group": "building materials",
+    "icon": "icon-BLD004",
+    "tags": []
+  },
+  {
+    "id": "BLD005",
+    "name": "Facing Bricks",
+    "group": "building materials",
+    "icon": "icon-BLD005",
+    "tags": []
+  },
+  {
+    "id": "BLD006",
+    "name": "Sand",
+    "group": "building materials",
+    "icon": "icon-BLD006",
+    "tags": []
+  },
+  {
+    "id": "BLD007",
+    "name": "Stone Aggregates",
+    "group": "building materials",
+    "icon": "icon-BLD007",
+    "tags": []
+  },
+  {
+    "id": "BLD008",
+    "name": "Crushed Stone",
+    "group": "building materials",
+    "icon": "icon-BLD008",
+    "tags": []
+  },
+  {
+    "id": "BLD009",
+    "name": "Steel Rebars",
+    "group": "building materials",
+    "icon": "icon-BLD009",
+    "tags": []
+  },
+  {
+    "id": "BLD010",
+    "name": "Structural Steel",
+    "group": "building materials",
+    "icon": "icon-BLD010",
+    "tags": []
+  },
+  {
+    "id": "BLD011",
+    "name": "Roofing Sheets",
+    "group": "building materials",
+    "icon": "icon-BLD011",
+    "tags": []
+  },
+  {
+    "id": "BLD012",
+    "name": "Roof Tiles",
+    "group": "building materials",
+    "icon": "icon-BLD012",
+    "tags": []
+  },
+  {
+    "id": "BLD013",
+    "name": "Floor Tiles",
+    "group": "building materials",
+    "icon": "icon-BLD013",
+    "tags": []
+  },
+  {
+    "id": "BLD014",
+    "name": "Wall Tiles",
+    "group": "building materials",
+    "icon": "icon-BLD014",
+    "tags": []
+  },
+  {
+    "id": "BLD015",
+    "name": "Granite Slabs",
+    "group": "building materials",
+    "icon": "icon-BLD015",
+    "tags": []
+  },
+  {
+    "id": "BLD016",
+    "name": "Marble Slabs",
+    "group": "building materials",
+    "icon": "icon-BLD016",
+    "tags": []
+  },
+  {
+    "id": "BLD017",
+    "name": "Quartz Slabs",
+    "group": "building materials",
+    "icon": "icon-BLD017",
+    "tags": []
+  },
+  {
+    "id": "BLD018",
+    "name": "Plywood",
+    "group": "building materials",
+    "icon": "icon-BLD018",
+    "tags": []
+  },
+  {
+    "id": "BLD019",
+    "name": "Marine Plywood",
+    "group": "building materials",
+    "icon": "icon-BLD019",
+    "tags": []
+  },
+  {
+    "id": "BLD020",
+    "name": "MDF Boards",
+    "group": "building materials",
+    "icon": "icon-BLD020",
+    "tags": []
+  },
+  {
+    "id": "BLD021",
+    "name": "Particle Boards",
+    "group": "building materials",
+    "icon": "icon-BLD021",
+    "tags": []
+  },
+  {
+    "id": "BLD022",
+    "name": "Timber",
+    "group": "building materials",
+    "icon": "icon-BLD022",
+    "tags": []
+  },
+  {
+    "id": "BLD023",
+    "name": "Laminates",
+    "group": "building materials",
+    "icon": "icon-BLD023",
+    "tags": []
+  },
+  {
+    "id": "BLD024",
+    "name": "Veneer Sheets",
+    "group": "building materials",
+    "icon": "icon-BLD024",
+    "tags": []
+  },
+  {
+    "id": "BLD025",
+    "name": "Glass Panels",
+    "group": "building materials",
+    "icon": "icon-BLD025",
+    "tags": []
+  },
+  {
+    "id": "BLD026",
+    "name": "Aluminium Sections",
+    "group": "building materials",
+    "icon": "icon-BLD026",
+    "tags": []
+  },
+  {
+    "id": "BLD027",
+    "name": "UPVC Windows",
+    "group": "building materials",
+    "icon": "icon-BLD027",
+    "tags": []
+  },
+  {
+    "id": "BLD028",
+    "name": "Doors",
+    "group": "building materials",
+    "icon": "icon-BLD028",
+    "tags": []
+  },
+  {
+    "id": "BLD029",
+    "name": "Door Frames",
+    "group": "building materials",
+    "icon": "icon-BLD029",
+    "tags": []
+  },
+  {
+    "id": "BLD030",
+    "name": "Ceiling Boards",
+    "group": "building materials",
+    "icon": "icon-BLD030",
+    "tags": []
+  },
+  {
+    "id": "BLD031",
+    "name": "Drywall Panels",
+    "group": "building materials",
+    "icon": "icon-BLD031",
+    "tags": []
+  },
+  {
+    "id": "BLD032",
+    "name": "Insulation Boards",
+    "group": "building materials",
+    "icon": "icon-BLD032",
+    "tags": []
+  },
+  {
+    "id": "BLD033",
+    "name": "Waterproofing Membranes",
+    "group": "building materials",
+    "icon": "icon-BLD033",
+    "tags": []
+  },
+  {
+    "id": "BLD034",
+    "name": "Roofing Felt",
+    "group": "building materials",
+    "icon": "icon-BLD034",
+    "tags": []
+  },
+  {
+    "id": "BLD035",
+    "name": "Building Adhesives",
+    "group": "building materials",
+    "icon": "icon-BLD035",
+    "tags": []
+  },
+  {
+    "id": "BLD036",
+    "name": "Tile Grout",
+    "group": "building materials",
+    "icon": "icon-BLD036",
+    "tags": []
+  },
+  {
+    "id": "BLD037",
+    "name": "Wall Putty",
+    "group": "building materials",
+    "icon": "icon-BLD037",
+    "tags": []
+  },
+  {
+    "id": "BLD038",
+    "name": "Plaster",
+    "group": "building materials",
+    "icon": "icon-BLD038",
+    "tags": []
+  },
+  {
+    "id": "BLD039",
+    "name": "Wall Primer",
+    "group": "building materials",
+    "icon": "icon-BLD039",
+    "tags": []
+  },
+  {
+    "id": "BLD040",
+    "name": "Facade Panels",
+    "group": "building materials",
+    "icon": "icon-BLD040",
+    "tags": []
+  },
+  {
+    "id": "BLD041",
+    "name": "False Ceiling Grids",
+    "group": "building materials",
+    "icon": "icon-BLD041",
+    "tags": []
+  },
+  {
+    "id": "BLD042",
+    "name": "Scaffolding",
+    "group": "building materials",
+    "icon": "icon-BLD042",
+    "tags": []
+  },
+  {
+    "id": "BLD043",
+    "name": "Construction Nails",
+    "group": "building materials",
+    "icon": "icon-BLD043",
+    "tags": []
+  },
+  {
+    "id": "BLD044",
+    "name": "Wire Mesh",
+    "group": "building materials",
+    "icon": "icon-BLD044",
+    "tags": []
+  },
+  {
+    "id": "BLD045",
+    "name": "Stone Cladding",
+    "group": "building materials",
+    "icon": "icon-BLD045",
+    "tags": []
+  },
+  {
+    "id": "BLD046",
+    "name": "Flooring Boards",
+    "group": "building materials",
+    "icon": "icon-BLD046",
+    "tags": []
+  },
+  {
+    "id": "BLD047",
+    "name": "Decking Materials",
+    "group": "building materials",
+    "icon": "icon-BLD047",
+    "tags": []
+  },
+  {
+    "id": "BLD048",
+    "name": "Gutter Systems",
+    "group": "building materials",
+    "icon": "icon-BLD048",
+    "tags": []
+  },
+  {
+    "id": "BLD049",
+    "name": "Reinforcement Mesh",
+    "group": "building materials",
+    "icon": "icon-BLD049",
+    "tags": []
+  },
+  {
+    "id": "BLD050",
+    "name": "Expansion Joints",
+    "group": "building materials",
+    "icon": "icon-BLD050",
+    "tags": []
+  },
+  {
+    "id": "AUT001",
+    "name": "Engine Oil",
+    "group": "auto parts",
+    "icon": "icon-AUT001",
+    "tags": []
+  },
+  {
+    "id": "AUT002",
+    "name": "Brake Pads",
+    "group": "auto parts",
+    "icon": "icon-AUT002",
+    "tags": []
+  },
+  {
+    "id": "AUT003",
+    "name": "Brake Discs",
+    "group": "auto parts",
+    "icon": "icon-AUT003",
+    "tags": []
+  },
+  {
+    "id": "AUT004",
+    "name": "Air Filters",
+    "group": "auto parts",
+    "icon": "icon-AUT004",
+    "tags": []
+  },
+  {
+    "id": "AUT005",
+    "name": "Oil Filters",
+    "group": "auto parts",
+    "icon": "icon-AUT005",
+    "tags": []
+  },
+  {
+    "id": "AUT006",
+    "name": "Fuel Filters",
+    "group": "auto parts",
+    "icon": "icon-AUT006",
+    "tags": []
+  },
+  {
+    "id": "AUT007",
+    "name": "Spark Plugs",
+    "group": "auto parts",
+    "icon": "icon-AUT007",
+    "tags": []
+  },
+  {
+    "id": "AUT008",
+    "name": "Car Batteries",
+    "group": "auto parts",
+    "icon": "icon-AUT008",
+    "tags": []
+  },
+  {
+    "id": "AUT009",
+    "name": "Motorcycle Batteries",
+    "group": "auto parts",
+    "icon": "icon-AUT009",
+    "tags": []
+  },
+  {
+    "id": "AUT010",
+    "name": "Headlights",
+    "group": "auto parts",
+    "icon": "icon-AUT010",
+    "tags": []
+  },
+  {
+    "id": "AUT011",
+    "name": "Tail Lights",
+    "group": "auto parts",
+    "icon": "icon-AUT011",
+    "tags": []
+  },
+  {
+    "id": "AUT012",
+    "name": "Indicator Lamps",
+    "group": "auto parts",
+    "icon": "icon-AUT012",
+    "tags": []
+  },
+  {
+    "id": "AUT013",
+    "name": "Windshield Wipers",
+    "group": "auto parts",
+    "icon": "icon-AUT013",
+    "tags": []
+  },
+  {
+    "id": "AUT014",
+    "name": "Mirrors",
+    "group": "auto parts",
+    "icon": "icon-AUT014",
+    "tags": []
+  },
+  {
+    "id": "AUT015",
+    "name": "Car Tires",
+    "group": "auto parts",
+    "icon": "icon-AUT015",
+    "tags": []
+  },
+  {
+    "id": "AUT016",
+    "name": "Motorcycle Tires",
+    "group": "auto parts",
+    "icon": "icon-AUT016",
+    "tags": []
+  },
+  {
+    "id": "AUT017",
+    "name": "Inner Tubes",
+    "group": "auto parts",
+    "icon": "icon-AUT017",
+    "tags": []
+  },
+  {
+    "id": "AUT018",
+    "name": "Alloy Wheels",
+    "group": "auto parts",
+    "icon": "icon-AUT018",
+    "tags": []
+  },
+  {
+    "id": "AUT019",
+    "name": "Wheel Covers",
+    "group": "auto parts",
+    "icon": "icon-AUT019",
+    "tags": []
+  },
+  {
+    "id": "AUT020",
+    "name": "Clutch Plates",
+    "group": "auto parts",
+    "icon": "icon-AUT020",
+    "tags": []
+  },
+  {
+    "id": "AUT021",
+    "name": "Drive Belts",
+    "group": "auto parts",
+    "icon": "icon-AUT021",
+    "tags": []
+  },
+  {
+    "id": "AUT022",
+    "name": "Radiator Hoses",
+    "group": "auto parts",
+    "icon": "icon-AUT022",
+    "tags": []
+  },
+  {
+    "id": "AUT023",
+    "name": "Coolant",
+    "group": "auto parts",
+    "icon": "icon-AUT023",
+    "tags": []
+  },
+  {
+    "id": "AUT024",
+    "name": "Brake Fluid",
+    "group": "auto parts",
+    "icon": "icon-AUT024",
+    "tags": []
+  },
+  {
+    "id": "AUT025",
+    "name": "Transmission Fluid",
+    "group": "auto parts",
+    "icon": "icon-AUT025",
+    "tags": []
+  },
+  {
+    "id": "AUT026",
+    "name": "Carburetors",
+    "group": "auto parts",
+    "icon": "icon-AUT026",
+    "tags": []
+  },
+  {
+    "id": "AUT027",
+    "name": "Fuel Pumps",
+    "group": "auto parts",
+    "icon": "icon-AUT027",
+    "tags": []
+  },
+  {
+    "id": "AUT028",
+    "name": "Water Pumps",
+    "group": "auto parts",
+    "icon": "icon-AUT028",
+    "tags": []
+  },
+  {
+    "id": "AUT029",
+    "name": "Shock Absorbers",
+    "group": "auto parts",
+    "icon": "icon-AUT029",
+    "tags": []
+  },
+  {
+    "id": "AUT030",
+    "name": "Suspension Springs",
+    "group": "auto parts",
+    "icon": "icon-AUT030",
+    "tags": []
+  },
+  {
+    "id": "AUT031",
+    "name": "Steering Components",
+    "group": "auto parts",
+    "icon": "icon-AUT031",
+    "tags": []
+  },
+  {
+    "id": "AUT032",
+    "name": "Exhaust Pipes",
+    "group": "auto parts",
+    "icon": "icon-AUT032",
+    "tags": []
+  },
+  {
+    "id": "AUT033",
+    "name": "Silencers",
+    "group": "auto parts",
+    "icon": "icon-AUT033",
+    "tags": []
+  },
+  {
+    "id": "AUT034",
+    "name": "Seat Covers",
+    "group": "auto parts",
+    "icon": "icon-AUT034",
+    "tags": []
+  },
+  {
+    "id": "AUT035",
+    "name": "Floor Mats",
+    "group": "auto parts",
+    "icon": "icon-AUT035",
+    "tags": []
+  },
+  {
+    "id": "AUT036",
+    "name": "Car Covers",
+    "group": "auto parts",
+    "icon": "icon-AUT036",
+    "tags": []
+  },
+  {
+    "id": "AUT037",
+    "name": "Helmets",
+    "group": "auto parts",
+    "icon": "icon-AUT037",
+    "tags": []
+  },
+  {
+    "id": "AUT038",
+    "name": "Motorcycle Gloves",
+    "group": "auto parts",
+    "icon": "icon-AUT038",
+    "tags": []
+  },
+  {
+    "id": "AUT039",
+    "name": "Car Chargers",
+    "group": "auto parts",
+    "icon": "icon-AUT039",
+    "tags": []
+  },
+  {
+    "id": "AUT040",
+    "name": "Jump Starters",
+    "group": "auto parts",
+    "icon": "icon-AUT040",
+    "tags": []
+  },
+  {
+    "id": "AUT041",
+    "name": "Dash Cameras",
+    "group": "auto parts",
+    "icon": "icon-AUT041",
+    "tags": []
+  },
+  {
+    "id": "AUT042",
+    "name": "Parking Sensors",
+    "group": "auto parts",
+    "icon": "icon-AUT042",
+    "tags": []
+  },
+  {
+    "id": "AUT043",
+    "name": "Car Audio Systems",
+    "group": "auto parts",
+    "icon": "icon-AUT043",
+    "tags": []
+  },
+  {
+    "id": "AUT044",
+    "name": "Speakers",
+    "group": "auto parts",
+    "icon": "icon-AUT044",
+    "tags": []
+  },
+  {
+    "id": "AUT045",
+    "name": "Roof Racks",
+    "group": "auto parts",
+    "icon": "icon-AUT045",
+    "tags": []
+  },
+  {
+    "id": "AUT046",
+    "name": "Tool Kits",
+    "group": "auto parts",
+    "icon": "icon-AUT046",
+    "tags": []
+  },
+  {
+    "id": "AUT047",
+    "name": "Number Plates",
+    "group": "auto parts",
+    "icon": "icon-AUT047",
+    "tags": []
+  },
+  {
+    "id": "AUT048",
+    "name": "Reflectors",
+    "group": "auto parts",
+    "icon": "icon-AUT048",
+    "tags": []
+  },
+  {
+    "id": "AUT049",
+    "name": "Chain Lubricants",
+    "group": "auto parts",
+    "icon": "icon-AUT049",
+    "tags": []
+  },
+  {
+    "id": "AUT050",
+    "name": "Vehicle Accessories",
+    "group": "auto parts",
+    "icon": "icon-AUT050",
+    "tags": []
+  },
+  {
+    "id": "BOK001",
+    "name": "Fiction Books",
+    "group": "books",
+    "icon": "icon-BOK001",
+    "tags": []
+  },
+  {
+    "id": "BOK002",
+    "name": "Nonfiction Books",
+    "group": "books",
+    "icon": "icon-BOK002",
+    "tags": []
+  },
+  {
+    "id": "BOK003",
+    "name": "Children Books",
+    "group": "books",
+    "icon": "icon-BOK003",
+    "tags": []
+  },
+  {
+    "id": "BOK004",
+    "name": "Picture Books",
+    "group": "books",
+    "icon": "icon-BOK004",
+    "tags": []
+  },
+  {
+    "id": "BOK005",
+    "name": "Activity Books",
+    "group": "books",
+    "icon": "icon-BOK005",
+    "tags": []
+  },
+  {
+    "id": "BOK006",
+    "name": "Textbooks",
+    "group": "books",
+    "icon": "icon-BOK006",
+    "tags": []
+  },
+  {
+    "id": "BOK007",
+    "name": "Reference Books",
+    "group": "books",
+    "icon": "icon-BOK007",
+    "tags": []
+  },
+  {
+    "id": "BOK008",
+    "name": "Dictionaries",
+    "group": "books",
+    "icon": "icon-BOK008",
+    "tags": []
+  },
+  {
+    "id": "BOK009",
+    "name": "Encyclopedias",
+    "group": "books",
+    "icon": "icon-BOK009",
+    "tags": []
+  },
+  {
+    "id": "BOK010",
+    "name": "Comics",
+    "group": "books",
+    "icon": "icon-BOK010",
+    "tags": []
+  },
+  {
+    "id": "BOK011",
+    "name": "Graphic Novels",
+    "group": "books",
+    "icon": "icon-BOK011",
+    "tags": []
+  },
+  {
+    "id": "BOK012",
+    "name": "Manga",
+    "group": "books",
+    "icon": "icon-BOK012",
+    "tags": []
+  },
+  {
+    "id": "BOK013",
+    "name": "Poetry Books",
+    "group": "books",
+    "icon": "icon-BOK013",
+    "tags": []
+  },
+  {
+    "id": "BOK014",
+    "name": "Short Story Collections",
+    "group": "books",
+    "icon": "icon-BOK014",
+    "tags": []
+  },
+  {
+    "id": "BOK015",
+    "name": "Biographies",
+    "group": "books",
+    "icon": "icon-BOK015",
+    "tags": []
+  },
+  {
+    "id": "BOK016",
+    "name": "Autobiographies",
+    "group": "books",
+    "icon": "icon-BOK016",
+    "tags": []
+  },
+  {
+    "id": "BOK017",
+    "name": "History Books",
+    "group": "books",
+    "icon": "icon-BOK017",
+    "tags": []
+  },
+  {
+    "id": "BOK018",
+    "name": "Science Books",
+    "group": "books",
+    "icon": "icon-BOK018",
+    "tags": []
+  },
+  {
+    "id": "BOK019",
+    "name": "Mathematics Books",
+    "group": "books",
+    "icon": "icon-BOK019",
+    "tags": []
+  },
+  {
+    "id": "BOK020",
+    "name": "Computer Books",
+    "group": "books",
+    "icon": "icon-BOK020",
+    "tags": []
+  },
+  {
+    "id": "BOK021",
+    "name": "Exam Preparation Books",
+    "group": "books",
+    "icon": "icon-BOK021",
+    "tags": []
+  },
+  {
+    "id": "BOK022",
+    "name": "Language Learning Books",
+    "group": "books",
+    "icon": "icon-BOK022",
+    "tags": []
+  },
+  {
+    "id": "BOK023",
+    "name": "Travel Guides",
+    "group": "books",
+    "icon": "icon-BOK023",
+    "tags": []
+  },
+  {
+    "id": "BOK024",
+    "name": "Cookbooks",
+    "group": "books",
+    "icon": "icon-BOK024",
+    "tags": []
+  },
+  {
+    "id": "BOK025",
+    "name": "Art Books",
+    "group": "books",
+    "icon": "icon-BOK025",
+    "tags": []
+  },
+  {
+    "id": "BOK026",
+    "name": "Religious Books",
+    "group": "books",
+    "icon": "icon-BOK026",
+    "tags": []
+  },
+  {
+    "id": "BOK027",
+    "name": "Self Help Books",
+    "group": "books",
+    "icon": "icon-BOK027",
+    "tags": []
+  },
+  {
+    "id": "BOK028",
+    "name": "Management Books",
+    "group": "books",
+    "icon": "icon-BOK028",
+    "tags": []
+  },
+  {
+    "id": "BOK029",
+    "name": "Law Books",
+    "group": "books",
+    "icon": "icon-BOK029",
+    "tags": []
+  },
+  {
+    "id": "BOK030",
+    "name": "Medical Books",
+    "group": "books",
+    "icon": "icon-BOK030",
+    "tags": []
+  },
+  {
+    "id": "BOK031",
+    "name": "Engineering Books",
+    "group": "books",
+    "icon": "icon-BOK031",
+    "tags": []
+  },
+  {
+    "id": "BOK032",
+    "name": "School Workbooks",
+    "group": "books",
+    "icon": "icon-BOK032",
+    "tags": []
+  },
+  {
+    "id": "BOK033",
+    "name": "College Workbooks",
+    "group": "books",
+    "icon": "icon-BOK033",
+    "tags": []
+  },
+  {
+    "id": "BOK034",
+    "name": "Atlases",
+    "group": "books",
+    "icon": "icon-BOK034",
+    "tags": []
+  },
+  {
+    "id": "BOK035",
+    "name": "Story Books",
+    "group": "books",
+    "icon": "icon-BOK035",
+    "tags": []
+  },
+  {
+    "id": "BOK036",
+    "name": "Novels",
+    "group": "books",
+    "icon": "icon-BOK036",
+    "tags": []
+  },
+  {
+    "id": "BOK037",
+    "name": "Magazines",
+    "group": "books",
+    "icon": "icon-BOK037",
+    "tags": []
+  },
+  {
+    "id": "BOK038",
+    "name": "Newspapers",
+    "group": "books",
+    "icon": "icon-BOK038",
+    "tags": []
+  },
+  {
+    "id": "BOK039",
+    "name": "Academic Journals",
+    "group": "books",
+    "icon": "icon-BOK039",
+    "tags": []
+  },
+  {
+    "id": "BOK040",
+    "name": "Stationery Gift Books",
+    "group": "books",
+    "icon": "icon-BOK040",
+    "tags": []
+  },
+  {
+    "id": "BOK041",
+    "name": "Children Encyclopedias",
+    "group": "books",
+    "icon": "icon-BOK041",
+    "tags": []
+  },
+  {
+    "id": "BOK042",
+    "name": "Competitive Exam Guides",
+    "group": "books",
+    "icon": "icon-BOK042",
+    "tags": []
+  },
+  {
+    "id": "BOK043",
+    "name": "Grammar Books",
+    "group": "books",
+    "icon": "icon-BOK043",
+    "tags": []
+  },
+  {
+    "id": "BOK044",
+    "name": "Philosophy Books",
+    "group": "books",
+    "icon": "icon-BOK044",
+    "tags": []
+  },
+  {
+    "id": "BOK045",
+    "name": "Economics Books",
+    "group": "books",
+    "icon": "icon-BOK045",
+    "tags": []
+  },
+  {
+    "id": "BOK046",
+    "name": "Geography Books",
+    "group": "books",
+    "icon": "icon-BOK046",
+    "tags": []
+  },
+  {
+    "id": "BOK047",
+    "name": "Environment Books",
+    "group": "books",
+    "icon": "icon-BOK047",
+    "tags": []
+  },
+  {
+    "id": "BOK048",
+    "name": "Agriculture Books",
+    "group": "books",
+    "icon": "icon-BOK048",
+    "tags": []
+  },
+  {
+    "id": "BOK049",
+    "name": "Architecture Books",
+    "group": "books",
+    "icon": "icon-BOK049",
+    "tags": []
+  },
+  {
+    "id": "BOK050",
+    "name": "Music Books",
+    "group": "books",
+    "icon": "icon-BOK050",
+    "tags": []
+  },
+  {
+    "id": "SPT001",
+    "name": "Cricket Bats",
+    "group": "sports",
+    "icon": "icon-SPT001",
+    "tags": []
+  },
+  {
+    "id": "SPT002",
+    "name": "Cricket Balls",
+    "group": "sports",
+    "icon": "icon-SPT002",
+    "tags": []
+  },
+  {
+    "id": "SPT003",
+    "name": "Cricket Pads",
+    "group": "sports",
+    "icon": "icon-SPT003",
+    "tags": []
+  },
+  {
+    "id": "SPT004",
+    "name": "Cricket Gloves",
+    "group": "sports",
+    "icon": "icon-SPT004",
+    "tags": []
+  },
+  {
+    "id": "SPT005",
+    "name": "Football",
+    "group": "sports",
+    "icon": "icon-SPT005",
+    "tags": []
+  },
+  {
+    "id": "SPT006",
+    "name": "Basketballs",
+    "group": "sports",
+    "icon": "icon-SPT006",
+    "tags": []
+  },
+  {
+    "id": "SPT007",
+    "name": "Volleyballs",
+    "group": "sports",
+    "icon": "icon-SPT007",
+    "tags": []
+  },
+  {
+    "id": "SPT008",
+    "name": "Tennis Rackets",
+    "group": "sports",
+    "icon": "icon-SPT008",
+    "tags": []
+  },
+  {
+    "id": "SPT009",
+    "name": "Badminton Rackets",
+    "group": "sports",
+    "icon": "icon-SPT009",
+    "tags": []
+  },
+  {
+    "id": "SPT010",
+    "name": "Shuttlecocks",
+    "group": "sports",
+    "icon": "icon-SPT010",
+    "tags": []
+  },
+  {
+    "id": "SPT011",
+    "name": "Table Tennis Bats",
+    "group": "sports",
+    "icon": "icon-SPT011",
+    "tags": []
+  },
+  {
+    "id": "SPT012",
+    "name": "Table Tennis Balls",
+    "group": "sports",
+    "icon": "icon-SPT012",
+    "tags": []
+  },
+  {
+    "id": "SPT013",
+    "name": "Sports Shoes",
+    "group": "sports",
+    "icon": "icon-SPT013",
+    "tags": []
+  },
+  {
+    "id": "SPT014",
+    "name": "Yoga Mats",
+    "group": "sports",
+    "icon": "icon-SPT014",
+    "tags": []
+  },
+  {
+    "id": "SPT015",
+    "name": "Dumbbells",
+    "group": "sports",
+    "icon": "icon-SPT015",
+    "tags": []
+  },
+  {
+    "id": "SPT016",
+    "name": "Barbells",
+    "group": "sports",
+    "icon": "icon-SPT016",
+    "tags": []
+  },
+  {
+    "id": "SPT017",
+    "name": "Weight Plates",
+    "group": "sports",
+    "icon": "icon-SPT017",
+    "tags": []
+  },
+  {
+    "id": "SPT018",
+    "name": "Resistance Bands",
+    "group": "sports",
+    "icon": "icon-SPT018",
+    "tags": []
+  },
+  {
+    "id": "SPT019",
+    "name": "Treadmills",
+    "group": "sports",
+    "icon": "icon-SPT019",
+    "tags": []
+  },
+  {
+    "id": "SPT020",
+    "name": "Exercise Bikes",
+    "group": "sports",
+    "icon": "icon-SPT020",
+    "tags": []
+  },
+  {
+    "id": "SPT021",
+    "name": "Skipping Ropes",
+    "group": "sports",
+    "icon": "icon-SPT021",
+    "tags": []
+  },
+  {
+    "id": "SPT022",
+    "name": "Exercise Balls",
+    "group": "sports",
+    "icon": "icon-SPT022",
+    "tags": []
+  },
+  {
+    "id": "SPT023",
+    "name": "Boxing Gloves",
+    "group": "sports",
+    "icon": "icon-SPT023",
+    "tags": []
+  },
+  {
+    "id": "SPT024",
+    "name": "Protective Guards",
+    "group": "sports",
+    "icon": "icon-SPT024",
+    "tags": []
+  },
+  {
+    "id": "SPT025",
+    "name": "Cycling Helmets",
+    "group": "sports",
+    "icon": "icon-SPT025",
+    "tags": []
+  },
+  {
+    "id": "SPT026",
+    "name": "Bicycles",
+    "group": "sports",
+    "icon": "icon-SPT026",
+    "tags": []
+  },
+  {
+    "id": "SPT027",
+    "name": "Camping Tents",
+    "group": "sports",
+    "icon": "icon-SPT027",
+    "tags": []
+  },
+  {
+    "id": "SPT028",
+    "name": "Sleeping Bags",
+    "group": "sports",
+    "icon": "icon-SPT028",
+    "tags": []
+  },
+  {
+    "id": "SPT029",
+    "name": "Trekking Backpacks",
+    "group": "sports",
+    "icon": "icon-SPT029",
+    "tags": []
+  },
+  {
+    "id": "SPT030",
+    "name": "Water Bottles",
+    "group": "sports",
+    "icon": "icon-SPT030",
+    "tags": []
+  },
+  {
+    "id": "SPT031",
+    "name": "Sports Jerseys",
+    "group": "sports",
+    "icon": "icon-SPT031",
+    "tags": []
+  },
+  {
+    "id": "SPT032",
+    "name": "Swimming Goggles",
+    "group": "sports",
+    "icon": "icon-SPT032",
+    "tags": []
+  },
+  {
+    "id": "SPT033",
+    "name": "Swimming Caps",
+    "group": "sports",
+    "icon": "icon-SPT033",
+    "tags": []
+  },
+  {
+    "id": "SPT034",
+    "name": "Skateboards",
+    "group": "sports",
+    "icon": "icon-SPT034",
+    "tags": []
+  },
+  {
+    "id": "SPT035",
+    "name": "Roller Skates",
+    "group": "sports",
+    "icon": "icon-SPT035",
+    "tags": []
+  },
+  {
+    "id": "SPT036",
+    "name": "Fishing Rods",
+    "group": "sports",
+    "icon": "icon-SPT036",
+    "tags": []
+  },
+  {
+    "id": "SPT037",
+    "name": "Carrom Boards",
+    "group": "sports",
+    "icon": "icon-SPT037",
+    "tags": []
+  },
+  {
+    "id": "SPT038",
+    "name": "Chess Sets",
+    "group": "sports",
+    "icon": "icon-SPT038",
+    "tags": []
+  },
+  {
+    "id": "SPT039",
+    "name": "Board Games",
+    "group": "sports",
+    "icon": "icon-SPT039",
+    "tags": []
+  },
+  {
+    "id": "SPT040",
+    "name": "Sports Nets",
+    "group": "sports",
+    "icon": "icon-SPT040",
+    "tags": []
+  },
+  {
+    "id": "SPT041",
+    "name": "Goalkeeper Gloves",
+    "group": "sports",
+    "icon": "icon-SPT041",
+    "tags": []
+  },
+  {
+    "id": "SPT042",
+    "name": "Cricket Stumps",
+    "group": "sports",
+    "icon": "icon-SPT042",
+    "tags": []
+  },
+  {
+    "id": "SPT043",
+    "name": "Batting Helmets",
+    "group": "sports",
+    "icon": "icon-SPT043",
+    "tags": []
+  },
+  {
+    "id": "SPT044",
+    "name": "Camping Chairs",
+    "group": "sports",
+    "icon": "icon-SPT044",
+    "tags": []
+  },
+  {
+    "id": "SPT045",
+    "name": "Outdoor Lanterns",
+    "group": "sports",
+    "icon": "icon-SPT045",
+    "tags": []
+  },
+  {
+    "id": "SPT046",
+    "name": "Climbing Gear",
+    "group": "sports",
+    "icon": "icon-SPT046",
+    "tags": []
+  },
+  {
+    "id": "SPT047",
+    "name": "Jump Boxes",
+    "group": "sports",
+    "icon": "icon-SPT047",
+    "tags": []
+  },
+  {
+    "id": "SPT048",
+    "name": "Pull Up Bars",
+    "group": "sports",
+    "icon": "icon-SPT048",
+    "tags": []
+  },
+  {
+    "id": "SPT049",
+    "name": "Massage Rollers",
+    "group": "sports",
+    "icon": "icon-SPT049",
+    "tags": []
+  },
+  {
+    "id": "SPT050",
+    "name": "Sports Bags",
+    "group": "sports",
+    "icon": "icon-SPT050",
+    "tags": []
+  },
+  {
+    "id": "BAB001",
+    "name": "Baby Diapers",
+    "group": "baby care",
+    "icon": "icon-BAB001",
+    "tags": []
+  },
+  {
+    "id": "BAB002",
+    "name": "Baby Wipes",
+    "group": "baby care",
+    "icon": "icon-BAB002",
+    "tags": []
+  },
+  {
+    "id": "BAB003",
+    "name": "Baby Lotion",
+    "group": "baby care",
+    "icon": "icon-BAB003",
+    "tags": []
+  },
+  {
+    "id": "BAB004",
+    "name": "Baby Shampoo",
+    "group": "baby care",
+    "icon": "icon-BAB004",
+    "tags": []
+  },
+  {
+    "id": "BAB005",
+    "name": "Baby Soap",
+    "group": "baby care",
+    "icon": "icon-BAB005",
+    "tags": []
+  },
+  {
+    "id": "BAB006",
+    "name": "Baby Powder",
+    "group": "baby care",
+    "icon": "icon-BAB006",
+    "tags": []
+  },
+  {
+    "id": "BAB007",
+    "name": "Feeding Bottles",
+    "group": "baby care",
+    "icon": "icon-BAB007",
+    "tags": []
+  },
+  {
+    "id": "BAB008",
+    "name": "Bottle Sterilizers",
+    "group": "baby care",
+    "icon": "icon-BAB008",
+    "tags": []
+  },
+  {
+    "id": "BAB009",
+    "name": "Baby Formula",
+    "group": "baby care",
+    "icon": "icon-BAB009",
+    "tags": []
+  },
+  {
+    "id": "BAB010",
+    "name": "Baby Food",
+    "group": "baby care",
+    "icon": "icon-BAB010",
+    "tags": []
+  },
+  {
+    "id": "BAB011",
+    "name": "Baby Cereals",
+    "group": "baby care",
+    "icon": "icon-BAB011",
+    "tags": []
+  },
+  {
+    "id": "BAB012",
+    "name": "Bibs",
+    "group": "baby care",
+    "icon": "icon-BAB012",
+    "tags": []
+  },
+  {
+    "id": "BAB013",
+    "name": "Burp Cloths",
+    "group": "baby care",
+    "icon": "icon-BAB013",
+    "tags": []
+  },
+  {
+    "id": "BAB014",
+    "name": "Baby Blankets",
+    "group": "baby care",
+    "icon": "icon-BAB014",
+    "tags": []
+  },
+  {
+    "id": "BAB015",
+    "name": "Baby Towels",
+    "group": "baby care",
+    "icon": "icon-BAB015",
+    "tags": []
+  },
+  {
+    "id": "BAB016",
+    "name": "Cribs",
+    "group": "baby care",
+    "icon": "icon-BAB016",
+    "tags": []
+  },
+  {
+    "id": "BAB017",
+    "name": "Baby Mattresses",
+    "group": "baby care",
+    "icon": "icon-BAB017",
+    "tags": []
+  },
+  {
+    "id": "BAB018",
+    "name": "Strollers",
+    "group": "baby care",
+    "icon": "icon-BAB018",
+    "tags": []
+  },
+  {
+    "id": "BAB019",
+    "name": "Baby Car Seats",
+    "group": "baby care",
+    "icon": "icon-BAB019",
+    "tags": []
+  },
+  {
+    "id": "BAB020",
+    "name": "Baby Carriers",
+    "group": "baby care",
+    "icon": "icon-BAB020",
+    "tags": []
+  },
+  {
+    "id": "BAB021",
+    "name": "High Chairs",
+    "group": "baby care",
+    "icon": "icon-BAB021",
+    "tags": []
+  },
+  {
+    "id": "BAB022",
+    "name": "Baby Monitors",
+    "group": "baby care",
+    "icon": "icon-BAB022",
+    "tags": []
+  },
+  {
+    "id": "BAB023",
+    "name": "Teethers",
+    "group": "baby care",
+    "icon": "icon-BAB023",
+    "tags": []
+  },
+  {
+    "id": "BAB024",
+    "name": "Pacifiers",
+    "group": "baby care",
+    "icon": "icon-BAB024",
+    "tags": []
+  },
+  {
+    "id": "BAB025",
+    "name": "Rattles",
+    "group": "baby care",
+    "icon": "icon-BAB025",
+    "tags": []
+  },
+  {
+    "id": "BAB026",
+    "name": "Baby Toys",
+    "group": "baby care",
+    "icon": "icon-BAB026",
+    "tags": []
+  },
+  {
+    "id": "BAB027",
+    "name": "Play Mats",
+    "group": "baby care",
+    "icon": "icon-BAB027",
+    "tags": []
+  },
+  {
+    "id": "BAB028",
+    "name": "Changing Tables",
+    "group": "baby care",
+    "icon": "icon-BAB028",
+    "tags": []
+  },
+  {
+    "id": "BAB029",
+    "name": "Diaper Bags",
+    "group": "baby care",
+    "icon": "icon-BAB029",
+    "tags": []
+  },
+  {
+    "id": "BAB030",
+    "name": "Baby Nail Clippers",
+    "group": "baby care",
+    "icon": "icon-BAB030",
+    "tags": []
+  },
+  {
+    "id": "BAB031",
+    "name": "Baby Thermometers",
+    "group": "baby care",
+    "icon": "icon-BAB031",
+    "tags": []
+  },
+  {
+    "id": "BAB032",
+    "name": "Nursing Pads",
+    "group": "baby care",
+    "icon": "icon-BAB032",
+    "tags": []
+  },
+  {
+    "id": "BAB033",
+    "name": "Breast Pumps",
+    "group": "baby care",
+    "icon": "icon-BAB033",
+    "tags": []
+  },
+  {
+    "id": "BAB034",
+    "name": "Bottle Warmers",
+    "group": "baby care",
+    "icon": "icon-BAB034",
+    "tags": []
+  },
+  {
+    "id": "BAB035",
+    "name": "Infant Clothing",
+    "group": "baby care",
+    "icon": "icon-BAB035",
+    "tags": []
+  },
+  {
+    "id": "BAB036",
+    "name": "Baby Socks",
+    "group": "baby care",
+    "icon": "icon-BAB036",
+    "tags": []
+  },
+  {
+    "id": "BAB037",
+    "name": "Baby Shoes",
+    "group": "baby care",
+    "icon": "icon-BAB037",
+    "tags": []
+  },
+  {
+    "id": "BAB038",
+    "name": "Swaddles",
+    "group": "baby care",
+    "icon": "icon-BAB038",
+    "tags": []
+  },
+  {
+    "id": "BAB039",
+    "name": "Potty Training Seats",
+    "group": "baby care",
+    "icon": "icon-BAB039",
+    "tags": []
+  },
+  {
+    "id": "BAB040",
+    "name": "Baby Safety Gates",
+    "group": "baby care",
+    "icon": "icon-BAB040",
+    "tags": []
+  },
+  {
+    "id": "BAB041",
+    "name": "Cabinet Locks",
+    "group": "baby care",
+    "icon": "icon-BAB041",
+    "tags": []
+  },
+  {
+    "id": "BAB042",
+    "name": "Corner Guards",
+    "group": "baby care",
+    "icon": "icon-BAB042",
+    "tags": []
+  },
+  {
+    "id": "BAB043",
+    "name": "Bath Tubs",
+    "group": "baby care",
+    "icon": "icon-BAB043",
+    "tags": []
+  },
+  {
+    "id": "BAB044",
+    "name": "Bath Thermometers",
+    "group": "baby care",
+    "icon": "icon-BAB044",
+    "tags": []
+  },
+  {
+    "id": "BAB045",
+    "name": "Feeding Spoons",
+    "group": "baby care",
+    "icon": "icon-BAB045",
+    "tags": []
+  },
+  {
+    "id": "BAB046",
+    "name": "Training Cups",
+    "group": "baby care",
+    "icon": "icon-BAB046",
+    "tags": []
+  },
+  {
+    "id": "BAB047",
+    "name": "Reusable Diapers",
+    "group": "baby care",
+    "icon": "icon-BAB047",
+    "tags": []
+  },
+  {
+    "id": "BAB048",
+    "name": "Baby Detergent",
+    "group": "baby care",
+    "icon": "icon-BAB048",
+    "tags": []
+  },
+  {
+    "id": "BAB049",
+    "name": "Nursing Pillows",
+    "group": "baby care",
+    "icon": "icon-BAB049",
+    "tags": []
+  },
+  {
+    "id": "BAB050",
+    "name": "Newborn Gift Sets",
+    "group": "baby care",
+    "icon": "icon-BAB050",
+    "tags": []
+  },
+  {
+    "id": "PET001",
+    "name": "Dog Food",
+    "group": "pet supplies",
+    "icon": "icon-PET001",
+    "tags": []
+  },
+  {
+    "id": "PET002",
+    "name": "Cat Food",
+    "group": "pet supplies",
+    "icon": "icon-PET002",
+    "tags": []
+  },
+  {
+    "id": "PET003",
+    "name": "Bird Food",
+    "group": "pet supplies",
+    "icon": "icon-PET003",
+    "tags": []
+  },
+  {
+    "id": "PET004",
+    "name": "Fish Food",
+    "group": "pet supplies",
+    "icon": "icon-PET004",
+    "tags": []
+  },
+  {
+    "id": "PET005",
+    "name": "Pet Treats",
+    "group": "pet supplies",
+    "icon": "icon-PET005",
+    "tags": []
+  },
+  {
+    "id": "PET006",
+    "name": "Dog Collars",
+    "group": "pet supplies",
+    "icon": "icon-PET006",
+    "tags": []
+  },
+  {
+    "id": "PET007",
+    "name": "Cat Collars",
+    "group": "pet supplies",
+    "icon": "icon-PET007",
+    "tags": []
+  },
+  {
+    "id": "PET008",
+    "name": "Leashes",
+    "group": "pet supplies",
+    "icon": "icon-PET008",
+    "tags": []
+  },
+  {
+    "id": "PET009",
+    "name": "Harnesses",
+    "group": "pet supplies",
+    "icon": "icon-PET009",
+    "tags": []
+  },
+  {
+    "id": "PET010",
+    "name": "Pet Beds",
+    "group": "pet supplies",
+    "icon": "icon-PET010",
+    "tags": []
+  },
+  {
+    "id": "PET011",
+    "name": "Pet Blankets",
+    "group": "pet supplies",
+    "icon": "icon-PET011",
+    "tags": []
+  },
+  {
+    "id": "PET012",
+    "name": "Cat Litter",
+    "group": "pet supplies",
+    "icon": "icon-PET012",
+    "tags": []
+  },
+  {
+    "id": "PET013",
+    "name": "Litter Trays",
+    "group": "pet supplies",
+    "icon": "icon-PET013",
+    "tags": []
+  },
+  {
+    "id": "PET014",
+    "name": "Pet Carriers",
+    "group": "pet supplies",
+    "icon": "icon-PET014",
+    "tags": []
+  },
+  {
+    "id": "PET015",
+    "name": "Travel Crates",
+    "group": "pet supplies",
+    "icon": "icon-PET015",
+    "tags": []
+  },
+  {
+    "id": "PET016",
+    "name": "Food Bowls",
+    "group": "pet supplies",
+    "icon": "icon-PET016",
+    "tags": []
+  },
+  {
+    "id": "PET017",
+    "name": "Water Bowls",
+    "group": "pet supplies",
+    "icon": "icon-PET017",
+    "tags": []
+  },
+  {
+    "id": "PET018",
+    "name": "Automatic Feeders",
+    "group": "pet supplies",
+    "icon": "icon-PET018",
+    "tags": []
+  },
+  {
+    "id": "PET019",
+    "name": "Pet Shampoo",
+    "group": "pet supplies",
+    "icon": "icon-PET019",
+    "tags": []
+  },
+  {
+    "id": "PET020",
+    "name": "Pet Brushes",
+    "group": "pet supplies",
+    "icon": "icon-PET020",
+    "tags": []
+  },
+  {
+    "id": "PET021",
+    "name": "Nail Clippers",
+    "group": "pet supplies",
+    "icon": "icon-PET021",
+    "tags": []
+  },
+  {
+    "id": "PET022",
+    "name": "Flea Treatments",
+    "group": "pet supplies",
+    "icon": "icon-PET022",
+    "tags": []
+  },
+  {
+    "id": "PET023",
+    "name": "Tick Treatments",
+    "group": "pet supplies",
+    "icon": "icon-PET023",
+    "tags": []
+  },
+  {
+    "id": "PET024",
+    "name": "Pet Vitamins",
+    "group": "pet supplies",
+    "icon": "icon-PET024",
+    "tags": []
+  },
+  {
+    "id": "PET025",
+    "name": "Dog Toys",
+    "group": "pet supplies",
+    "icon": "icon-PET025",
+    "tags": []
+  },
+  {
+    "id": "PET026",
+    "name": "Cat Toys",
+    "group": "pet supplies",
+    "icon": "icon-PET026",
+    "tags": []
+  },
+  {
+    "id": "PET027",
+    "name": "Bird Cages",
+    "group": "pet supplies",
+    "icon": "icon-PET027",
+    "tags": []
+  },
+  {
+    "id": "PET028",
+    "name": "Fish Tanks",
+    "group": "pet supplies",
+    "icon": "icon-PET028",
+    "tags": []
+  },
+  {
+    "id": "PET029",
+    "name": "Aquarium Filters",
+    "group": "pet supplies",
+    "icon": "icon-PET029",
+    "tags": []
+  },
+  {
+    "id": "PET030",
+    "name": "Aquarium Lights",
+    "group": "pet supplies",
+    "icon": "icon-PET030",
+    "tags": []
+  },
+  {
+    "id": "PET031",
+    "name": "Pet Waste Bags",
+    "group": "pet supplies",
+    "icon": "icon-PET031",
+    "tags": []
+  },
+  {
+    "id": "PET032",
+    "name": "Poop Scoopers",
+    "group": "pet supplies",
+    "icon": "icon-PET032",
+    "tags": []
+  },
+  {
+    "id": "PET033",
+    "name": "Training Pads",
+    "group": "pet supplies",
+    "icon": "icon-PET033",
+    "tags": []
+  },
+  {
+    "id": "PET034",
+    "name": "Pet Clothing",
+    "group": "pet supplies",
+    "icon": "icon-PET034",
+    "tags": []
+  },
+  {
+    "id": "PET035",
+    "name": "Pet Raincoats",
+    "group": "pet supplies",
+    "icon": "icon-PET035",
+    "tags": []
+  },
+  {
+    "id": "PET036",
+    "name": "Chew Toys",
+    "group": "pet supplies",
+    "icon": "icon-PET036",
+    "tags": []
+  },
+  {
+    "id": "PET037",
+    "name": "Scratch Posts",
+    "group": "pet supplies",
+    "icon": "icon-PET037",
+    "tags": []
+  },
+  {
+    "id": "PET038",
+    "name": "Cat Trees",
+    "group": "pet supplies",
+    "icon": "icon-PET038",
+    "tags": []
+  },
+  {
+    "id": "PET039",
+    "name": "Aquarium Gravel",
+    "group": "pet supplies",
+    "icon": "icon-PET039",
+    "tags": []
+  },
+  {
+    "id": "PET040",
+    "name": "Fish Nets",
+    "group": "pet supplies",
+    "icon": "icon-PET040",
+    "tags": []
+  },
+  {
+    "id": "PET041",
+    "name": "Pet First Aid",
+    "group": "pet supplies",
+    "icon": "icon-PET041",
+    "tags": []
+  },
+  {
+    "id": "PET042",
+    "name": "Pet Toothbrushes",
+    "group": "pet supplies",
+    "icon": "icon-PET042",
+    "tags": []
+  },
+  {
+    "id": "PET043",
+    "name": "Pet Toothpaste",
+    "group": "pet supplies",
+    "icon": "icon-PET043",
+    "tags": []
+  },
+  {
+    "id": "PET044",
+    "name": "Dog Muzzles",
+    "group": "pet supplies",
+    "icon": "icon-PET044",
+    "tags": []
+  },
+  {
+    "id": "PET045",
+    "name": "Pet Gates",
+    "group": "pet supplies",
+    "icon": "icon-PET045",
+    "tags": []
+  },
+  {
+    "id": "PET046",
+    "name": "Pet Seat Covers",
+    "group": "pet supplies",
+    "icon": "icon-PET046",
+    "tags": []
+  },
+  {
+    "id": "PET047",
+    "name": "Reptile Supplies",
+    "group": "pet supplies",
+    "icon": "icon-PET047",
+    "tags": []
+  },
+  {
+    "id": "PET048",
+    "name": "Small Animal Bedding",
+    "group": "pet supplies",
+    "icon": "icon-PET048",
+    "tags": []
+  },
+  {
+    "id": "PET049",
+    "name": "Pet Travel Accessories",
+    "group": "pet supplies",
+    "icon": "icon-PET049",
+    "tags": []
+  },
+  {
+    "id": "PET050",
+    "name": "Pet Grooming Kits",
+    "group": "pet supplies",
+    "icon": "icon-PET050",
+    "tags": []
+  },
+  {
+    "id": "CLN001",
+    "name": "Laundry Detergent",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN001",
+    "tags": []
+  },
+  {
+    "id": "CLN002",
+    "name": "Fabric Softener",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN002",
+    "tags": []
+  },
+  {
+    "id": "CLN003",
+    "name": "Stain Removers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN003",
+    "tags": []
+  },
+  {
+    "id": "CLN004",
+    "name": "Dishwashing Liquid",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN004",
+    "tags": []
+  },
+  {
+    "id": "CLN005",
+    "name": "Dishwasher Tablets",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN005",
+    "tags": []
+  },
+  {
+    "id": "CLN006",
+    "name": "Floor Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN006",
+    "tags": []
+  },
+  {
+    "id": "CLN007",
+    "name": "Toilet Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN007",
+    "tags": []
+  },
+  {
+    "id": "CLN008",
+    "name": "Glass Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN008",
+    "tags": []
+  },
+  {
+    "id": "CLN009",
+    "name": "Kitchen Degreasers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN009",
+    "tags": []
+  },
+  {
+    "id": "CLN010",
+    "name": "Disinfectant Sprays",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN010",
+    "tags": []
+  },
+  {
+    "id": "CLN011",
+    "name": "Bleach",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN011",
+    "tags": []
+  },
+  {
+    "id": "CLN012",
+    "name": "Surface Wipes",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN012",
+    "tags": []
+  },
+  {
+    "id": "CLN013",
+    "name": "Microfiber Cloths",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN013",
+    "tags": []
+  },
+  {
+    "id": "CLN014",
+    "name": "Sponges",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN014",
+    "tags": []
+  },
+  {
+    "id": "CLN015",
+    "name": "Scrub Brushes",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN015",
+    "tags": []
+  },
+  {
+    "id": "CLN016",
+    "name": "Brooms",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN016",
+    "tags": []
+  },
+  {
+    "id": "CLN017",
+    "name": "Mops",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN017",
+    "tags": []
+  },
+  {
+    "id": "CLN018",
+    "name": "Mop Refills",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN018",
+    "tags": []
+  },
+  {
+    "id": "CLN019",
+    "name": "Dustpans",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN019",
+    "tags": []
+  },
+  {
+    "id": "CLN020",
+    "name": "Vacuum Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN020",
+    "tags": []
+  },
+  {
+    "id": "CLN021",
+    "name": "Vacuum Bags",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN021",
+    "tags": []
+  },
+  {
+    "id": "CLN022",
+    "name": "Steam Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN022",
+    "tags": []
+  },
+  {
+    "id": "CLN023",
+    "name": "Trash Bags",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN023",
+    "tags": []
+  },
+  {
+    "id": "CLN024",
+    "name": "Garbage Bins",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN024",
+    "tags": []
+  },
+  {
+    "id": "CLN025",
+    "name": "Recycling Bins",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN025",
+    "tags": []
+  },
+  {
+    "id": "CLN026",
+    "name": "Air Fresheners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN026",
+    "tags": []
+  },
+  {
+    "id": "CLN027",
+    "name": "Deodorizers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN027",
+    "tags": []
+  },
+  {
+    "id": "CLN028",
+    "name": "Drain Unblockers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN028",
+    "tags": []
+  },
+  {
+    "id": "CLN029",
+    "name": "Toilet Brushes",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN029",
+    "tags": []
+  },
+  {
+    "id": "CLN030",
+    "name": "Rubber Gloves",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN030",
+    "tags": []
+  },
+  {
+    "id": "CLN031",
+    "name": "Window Squeegees",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN031",
+    "tags": []
+  },
+  {
+    "id": "CLN032",
+    "name": "Dusters",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN032",
+    "tags": []
+  },
+  {
+    "id": "CLN033",
+    "name": "Carpet Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN033",
+    "tags": []
+  },
+  {
+    "id": "CLN034",
+    "name": "Leather Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN034",
+    "tags": []
+  },
+  {
+    "id": "CLN035",
+    "name": "Wood Polish",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN035",
+    "tags": []
+  },
+  {
+    "id": "CLN036",
+    "name": "Metal Polish",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN036",
+    "tags": []
+  },
+  {
+    "id": "CLN037",
+    "name": "Grout Cleaners",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN037",
+    "tags": []
+  },
+  {
+    "id": "CLN038",
+    "name": "Pressure Washers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN038",
+    "tags": []
+  },
+  {
+    "id": "CLN039",
+    "name": "Cleaning Buckets",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN039",
+    "tags": []
+  },
+  {
+    "id": "CLN040",
+    "name": "Lint Rollers",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN040",
+    "tags": []
+  },
+  {
+    "id": "CLN041",
+    "name": "Clothes Pegs",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN041",
+    "tags": []
+  },
+  {
+    "id": "CLN042",
+    "name": "Drying Racks",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN042",
+    "tags": []
+  },
+  {
+    "id": "CLN043",
+    "name": "Ironing Boards",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN043",
+    "tags": []
+  },
+  {
+    "id": "CLN044",
+    "name": "Ironing Sprays",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN044",
+    "tags": []
+  },
+  {
+    "id": "CLN045",
+    "name": "Paper Towels",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN045",
+    "tags": []
+  },
+  {
+    "id": "CLN046",
+    "name": "Tissues",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN046",
+    "tags": []
+  },
+  {
+    "id": "CLN047",
+    "name": "Facial Tissues",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN047",
+    "tags": []
+  },
+  {
+    "id": "CLN048",
+    "name": "Floor Wipes",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN048",
+    "tags": []
+  },
+  {
+    "id": "CLN049",
+    "name": "Refill Bottles",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN049",
+    "tags": []
+  },
+  {
+    "id": "CLN050",
+    "name": "Cleaning Caddies",
+    "group": "cleaning supplies",
+    "icon": "icon-CLN050",
+    "tags": []
+  },
+  {
+    "id": "OFF001",
+    "name": "Office Paper",
+    "group": "office supplies",
+    "icon": "icon-OFF001",
+    "tags": []
+  },
+  {
+    "id": "OFF002",
+    "name": "Printer Toner",
+    "group": "office supplies",
+    "icon": "icon-OFF002",
+    "tags": []
+  },
+  {
+    "id": "OFF003",
+    "name": "Printer Ink",
+    "group": "office supplies",
+    "icon": "icon-OFF003",
+    "tags": []
+  },
+  {
+    "id": "OFF004",
+    "name": "Copy Paper",
+    "group": "office supplies",
+    "icon": "icon-OFF004",
+    "tags": []
+  },
+  {
+    "id": "OFF005",
+    "name": "Letter Envelopes",
+    "group": "office supplies",
+    "icon": "icon-OFF005",
+    "tags": []
+  },
+  {
+    "id": "OFF006",
+    "name": "Mailing Envelopes",
+    "group": "office supplies",
+    "icon": "icon-OFF006",
+    "tags": []
+  },
+  {
+    "id": "OFF007",
+    "name": "Shipping Labels",
+    "group": "office supplies",
+    "icon": "icon-OFF007",
+    "tags": []
+  },
+  {
+    "id": "OFF008",
+    "name": "Shipping Boxes",
+    "group": "office supplies",
+    "icon": "icon-OFF008",
+    "tags": []
+  },
+  {
+    "id": "OFF009",
+    "name": "File Cabinets",
+    "group": "office supplies",
+    "icon": "icon-OFF009",
+    "tags": []
+  },
+  {
+    "id": "OFF010",
+    "name": "Desk Organizers",
+    "group": "office supplies",
+    "icon": "icon-OFF010",
+    "tags": []
+  },
+  {
+    "id": "OFF011",
+    "name": "Document Trays",
+    "group": "office supplies",
+    "icon": "icon-OFF011",
+    "tags": []
+  },
+  {
+    "id": "OFF012",
+    "name": "Desktop Calculators",
+    "group": "office supplies",
+    "icon": "icon-OFF012",
+    "tags": []
+  },
+  {
+    "id": "OFF013",
+    "name": "Office Chairs",
+    "group": "office supplies",
+    "icon": "icon-OFF013",
+    "tags": []
+  },
+  {
+    "id": "OFF014",
+    "name": "Computer Desks",
+    "group": "office supplies",
+    "icon": "icon-OFF014",
+    "tags": []
+  },
+  {
+    "id": "OFF015",
+    "name": "Desk Lamps",
+    "group": "office supplies",
+    "icon": "icon-OFF015",
+    "tags": []
+  },
+  {
+    "id": "OFF016",
+    "name": "Whiteboards",
+    "group": "office supplies",
+    "icon": "icon-OFF016",
+    "tags": []
+  },
+  {
+    "id": "OFF017",
+    "name": "Whiteboard Erasers",
+    "group": "office supplies",
+    "icon": "icon-OFF017",
+    "tags": []
+  },
+  {
+    "id": "OFF018",
+    "name": "Flip Charts",
+    "group": "office supplies",
+    "icon": "icon-OFF018",
+    "tags": []
+  },
+  {
+    "id": "OFF019",
+    "name": "Presentation Pointers",
+    "group": "office supplies",
+    "icon": "icon-OFF019",
+    "tags": []
+  },
+  {
+    "id": "OFF020",
+    "name": "Paper Shredders",
+    "group": "office supplies",
+    "icon": "icon-OFF020",
+    "tags": []
+  },
+  {
+    "id": "OFF021",
+    "name": "Binding Machines",
+    "group": "office supplies",
+    "icon": "icon-OFF021",
+    "tags": []
+  },
+  {
+    "id": "OFF022",
+    "name": "Laminators",
+    "group": "office supplies",
+    "icon": "icon-OFF022",
+    "tags": []
+  },
+  {
+    "id": "OFF023",
+    "name": "ID Card Holders",
+    "group": "office supplies",
+    "icon": "icon-OFF023",
+    "tags": []
+  },
+  {
+    "id": "OFF024",
+    "name": "Name Badges",
+    "group": "office supplies",
+    "icon": "icon-OFF024",
+    "tags": []
+  },
+  {
+    "id": "OFF025",
+    "name": "Visitor Books",
+    "group": "office supplies",
+    "icon": "icon-OFF025",
+    "tags": []
+  },
+  {
+    "id": "OFF026",
+    "name": "Attendance Registers",
+    "group": "office supplies",
+    "icon": "icon-OFF026",
+    "tags": []
+  },
+  {
+    "id": "OFF027",
+    "name": "Receipt Books",
+    "group": "office supplies",
+    "icon": "icon-OFF027",
+    "tags": []
+  },
+  {
+    "id": "OFF028",
+    "name": "Invoice Books",
+    "group": "office supplies",
+    "icon": "icon-OFF028",
+    "tags": []
+  },
+  {
+    "id": "OFF029",
+    "name": "Stamp Pads",
+    "group": "office supplies",
+    "icon": "icon-OFF029",
+    "tags": []
+  },
+  {
+    "id": "OFF030",
+    "name": "Date Stamps",
+    "group": "office supplies",
+    "icon": "icon-OFF030",
+    "tags": []
+  },
+  {
+    "id": "OFF031",
+    "name": "Label Makers",
+    "group": "office supplies",
+    "icon": "icon-OFF031",
+    "tags": []
+  },
+  {
+    "id": "OFF032",
+    "name": "Label Tapes",
+    "group": "office supplies",
+    "icon": "icon-OFF032",
+    "tags": []
+  },
+  {
+    "id": "OFF033",
+    "name": "Barcode Scanners",
+    "group": "office supplies",
+    "icon": "icon-OFF033",
+    "tags": []
+  },
+  {
+    "id": "OFF034",
+    "name": "POS Paper Rolls",
+    "group": "office supplies",
+    "icon": "icon-OFF034",
+    "tags": []
+  },
+  {
+    "id": "OFF035",
+    "name": "Cash Drawers",
+    "group": "office supplies",
+    "icon": "icon-OFF035",
+    "tags": []
+  },
+  {
+    "id": "OFF036",
+    "name": "Desk Calendars",
+    "group": "office supplies",
+    "icon": "icon-OFF036",
+    "tags": []
+  },
+  {
+    "id": "OFF037",
+    "name": "Wall Planners",
+    "group": "office supplies",
+    "icon": "icon-OFF037",
+    "tags": []
+  },
+  {
+    "id": "OFF038",
+    "name": "Conference Folders",
+    "group": "office supplies",
+    "icon": "icon-OFF038",
+    "tags": []
+  },
+  {
+    "id": "OFF039",
+    "name": "Presentation Folders",
+    "group": "office supplies",
+    "icon": "icon-OFF039",
+    "tags": []
+  },
+  {
+    "id": "OFF040",
+    "name": "Report Covers",
+    "group": "office supplies",
+    "icon": "icon-OFF040",
+    "tags": []
+  },
+  {
+    "id": "OFF041",
+    "name": "Document Wallets",
+    "group": "office supplies",
+    "icon": "icon-OFF041",
+    "tags": []
+  },
+  {
+    "id": "OFF042",
+    "name": "Paper Cutters",
+    "group": "office supplies",
+    "icon": "icon-OFF042",
+    "tags": []
+  },
+  {
+    "id": "OFF043",
+    "name": "Letter Openers",
+    "group": "office supplies",
+    "icon": "icon-OFF043",
+    "tags": []
+  },
+  {
+    "id": "OFF044",
+    "name": "Push Pins",
+    "group": "office supplies",
+    "icon": "icon-OFF044",
+    "tags": []
+  },
+  {
+    "id": "OFF045",
+    "name": "Thumb Tacks",
+    "group": "office supplies",
+    "icon": "icon-OFF045",
+    "tags": []
+  },
+  {
+    "id": "OFF046",
+    "name": "Clipboard Folders",
+    "group": "office supplies",
+    "icon": "icon-OFF046",
+    "tags": []
+  },
+  {
+    "id": "OFF047",
+    "name": "Arch Files",
+    "group": "office supplies",
+    "icon": "icon-OFF047",
+    "tags": []
+  },
+  {
+    "id": "OFF048",
+    "name": "Lever Arch Files",
+    "group": "office supplies",
+    "icon": "icon-OFF048",
+    "tags": []
+  },
+  {
+    "id": "OFF049",
+    "name": "Desk Mats",
+    "group": "office supplies",
+    "icon": "icon-OFF049",
+    "tags": []
+  },
+  {
+    "id": "OFF050",
+    "name": "Office Safes",
+    "group": "office supplies",
+    "icon": "icon-OFF050",
+    "tags": []
+  },
+  {
+    "id": "JWL001",
+    "name": "Gold Necklaces",
+    "group": "jewellery",
+    "icon": "icon-JWL001",
+    "tags": []
+  },
+  {
+    "id": "JWL002",
+    "name": "Silver Necklaces",
+    "group": "jewellery",
+    "icon": "icon-JWL002",
+    "tags": []
+  },
+  {
+    "id": "JWL003",
+    "name": "Diamond Necklaces",
+    "group": "jewellery",
+    "icon": "icon-JWL003",
+    "tags": []
+  },
+  {
+    "id": "JWL004",
+    "name": "Earrings",
+    "group": "jewellery",
+    "icon": "icon-JWL004",
+    "tags": []
+  },
+  {
+    "id": "JWL005",
+    "name": "Stud Earrings",
+    "group": "jewellery",
+    "icon": "icon-JWL005",
+    "tags": []
+  },
+  {
+    "id": "JWL006",
+    "name": "Hoop Earrings",
+    "group": "jewellery",
+    "icon": "icon-JWL006",
+    "tags": []
+  },
+  {
+    "id": "JWL007",
+    "name": "Gold Bangles",
+    "group": "jewellery",
+    "icon": "icon-JWL007",
+    "tags": []
+  },
+  {
+    "id": "JWL008",
+    "name": "Silver Bangles",
+    "group": "jewellery",
+    "icon": "icon-JWL008",
+    "tags": []
+  },
+  {
+    "id": "JWL009",
+    "name": "Bracelets",
+    "group": "jewellery",
+    "icon": "icon-JWL009",
+    "tags": []
+  },
+  {
+    "id": "JWL010",
+    "name": "Charm Bracelets",
+    "group": "jewellery",
+    "icon": "icon-JWL010",
+    "tags": []
+  },
+  {
+    "id": "JWL011",
+    "name": "Rings",
+    "group": "jewellery",
+    "icon": "icon-JWL011",
+    "tags": []
+  },
+  {
+    "id": "JWL012",
+    "name": "Wedding Rings",
+    "group": "jewellery",
+    "icon": "icon-JWL012",
+    "tags": []
+  },
+  {
+    "id": "JWL013",
+    "name": "Engagement Rings",
+    "group": "jewellery",
+    "icon": "icon-JWL013",
+    "tags": []
+  },
+  {
+    "id": "JWL014",
+    "name": "Anklets",
+    "group": "jewellery",
+    "icon": "icon-JWL014",
+    "tags": []
+  },
+  {
+    "id": "JWL015",
+    "name": "Pendants",
+    "group": "jewellery",
+    "icon": "icon-JWL015",
+    "tags": []
+  },
+  {
+    "id": "JWL016",
+    "name": "Chains",
+    "group": "jewellery",
+    "icon": "icon-JWL016",
+    "tags": []
+  },
+  {
+    "id": "JWL017",
+    "name": "Cufflinks",
+    "group": "jewellery",
+    "icon": "icon-JWL017",
+    "tags": []
+  },
+  {
+    "id": "JWL018",
+    "name": "Brooches",
+    "group": "jewellery",
+    "icon": "icon-JWL018",
+    "tags": []
+  },
+  {
+    "id": "JWL019",
+    "name": "Nose Pins",
+    "group": "jewellery",
+    "icon": "icon-JWL019",
+    "tags": []
+  },
+  {
+    "id": "JWL020",
+    "name": "Nose Rings",
+    "group": "jewellery",
+    "icon": "icon-JWL020",
+    "tags": []
+  },
+  {
+    "id": "JWL021",
+    "name": "Mangalsutras",
+    "group": "jewellery",
+    "icon": "icon-JWL021",
+    "tags": []
+  },
+  {
+    "id": "JWL022",
+    "name": "Maang Tikkas",
+    "group": "jewellery",
+    "icon": "icon-JWL022",
+    "tags": []
+  },
+  {
+    "id": "JWL023",
+    "name": "Jewellery Sets",
+    "group": "jewellery",
+    "icon": "icon-JWL023",
+    "tags": []
+  },
+  {
+    "id": "JWL024",
+    "name": "Imitation Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL024",
+    "tags": []
+  },
+  {
+    "id": "JWL025",
+    "name": "Pearl Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL025",
+    "tags": []
+  },
+  {
+    "id": "JWL026",
+    "name": "Gemstone Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL026",
+    "tags": []
+  },
+  {
+    "id": "JWL027",
+    "name": "Gold Coins",
+    "group": "jewellery",
+    "icon": "icon-JWL027",
+    "tags": []
+  },
+  {
+    "id": "JWL028",
+    "name": "Silver Coins",
+    "group": "jewellery",
+    "icon": "icon-JWL028",
+    "tags": []
+  },
+  {
+    "id": "JWL029",
+    "name": "Jewellery Boxes",
+    "group": "jewellery",
+    "icon": "icon-JWL029",
+    "tags": []
+  },
+  {
+    "id": "JWL030",
+    "name": "Watch Straps",
+    "group": "jewellery",
+    "icon": "icon-JWL030",
+    "tags": []
+  },
+  {
+    "id": "JWL031",
+    "name": "Men Chains",
+    "group": "jewellery",
+    "icon": "icon-JWL031",
+    "tags": []
+  },
+  {
+    "id": "JWL032",
+    "name": "Beaded Necklaces",
+    "group": "jewellery",
+    "icon": "icon-JWL032",
+    "tags": []
+  },
+  {
+    "id": "JWL033",
+    "name": "Hair Accessories",
+    "group": "jewellery",
+    "icon": "icon-JWL033",
+    "tags": []
+  },
+  {
+    "id": "JWL034",
+    "name": "Toe Rings",
+    "group": "jewellery",
+    "icon": "icon-JWL034",
+    "tags": []
+  },
+  {
+    "id": "JWL035",
+    "name": "Wedding Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL035",
+    "tags": []
+  },
+  {
+    "id": "JWL036",
+    "name": "Temple Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL036",
+    "tags": []
+  },
+  {
+    "id": "JWL037",
+    "name": "Antique Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL037",
+    "tags": []
+  },
+  {
+    "id": "JWL038",
+    "name": "Kids Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL038",
+    "tags": []
+  },
+  {
+    "id": "JWL039",
+    "name": "Jewellery Cleaners",
+    "group": "jewellery",
+    "icon": "icon-JWL039",
+    "tags": []
+  },
+  {
+    "id": "JWL040",
+    "name": "Watch Batteries",
+    "group": "jewellery",
+    "icon": "icon-JWL040",
+    "tags": []
+  },
+  {
+    "id": "JWL041",
+    "name": "Smart Watches",
+    "group": "jewellery",
+    "icon": "icon-JWL041",
+    "tags": []
+  },
+  {
+    "id": "JWL042",
+    "name": "Analog Watches",
+    "group": "jewellery",
+    "icon": "icon-JWL042",
+    "tags": []
+  },
+  {
+    "id": "JWL043",
+    "name": "Digital Watches",
+    "group": "jewellery",
+    "icon": "icon-JWL043",
+    "tags": []
+  },
+  {
+    "id": "JWL044",
+    "name": "Wall Watches",
+    "group": "jewellery",
+    "icon": "icon-JWL044",
+    "tags": []
+  },
+  {
+    "id": "JWL045",
+    "name": "Clock Batteries",
+    "group": "jewellery",
+    "icon": "icon-JWL045",
+    "tags": []
+  },
+  {
+    "id": "JWL046",
+    "name": "Jewellery Pouches",
+    "group": "jewellery",
+    "icon": "icon-JWL046",
+    "tags": []
+  },
+  {
+    "id": "JWL047",
+    "name": "Jewellery Stands",
+    "group": "jewellery",
+    "icon": "icon-JWL047",
+    "tags": []
+  },
+  {
+    "id": "JWL048",
+    "name": "Gift Boxes",
+    "group": "jewellery",
+    "icon": "icon-JWL048",
+    "tags": []
+  },
+  {
+    "id": "JWL049",
+    "name": "Body Piercing Jewellery",
+    "group": "jewellery",
+    "icon": "icon-JWL049",
+    "tags": []
+  },
+  {
+    "id": "JWL050",
+    "name": "Precious Stones",
+    "group": "jewellery",
+    "icon": "icon-JWL050",
+    "tags": []
+  },
+  {
+    "id": "JWL051",
+    "name": "Jewellery Repair",
+    "group": "jewellery",
+    "icon": "icon-JWL051",
+    "tags": []
+  },
+  {
+    "id": "FOD001",
+    "name": "Tea",
+    "group": "food and cafe",
+    "icon": "icon-FOD001",
+    "tags": []
+  },
+  {
+    "id": "FOD002",
+    "name": "Coffee",
+    "group": "food and cafe",
+    "icon": "icon-FOD002",
+    "tags": []
+  },
+  {
+    "id": "FOD003",
+    "name": "Fresh Juices",
+    "group": "food and cafe",
+    "icon": "icon-FOD003",
+    "tags": []
+  },
+  {
+    "id": "FOD004",
+    "name": "Milkshakes",
+    "group": "food and cafe",
+    "icon": "icon-FOD004",
+    "tags": []
+  },
+  {
+    "id": "FOD005",
+    "name": "Smoothies",
+    "group": "food and cafe",
+    "icon": "icon-FOD005",
+    "tags": []
+  },
+  {
+    "id": "FOD006",
+    "name": "Breakfast Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD006",
+    "tags": []
+  },
+  {
+    "id": "FOD007",
+    "name": "Sandwiches",
+    "group": "food and cafe",
+    "icon": "icon-FOD007",
+    "tags": []
+  },
+  {
+    "id": "FOD008",
+    "name": "Burgers",
+    "group": "food and cafe",
+    "icon": "icon-FOD008",
+    "tags": []
+  },
+  {
+    "id": "FOD009",
+    "name": "Pizza",
+    "group": "food and cafe",
+    "icon": "icon-FOD009",
+    "tags": []
+  },
+  {
+    "id": "FOD010",
+    "name": "Pasta",
+    "group": "food and cafe",
+    "icon": "icon-FOD010",
+    "tags": []
+  },
+  {
+    "id": "FOD011",
+    "name": "Indian Thalis",
+    "group": "food and cafe",
+    "icon": "icon-FOD011",
+    "tags": []
+  },
+  {
+    "id": "FOD012",
+    "name": "South Indian Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD012",
+    "tags": []
+  },
+  {
+    "id": "FOD013",
+    "name": "North Indian Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD013",
+    "tags": []
+  },
+  {
+    "id": "FOD014",
+    "name": "Chinese Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD014",
+    "tags": []
+  },
+  {
+    "id": "FOD015",
+    "name": "Street Food",
+    "group": "food and cafe",
+    "icon": "icon-FOD015",
+    "tags": []
+  },
+  {
+    "id": "FOD016",
+    "name": "Chaat",
+    "group": "food and cafe",
+    "icon": "icon-FOD016",
+    "tags": []
+  },
+  {
+    "id": "FOD017",
+    "name": "Sweets",
+    "group": "food and cafe",
+    "icon": "icon-FOD017",
+    "tags": []
+  },
+  {
+    "id": "FOD018",
+    "name": "Cakes",
+    "group": "food and cafe",
+    "icon": "icon-FOD018",
+    "tags": []
+  },
+  {
+    "id": "FOD019",
+    "name": "Pastries",
+    "group": "food and cafe",
+    "icon": "icon-FOD019",
+    "tags": []
+  },
+  {
+    "id": "FOD020",
+    "name": "Breads",
+    "group": "food and cafe",
+    "icon": "icon-FOD020",
+    "tags": []
+  },
+  {
+    "id": "FOD021",
+    "name": "Biscuits",
+    "group": "food and cafe",
+    "icon": "icon-FOD021",
+    "tags": []
+  },
+  {
+    "id": "FOD022",
+    "name": "Ice Cream",
+    "group": "food and cafe",
+    "icon": "icon-FOD022",
+    "tags": []
+  },
+  {
+    "id": "FOD023",
+    "name": "Frozen Desserts",
+    "group": "food and cafe",
+    "icon": "icon-FOD023",
+    "tags": []
+  },
+  {
+    "id": "FOD024",
+    "name": "Snacks",
+    "group": "food and cafe",
+    "icon": "icon-FOD024",
+    "tags": []
+  },
+  {
+    "id": "FOD025",
+    "name": "Salads",
+    "group": "food and cafe",
+    "icon": "icon-FOD025",
+    "tags": []
+  },
+  {
+    "id": "FOD026",
+    "name": "Wraps",
+    "group": "food and cafe",
+    "icon": "icon-FOD026",
+    "tags": []
+  },
+  {
+    "id": "FOD027",
+    "name": "Rolls",
+    "group": "food and cafe",
+    "icon": "icon-FOD027",
+    "tags": []
+  },
+  {
+    "id": "FOD028",
+    "name": "Momos",
+    "group": "food and cafe",
+    "icon": "icon-FOD028",
+    "tags": []
+  },
+  {
+    "id": "FOD029",
+    "name": "Noodles",
+    "group": "food and cafe",
+    "icon": "icon-FOD029",
+    "tags": []
+  },
+  {
+    "id": "FOD030",
+    "name": "Biryani",
+    "group": "food and cafe",
+    "icon": "icon-FOD030",
+    "tags": []
+  },
+  {
+    "id": "FOD031",
+    "name": "Grilled Foods",
+    "group": "food and cafe",
+    "icon": "icon-FOD031",
+    "tags": []
+  },
+  {
+    "id": "FOD032",
+    "name": "Seafood",
+    "group": "food and cafe",
+    "icon": "icon-FOD032",
+    "tags": []
+  },
+  {
+    "id": "FOD033",
+    "name": "Vegetarian Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD033",
+    "tags": []
+  },
+  {
+    "id": "FOD034",
+    "name": "Vegan Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD034",
+    "tags": []
+  },
+  {
+    "id": "FOD035",
+    "name": "Gluten Free Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD035",
+    "tags": []
+  },
+  {
+    "id": "FOD036",
+    "name": "Kids Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD036",
+    "tags": []
+  },
+  {
+    "id": "FOD037",
+    "name": "Meal Combos",
+    "group": "food and cafe",
+    "icon": "icon-FOD037",
+    "tags": []
+  },
+  {
+    "id": "FOD038",
+    "name": "Packaged Snacks",
+    "group": "food and cafe",
+    "icon": "icon-FOD038",
+    "tags": []
+  },
+  {
+    "id": "FOD039",
+    "name": "Spice Mixes",
+    "group": "food and cafe",
+    "icon": "icon-FOD039",
+    "tags": []
+  },
+  {
+    "id": "FOD040",
+    "name": "Ready To Eat Meals",
+    "group": "food and cafe",
+    "icon": "icon-FOD040",
+    "tags": []
+  },
+  {
+    "id": "FOD041",
+    "name": "Party Platters",
+    "group": "food and cafe",
+    "icon": "icon-FOD041",
+    "tags": []
+  },
+  {
+    "id": "FOD042",
+    "name": "Beverages",
+    "group": "food and cafe",
+    "icon": "icon-FOD042",
+    "tags": []
+  },
+  {
+    "id": "FOD043",
+    "name": "Energy Drinks",
+    "group": "food and cafe",
+    "icon": "icon-FOD043",
+    "tags": []
+  },
+  {
+    "id": "FOD044",
+    "name": "Bottled Water",
+    "group": "food and cafe",
+    "icon": "icon-FOD044",
+    "tags": []
+  },
+  {
+    "id": "FOD045",
+    "name": "Dessert Sauces",
+    "group": "food and cafe",
+    "icon": "icon-FOD045",
+    "tags": []
+  },
+  {
+    "id": "FOD046",
+    "name": "Baking Supplies",
+    "group": "food and cafe",
+    "icon": "icon-FOD046",
+    "tags": []
+  },
+  {
+    "id": "FOD047",
+    "name": "Catering Services",
+    "group": "food and cafe",
+    "icon": "icon-FOD047",
+    "tags": []
+  },
+  {
+    "id": "FOD048",
+    "name": "Takeaway Containers",
+    "group": "food and cafe",
+    "icon": "icon-FOD048",
+    "tags": []
+  },
+  {
+    "id": "FOD049",
+    "name": "Coffee Beans",
+    "group": "food and cafe",
+    "icon": "icon-FOD049",
+    "tags": []
+  },
+  {
+    "id": "FOD050",
+    "name": "Tea Leaves",
+    "group": "food and cafe",
+    "icon": "icon-FOD050",
+    "tags": []
+  },
+  {
+    "id": "CRF001",
+    "name": "Acrylic Paints",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF001",
+    "tags": []
+  },
+  {
+    "id": "CRF002",
+    "name": "Oil Paints",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF002",
+    "tags": []
+  },
+  {
+    "id": "CRF003",
+    "name": "Watercolor Paints",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF003",
+    "tags": []
+  },
+  {
+    "id": "CRF004",
+    "name": "Paint Brushes",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF004",
+    "tags": []
+  },
+  {
+    "id": "CRF005",
+    "name": "Canvas Boards",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF005",
+    "tags": []
+  },
+  {
+    "id": "CRF006",
+    "name": "Drawing Pencils",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF006",
+    "tags": []
+  },
+  {
+    "id": "CRF007",
+    "name": "Pastels",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF007",
+    "tags": []
+  },
+  {
+    "id": "CRF008",
+    "name": "Charcoal Sticks",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF008",
+    "tags": []
+  },
+  {
+    "id": "CRF009",
+    "name": "Sketch Pads",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF009",
+    "tags": []
+  },
+  {
+    "id": "CRF010",
+    "name": "Art Easels",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF010",
+    "tags": []
+  },
+  {
+    "id": "CRF011",
+    "name": "Clay",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF011",
+    "tags": []
+  },
+  {
+    "id": "CRF012",
+    "name": "Pottery Tools",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF012",
+    "tags": []
+  },
+  {
+    "id": "CRF013",
+    "name": "Knitting Yarn",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF013",
+    "tags": []
+  },
+  {
+    "id": "CRF014",
+    "name": "Crochet Hooks",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF014",
+    "tags": []
+  },
+  {
+    "id": "CRF015",
+    "name": "Knitting Needles",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF015",
+    "tags": []
+  },
+  {
+    "id": "CRF016",
+    "name": "Embroidery Floss",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF016",
+    "tags": []
+  },
+  {
+    "id": "CRF017",
+    "name": "Embroidery Hoops",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF017",
+    "tags": []
+  },
+  {
+    "id": "CRF018",
+    "name": "Sewing Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF018",
+    "tags": []
+  },
+  {
+    "id": "CRF019",
+    "name": "Fabric Paints",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF019",
+    "tags": []
+  },
+  {
+    "id": "CRF020",
+    "name": "Beading Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF020",
+    "tags": []
+  },
+  {
+    "id": "CRF021",
+    "name": "Beads",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF021",
+    "tags": []
+  },
+  {
+    "id": "CRF022",
+    "name": "Jewellery Making Tools",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF022",
+    "tags": []
+  },
+  {
+    "id": "CRF023",
+    "name": "Origami Paper",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF023",
+    "tags": []
+  },
+  {
+    "id": "CRF024",
+    "name": "Calligraphy Sets",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF024",
+    "tags": []
+  },
+  {
+    "id": "CRF025",
+    "name": "Model Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF025",
+    "tags": []
+  },
+  {
+    "id": "CRF026",
+    "name": "Building Blocks",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF026",
+    "tags": []
+  },
+  {
+    "id": "CRF027",
+    "name": "Miniature Figures",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF027",
+    "tags": []
+  },
+  {
+    "id": "CRF028",
+    "name": "Wood Carving Tools",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF028",
+    "tags": []
+  },
+  {
+    "id": "CRF029",
+    "name": "Leather Craft Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF029",
+    "tags": []
+  },
+  {
+    "id": "CRF030",
+    "name": "Soap Making Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF030",
+    "tags": []
+  },
+  {
+    "id": "CRF031",
+    "name": "Candle Making Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF031",
+    "tags": []
+  },
+  {
+    "id": "CRF032",
+    "name": "Resin Art Supplies",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF032",
+    "tags": []
+  },
+  {
+    "id": "CRF033",
+    "name": "Stamp Carving Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF033",
+    "tags": []
+  },
+  {
+    "id": "CRF034",
+    "name": "Screen Printing Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF034",
+    "tags": []
+  },
+  {
+    "id": "CRF035",
+    "name": "Quilting Fabrics",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF035",
+    "tags": []
+  },
+  {
+    "id": "CRF036",
+    "name": "Patchwork Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF036",
+    "tags": []
+  },
+  {
+    "id": "CRF037",
+    "name": "Needlepoint Canvases",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF037",
+    "tags": []
+  },
+  {
+    "id": "CRF038",
+    "name": "Cross Stitch Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF038",
+    "tags": []
+  },
+  {
+    "id": "CRF039",
+    "name": "Macrame Cord",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF039",
+    "tags": []
+  },
+  {
+    "id": "CRF040",
+    "name": "Weaving Looms",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF040",
+    "tags": []
+  },
+  {
+    "id": "CRF041",
+    "name": "Paper Craft Kits",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF041",
+    "tags": []
+  },
+  {
+    "id": "CRF042",
+    "name": "Scissors",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF042",
+    "tags": []
+  },
+  {
+    "id": "CRF043",
+    "name": "Craft Glue",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF043",
+    "tags": []
+  },
+  {
+    "id": "CRF044",
+    "name": "Glitter",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF044",
+    "tags": []
+  },
+  {
+    "id": "CRF045",
+    "name": "Stencils",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF045",
+    "tags": []
+  },
+  {
+    "id": "CRF046",
+    "name": "Decorative Tape",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF046",
+    "tags": []
+  },
+  {
+    "id": "CRF047",
+    "name": "Die Cutting Machines",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF047",
+    "tags": []
+  },
+  {
+    "id": "CRF048",
+    "name": "Paper Punches",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF048",
+    "tags": []
+  },
+  {
+    "id": "CRF049",
+    "name": "Air Dry Clay",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF049",
+    "tags": []
+  },
+  {
+    "id": "CRF050",
+    "name": "Sculpting Tools",
+    "group": "crafts and hobbies",
+    "icon": "icon-CRF050",
+    "tags": []
+  },
+  {
+    "id": "MUS001",
+    "name": "Acoustic Guitars",
+    "group": "musical instruments",
+    "icon": "icon-MUS001",
+    "tags": []
+  },
+  {
+    "id": "MUS002",
+    "name": "Electric Guitars",
+    "group": "musical instruments",
+    "icon": "icon-MUS002",
+    "tags": []
+  },
+  {
+    "id": "MUS003",
+    "name": "Bass Guitars",
+    "group": "musical instruments",
+    "icon": "icon-MUS003",
+    "tags": []
+  },
+  {
+    "id": "MUS004",
+    "name": "Classical Guitars",
+    "group": "musical instruments",
+    "icon": "icon-MUS004",
+    "tags": []
+  },
+  {
+    "id": "MUS005",
+    "name": "Ukuleles",
+    "group": "musical instruments",
+    "icon": "icon-MUS005",
+    "tags": []
+  },
+  {
+    "id": "MUS006",
+    "name": "Violins",
+    "group": "musical instruments",
+    "icon": "icon-MUS006",
+    "tags": []
+  },
+  {
+    "id": "MUS007",
+    "name": "Violas",
+    "group": "musical instruments",
+    "icon": "icon-MUS007",
+    "tags": []
+  },
+  {
+    "id": "MUS008",
+    "name": "Cellos",
+    "group": "musical instruments",
+    "icon": "icon-MUS008",
+    "tags": []
+  },
+  {
+    "id": "MUS009",
+    "name": "Keyboards",
+    "group": "musical instruments",
+    "icon": "icon-MUS009",
+    "tags": []
+  },
+  {
+    "id": "MUS010",
+    "name": "Digital Pianos",
+    "group": "musical instruments",
+    "icon": "icon-MUS010",
+    "tags": []
+  },
+  {
+    "id": "MUS011",
+    "name": "Acoustic Pianos",
+    "group": "musical instruments",
+    "icon": "icon-MUS011",
+    "tags": []
+  },
+  {
+    "id": "MUS012",
+    "name": "Drum Kits",
+    "group": "musical instruments",
+    "icon": "icon-MUS012",
+    "tags": []
+  },
+  {
+    "id": "MUS013",
+    "name": "Electronic Drums",
+    "group": "musical instruments",
+    "icon": "icon-MUS013",
+    "tags": []
+  },
+  {
+    "id": "MUS014",
+    "name": "Snare Drums",
+    "group": "musical instruments",
+    "icon": "icon-MUS014",
+    "tags": []
+  },
+  {
+    "id": "MUS015",
+    "name": "Cymbals",
+    "group": "musical instruments",
+    "icon": "icon-MUS015",
+    "tags": []
+  },
+  {
+    "id": "MUS016",
+    "name": "Flutes",
+    "group": "musical instruments",
+    "icon": "icon-MUS016",
+    "tags": []
+  },
+  {
+    "id": "MUS017",
+    "name": "Clarinet",
+    "group": "musical instruments",
+    "icon": "icon-MUS017",
+    "tags": []
+  },
+  {
+    "id": "MUS018",
+    "name": "Saxophones",
+    "group": "musical instruments",
+    "icon": "icon-MUS018",
+    "tags": []
+  },
+  {
+    "id": "MUS019",
+    "name": "Trumpets",
+    "group": "musical instruments",
+    "icon": "icon-MUS019",
+    "tags": []
+  },
+  {
+    "id": "MUS020",
+    "name": "Trombones",
+    "group": "musical instruments",
+    "icon": "icon-MUS020",
+    "tags": []
+  },
+  {
+    "id": "MUS021",
+    "name": "Harmonicas",
+    "group": "musical instruments",
+    "icon": "icon-MUS021",
+    "tags": []
+  },
+  {
+    "id": "MUS022",
+    "name": "Accordions",
+    "group": "musical instruments",
+    "icon": "icon-MUS022",
+    "tags": []
+  },
+  {
+    "id": "MUS023",
+    "name": "Tabla",
+    "group": "musical instruments",
+    "icon": "icon-MUS023",
+    "tags": []
+  },
+  {
+    "id": "MUS024",
+    "name": "Hand Drums",
+    "group": "musical instruments",
+    "icon": "icon-MUS024",
+    "tags": []
+  },
+  {
+    "id": "MUS025",
+    "name": "Dholaks",
+    "group": "musical instruments",
+    "icon": "icon-MUS025",
+    "tags": []
+  },
+  {
+    "id": "MUS026",
+    "name": "Sitar",
+    "group": "musical instruments",
+    "icon": "icon-MUS026",
+    "tags": []
+  },
+  {
+    "id": "MUS027",
+    "name": "Tanpura",
+    "group": "musical instruments",
+    "icon": "icon-MUS027",
+    "tags": []
+  },
+  {
+    "id": "MUS028",
+    "name": "Ukulele Strings",
+    "group": "musical instruments",
+    "icon": "icon-MUS028",
+    "tags": []
+  },
+  {
+    "id": "MUS029",
+    "name": "Guitar Strings",
+    "group": "musical instruments",
+    "icon": "icon-MUS029",
+    "tags": []
+  },
+  {
+    "id": "MUS030",
+    "name": "Instrument Cables",
+    "group": "musical instruments",
+    "icon": "icon-MUS030",
+    "tags": []
+  },
+  {
+    "id": "MUS031",
+    "name": "Guitar Picks",
+    "group": "musical instruments",
+    "icon": "icon-MUS031",
+    "tags": []
+  },
+  {
+    "id": "MUS032",
+    "name": "Music Stands",
+    "group": "musical instruments",
+    "icon": "icon-MUS032",
+    "tags": []
+  },
+  {
+    "id": "MUS033",
+    "name": "Keyboard Stands",
+    "group": "musical instruments",
+    "icon": "icon-MUS033",
+    "tags": []
+  },
+  {
+    "id": "MUS034",
+    "name": "Microphones",
+    "group": "musical instruments",
+    "icon": "icon-MUS034",
+    "tags": []
+  },
+  {
+    "id": "MUS035",
+    "name": "Studio Monitors",
+    "group": "musical instruments",
+    "icon": "icon-MUS035",
+    "tags": []
+  },
+  {
+    "id": "MUS036",
+    "name": "Audio Interfaces",
+    "group": "musical instruments",
+    "icon": "icon-MUS036",
+    "tags": []
+  },
+  {
+    "id": "MUS037",
+    "name": "Amplifiers",
+    "group": "musical instruments",
+    "icon": "icon-MUS037",
+    "tags": []
+  },
+  {
+    "id": "MUS038",
+    "name": "Guitar Pedals",
+    "group": "musical instruments",
+    "icon": "icon-MUS038",
+    "tags": []
+  },
+  {
+    "id": "MUS039",
+    "name": "Metronomes",
+    "group": "musical instruments",
+    "icon": "icon-MUS039",
+    "tags": []
+  },
+  {
+    "id": "MUS040",
+    "name": "Tuners",
+    "group": "musical instruments",
+    "icon": "icon-MUS040",
+    "tags": []
+  },
+  {
+    "id": "MUS041",
+    "name": "Instrument Cases",
+    "group": "musical instruments",
+    "icon": "icon-MUS041",
+    "tags": []
+  },
+  {
+    "id": "MUS042",
+    "name": "Drumsticks",
+    "group": "musical instruments",
+    "icon": "icon-MUS042",
+    "tags": []
+  },
+  {
+    "id": "MUS043",
+    "name": "Music Books",
+    "group": "musical instruments",
+    "icon": "icon-MUS043",
+    "tags": []
+  },
+  {
+    "id": "MUS044",
+    "name": "Sheet Music",
+    "group": "musical instruments",
+    "icon": "icon-MUS044",
+    "tags": []
+  },
+  {
+    "id": "MUS045",
+    "name": "Capos",
+    "group": "musical instruments",
+    "icon": "icon-MUS045",
+    "tags": []
+  },
+  {
+    "id": "MUS046",
+    "name": "Instrument Straps",
+    "group": "musical instruments",
+    "icon": "icon-MUS046",
+    "tags": []
+  },
+  {
+    "id": "MUS047",
+    "name": "Reeds",
+    "group": "musical instruments",
+    "icon": "icon-MUS047",
+    "tags": []
+  },
+  {
+    "id": "MUS048",
+    "name": "Trumpet Mouthpieces",
+    "group": "musical instruments",
+    "icon": "icon-MUS048",
+    "tags": []
+  },
+  {
+    "id": "MUS049",
+    "name": "Digital Recorders",
+    "group": "musical instruments",
+    "icon": "icon-MUS049",
+    "tags": []
+  },
+  {
+    "id": "MUS050",
+    "name": "Headphones",
+    "group": "musical instruments",
+    "icon": "icon-MUS050",
+    "tags": []
+  },
+  {
+    "id": "PHO001",
+    "name": "Digital Cameras",
+    "group": "photography",
+    "icon": "icon-PHO001",
+    "tags": []
+  },
+  {
+    "id": "PHO002",
+    "name": "Mirrorless Cameras",
+    "group": "photography",
+    "icon": "icon-PHO002",
+    "tags": []
+  },
+  {
+    "id": "PHO003",
+    "name": "DSLR Cameras",
+    "group": "photography",
+    "icon": "icon-PHO003",
+    "tags": []
+  },
+  {
+    "id": "PHO004",
+    "name": "Action Cameras",
+    "group": "photography",
+    "icon": "icon-PHO004",
+    "tags": []
+  },
+  {
+    "id": "PHO005",
+    "name": "Instant Cameras",
+    "group": "photography",
+    "icon": "icon-PHO005",
+    "tags": []
+  },
+  {
+    "id": "PHO006",
+    "name": "Film Cameras",
+    "group": "photography",
+    "icon": "icon-PHO006",
+    "tags": []
+  },
+  {
+    "id": "PHO007",
+    "name": "Camera Lenses",
+    "group": "photography",
+    "icon": "icon-PHO007",
+    "tags": []
+  },
+  {
+    "id": "PHO008",
+    "name": "Portrait Lenses",
+    "group": "photography",
+    "icon": "icon-PHO008",
+    "tags": []
+  },
+  {
+    "id": "PHO009",
+    "name": "Zoom Lenses",
+    "group": "photography",
+    "icon": "icon-PHO009",
+    "tags": []
+  },
+  {
+    "id": "PHO010",
+    "name": "Wide Angle Lenses",
+    "group": "photography",
+    "icon": "icon-PHO010",
+    "tags": []
+  },
+  {
+    "id": "PHO011",
+    "name": "Tripods",
+    "group": "photography",
+    "icon": "icon-PHO011",
+    "tags": []
+  },
+  {
+    "id": "PHO012",
+    "name": "Monopods",
+    "group": "photography",
+    "icon": "icon-PHO012",
+    "tags": []
+  },
+  {
+    "id": "PHO013",
+    "name": "Camera Bags",
+    "group": "photography",
+    "icon": "icon-PHO013",
+    "tags": []
+  },
+  {
+    "id": "PHO014",
+    "name": "Camera Backpacks",
+    "group": "photography",
+    "icon": "icon-PHO014",
+    "tags": []
+  },
+  {
+    "id": "PHO015",
+    "name": "Memory Cards",
+    "group": "photography",
+    "icon": "icon-PHO015",
+    "tags": []
+  },
+  {
+    "id": "PHO016",
+    "name": "Camera Batteries",
+    "group": "photography",
+    "icon": "icon-PHO016",
+    "tags": []
+  },
+  {
+    "id": "PHO017",
+    "name": "Battery Chargers",
+    "group": "photography",
+    "icon": "icon-PHO017",
+    "tags": []
+  },
+  {
+    "id": "PHO018",
+    "name": "Camera Straps",
+    "group": "photography",
+    "icon": "icon-PHO018",
+    "tags": []
+  },
+  {
+    "id": "PHO019",
+    "name": "Flash Units",
+    "group": "photography",
+    "icon": "icon-PHO019",
+    "tags": []
+  },
+  {
+    "id": "PHO020",
+    "name": "Studio Lights",
+    "group": "photography",
+    "icon": "icon-PHO020",
+    "tags": []
+  },
+  {
+    "id": "PHO021",
+    "name": "Softboxes",
+    "group": "photography",
+    "icon": "icon-PHO021",
+    "tags": []
+  },
+  {
+    "id": "PHO022",
+    "name": "Light Stands",
+    "group": "photography",
+    "icon": "icon-PHO022",
+    "tags": []
+  },
+  {
+    "id": "PHO023",
+    "name": "Reflectors",
+    "group": "photography",
+    "icon": "icon-PHO023",
+    "tags": []
+  },
+  {
+    "id": "PHO024",
+    "name": "Backdrop Stands",
+    "group": "photography",
+    "icon": "icon-PHO024",
+    "tags": []
+  },
+  {
+    "id": "PHO025",
+    "name": "Photo Backdrops",
+    "group": "photography",
+    "icon": "icon-PHO025",
+    "tags": []
+  },
+  {
+    "id": "PHO026",
+    "name": "Green Screens",
+    "group": "photography",
+    "icon": "icon-PHO026",
+    "tags": []
+  },
+  {
+    "id": "PHO027",
+    "name": "Light Meters",
+    "group": "photography",
+    "icon": "icon-PHO027",
+    "tags": []
+  },
+  {
+    "id": "PHO028",
+    "name": "Camera Filters",
+    "group": "photography",
+    "icon": "icon-PHO028",
+    "tags": []
+  },
+  {
+    "id": "PHO029",
+    "name": "Lens Adapters",
+    "group": "photography",
+    "icon": "icon-PHO029",
+    "tags": []
+  },
+  {
+    "id": "PHO030",
+    "name": "Lens Hoods",
+    "group": "photography",
+    "icon": "icon-PHO030",
+    "tags": []
+  },
+  {
+    "id": "PHO031",
+    "name": "Lens Cleaning Kits",
+    "group": "photography",
+    "icon": "icon-PHO031",
+    "tags": []
+  },
+  {
+    "id": "PHO032",
+    "name": "Sensor Cleaning Kits",
+    "group": "photography",
+    "icon": "icon-PHO032",
+    "tags": []
+  },
+  {
+    "id": "PHO033",
+    "name": "Photo Printers",
+    "group": "photography",
+    "icon": "icon-PHO033",
+    "tags": []
+  },
+  {
+    "id": "PHO034",
+    "name": "Photo Paper",
+    "group": "photography",
+    "icon": "icon-PHO034",
+    "tags": []
+  },
+  {
+    "id": "PHO035",
+    "name": "Portable Printers",
+    "group": "photography",
+    "icon": "icon-PHO035",
+    "tags": []
+  },
+  {
+    "id": "PHO036",
+    "name": "Video Cameras",
+    "group": "photography",
+    "icon": "icon-PHO036",
+    "tags": []
+  },
+  {
+    "id": "PHO037",
+    "name": "Camcorders",
+    "group": "photography",
+    "icon": "icon-PHO037",
+    "tags": []
+  },
+  {
+    "id": "PHO038",
+    "name": "Drone Cameras",
+    "group": "photography",
+    "icon": "icon-PHO038",
+    "tags": []
+  },
+  {
+    "id": "PHO039",
+    "name": "Camera Gimbals",
+    "group": "photography",
+    "icon": "icon-PHO039",
+    "tags": []
+  },
+  {
+    "id": "PHO040",
+    "name": "Video Tripods",
+    "group": "photography",
+    "icon": "icon-PHO040",
+    "tags": []
+  },
+  {
+    "id": "PHO041",
+    "name": "Teleprompters",
+    "group": "photography",
+    "icon": "icon-PHO041",
+    "tags": []
+  },
+  {
+    "id": "PHO042",
+    "name": "Wireless Microphones",
+    "group": "photography",
+    "icon": "icon-PHO042",
+    "tags": []
+  },
+  {
+    "id": "PHO043",
+    "name": "Camera Monitors",
+    "group": "photography",
+    "icon": "icon-PHO043",
+    "tags": []
+  },
+  {
+    "id": "PHO044",
+    "name": "Capture Cards",
+    "group": "photography",
+    "icon": "icon-PHO044",
+    "tags": []
+  },
+  {
+    "id": "PHO045",
+    "name": "Photo Albums",
+    "group": "photography",
+    "icon": "icon-PHO045",
+    "tags": []
+  },
+  {
+    "id": "PHO046",
+    "name": "Photo Frames",
+    "group": "photography",
+    "icon": "icon-PHO046",
+    "tags": []
+  },
+  {
+    "id": "PHO047",
+    "name": "Darkroom Supplies",
+    "group": "photography",
+    "icon": "icon-PHO047",
+    "tags": []
+  },
+  {
+    "id": "PHO048",
+    "name": "Film Rolls",
+    "group": "photography",
+    "icon": "icon-PHO048",
+    "tags": []
+  },
+  {
+    "id": "PHO049",
+    "name": "Instant Film",
+    "group": "photography",
+    "icon": "icon-PHO049",
+    "tags": []
+  },
+  {
+    "id": "PHO050",
+    "name": "Camera Remotes",
+    "group": "photography",
+    "icon": "icon-PHO050",
+    "tags": []
+  },
+  {
+    "id": "PHO051",
+    "name": "Underwater Housings",
+    "group": "photography",
+    "icon": "icon-PHO051",
+    "tags": []
+  }
+]
